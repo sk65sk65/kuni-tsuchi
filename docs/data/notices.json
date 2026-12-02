@@ -17810,6 +17810,352 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9807",
+      "title": "保険医の使用医薬品（掲示事項等告示第6関係）及び保険薬剤師の使用医薬品（掲示事項等告示第14関係）に係る留意事項について",
+      "docNumber": "保医発0305第11号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "医療保険"
+      ],
+      "summary": "掲示事項等告示の改正を受け、保険医・保険薬剤師が使用できる医薬品の範囲と、供給終了予定の品目に対する経過措置を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9807&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9806",
+      "title": "「新指標の割合の算出に当たって対象となる後発医薬品」等について",
+      "docNumber": "保医発0305第12号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "診療報酬"
+      ],
+      "summary": "令和8年度薬価改定を踏まえ、診療報酬の加算等で後発医薬品の使用・調剤割合を算出する際の対象品目と取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9806&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 対象品目の一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9806&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9805",
+      "title": "「診療報酬における加算等の算定対象等となるバイオ後続品」について",
+      "docNumber": "保医発0305第13号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "診療報酬"
+      ],
+      "summary": "令和8年度薬価改定を踏まえ、診療報酬の加算等に用いるバイオ後続品と先行バイオ医薬品の範囲及び対象から外れる品目を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9805&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙1〜4 対象品目等の一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9805&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9810",
+      "title": "後発医薬品の出荷停止等を踏まえた診療報酬上の臨時的な取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "診療報酬"
+      ],
+      "summary": "供給停止等で代替の後発医薬品を入手しにくい状況を踏まえ、対象品目を後発医薬品の使用・調剤割合の算出から除外できる臨時措置を定める。対象期間は令和8年4月診療・調剤分から同年9月末まで。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9810&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添1 診療報酬上の取扱いに関するQ&A",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9810&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "別添2 対象医薬品",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9810&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9809",
+      "title": "長期収載品の処方等又は調剤に係る選定療養の対象医薬品について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "選定療養"
+      ],
+      "summary": "令和8年4月の薬価基準改正に伴い、長期収載品の処方・調剤で選定療養の対象となる医薬品一覧を公表したことを周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9809&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "厚生労働省 長期収載品の選定療養関連資料",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_39830.html"
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9831",
+      "title": "「厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法の一部改正等に伴う実施上の留意事項について」の一部改正について",
+      "docNumber": "保医発0317第2号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-03-18",
+      "fields": [
+        "DPC",
+        "診療報酬"
+      ],
+      "summary": "令和8年厚生労働省告示第92号に伴い、DPCの診断群分類定義表のうち、肺の悪性腫瘍など5分類を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9831&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 診断群分類定義表の改正",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9831&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9832",
+      "title": "「厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法第一項第五号の規定に基づき厚生労働大臣が別に定める者について」の一部改正について",
+      "docNumber": "保医発0317第3号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-03-18",
+      "fields": [
+        "DPC",
+        "診療報酬"
+      ],
+      "summary": "令和8年厚生労働省告示第92号に伴い、DPCの入院医療費の算定に関わる高額薬剤一覧を改め、対象薬剤や参考銘柄を追加する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9832&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 別表1",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9832&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9877",
+      "title": "厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法の一部改正等に伴う実施上の留意事項について",
+      "docNumber": "保医発0318第4号",
+      "issuedDate": "2026-03-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "DPC",
+        "診療報酬"
+      ],
+      "summary": "令和8年厚生労働省告示第96号に基づくDPC算定の留意事項として、対象患者、診断群分類の適用や算定方法などを示す。従前の通知は令和8年5月末で廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9877&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9878",
+      "title": "厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法第一項第五号の規定に基づき厚生労働大臣が別に定める者について",
+      "docNumber": "保医発0318第5号",
+      "issuedDate": "2026-03-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "DPC",
+        "診療報酬"
+      ],
+      "summary": "令和8年厚生労働省告示第97号に関し、DPCの入院医療費の算定に関わる対象者を別表で示す。従前の通知は令和8年5月末で廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9878&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 別表1・別表2",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9878&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9855",
+      "title": "複数手術に係る費用の特例の一部改正に伴う実施上の留意事項について",
+      "docNumber": "保医発0319第2号",
+      "issuedDate": "2026-03-19",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "診療報酬",
+        "医療"
+      ],
+      "summary": "複数手術の費用に関する特例告示の改正に伴い、同一手術野又は同一病巣で所定の手術を同時に行った場合の点数の算定方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9855&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9991",
+      "title": "長期収載品の処方等又は調剤に係る選定療養の対象医薬品について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医薬品",
+        "選定療養"
+      ],
+      "summary": "選定療養等の告示改正に伴い、令和8年6月から長期収載品の処方・調剤で選定療養の対象となる医薬品一覧の公表を知らせる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9991&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "厚生労働省 長期収載品の選定療養関連資料",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_39830.html"
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
     }
   ]
 }
