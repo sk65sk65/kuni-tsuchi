@@ -18156,6 +18156,817 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9792",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二条第十五項に規定する指定薬物及び同法第七十六条の四に規定する医療等の用途を定める省令の一部改正について（施行通知）",
+      "docNumber": "医薬発0304第1号",
+      "issuedDate": "2026-03-04",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-03-14",
+      "fields": [
+        "薬物乱用防止",
+        "医薬品"
+      ],
+      "summary": "指定薬物と医療等の用途を定める省令の第20号改正について、施行日と関係先への周知・指導を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9792&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9829",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二条第十五項に規定する指定薬物及び同法第七十六条の四に規定する医療等の用途を定める省令の一部改正について",
+      "docNumber": "医薬発0318第1号",
+      "issuedDate": "2026-03-18",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "薬物乱用防止",
+        "医薬品"
+      ],
+      "summary": "指定薬物と医療等の用途を定める省令の第24号改正について、指定の内容と施行日を通知し、周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9829&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9800",
+      "title": "緊急避妊薬を販売する薬局・店舗販売業の店舗における近隣の産婦人科医等との連携体制の構築について（協力依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局・医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "薬局",
+        "医療"
+      ],
+      "summary": "緊急避妊薬を扱う薬局・店舗と近隣の産婦人科などの連携体制を整えるため、都道府県に関係者間の調整を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9800&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9940",
+      "title": "「緊急避妊薬を調剤・販売する薬剤師及び販売する薬局・店舗販売業の店舗について」の一部改正について",
+      "docNumber": "医薬総発0331第2号・医薬薬審発0331第4号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "薬局",
+        "医薬品"
+      ],
+      "summary": "緊急避妊薬の調剤・販売を希望する薬剤師が申告する厚生労働省の報告用ウェブサイトなどを変更する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9940&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9940&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "参考 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9940&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9904",
+      "title": "生物由来原料基準の一部を改正する件について",
+      "docNumber": "医薬発0331第3号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "医療機器"
+      ],
+      "summary": "医薬品等の生物由来原料基準について、国際動向と牛海綿状脳症の伝播リスクを踏まえ、反芻動物由来の原料等に関する基準の改正を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9904&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9905",
+      "title": "「生物由来原料基準の運用について」の一部改正について",
+      "docNumber": "医薬薬審発0331第1号・医薬機審発0331第1号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "医療機器"
+      ],
+      "summary": "生物由来原料基準の改正を受け、国際動向と科学的知見を踏まえて基準の運用通知を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9905&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9905&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9906",
+      "title": "「生物由来原料基準の運用に関する質疑応答集（Q＆A）について」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "医療機器"
+      ],
+      "summary": "生物由来原料基準の運用通知の改正に伴い、質疑応答集を更新し、関連する従前の事務連絡を廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9906&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 質疑応答集",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9906&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9903",
+      "title": "「安全性未審査の組換えDNA技術応用食品の検査方法」の一部改正について",
+      "docNumber": "健生食監発0330第4号",
+      "issuedDate": "2026-03-30",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "食品衛生",
+        "遺伝子組換え"
+      ],
+      "summary": "安全性が未審査の遺伝子組換え食品を確認する検査方法を改め、コムギのHB4系統を検知する試験を追加する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9903&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9903&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "参考 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9903&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9972",
+      "title": "「医療機器の製造販売承認申請について」の一部改正について",
+      "docNumber": "医薬発0331第13号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の添付資料に関する改正を受け、医療機器の製造販売承認申請の取扱いを改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9972&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9972&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9965",
+      "title": "「体外診断用医薬品の製造販売承認申請について」の一部改正について",
+      "docNumber": "医薬発0331第17号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の添付資料に関する改正を受け、体外診断用医薬品の製造販売承認申請の取扱いを改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9965&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9965&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9963",
+      "title": "「再生医療等製品の製造販売承認申請について」の一部改正について",
+      "docNumber": "医薬発0331第20号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の添付資料に関する改正を受け、再生医療等製品の製造販売承認申請の取扱いを改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9963&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9963&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9941",
+      "title": "研究用と称する検査キット等の体外診断用医薬品の範囲に関するガイドラインについて",
+      "docNumber": "医薬監麻発0331第1号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "研究用と称する検査キット等が体外診断用医薬品に当たるかを判断するガイドラインを示し、都道府県等に周知と監視指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9941&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 ガイドライン",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9941&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9975",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第43条に規定する検査の取扱い等について",
+      "docNumber": "医薬監麻発0331第2号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "行政手続"
+      ],
+      "summary": "薬機法第43条の検定から検査への制度変更に伴い、申請者が検査機関に直接申請する取扱いと経過措置を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9975&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9973",
+      "title": "「医療機器の製造販売承認申請書の作成に際し留意すべき事項について」の一部改正について",
+      "docNumber": "医薬機審発0331第4号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の改正を受け、医療機器の製造販売承認申請書を作成する際の留意事項を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9973&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9973&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9971",
+      "title": "「医療機器の製造販売承認申請書添付資料の作成に際し留意すべき事項について」の一部改正について",
+      "docNumber": "医薬機審発0331第7号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の改正を受け、医療機器の製造販売承認申請に添付する資料の作成上の留意事項を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9971&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9971&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9970",
+      "title": "医療機器の製造販売承認申請書及び添付資料に関する質疑応答集（Q＆A）の一部改正について",
+      "docNumber": "医薬機審発0331第10号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療機器",
+        "行政手続"
+      ],
+      "summary": "医療機器の製造販売承認申請書と添付資料に関する質疑応答集を改め、新旧対照表を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9970&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9970&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9966",
+      "title": "「体外診断用医薬品の製造販売承認申請に際し留意すべき事項について」の一部改正について",
+      "docNumber": "医薬機審発0331第17号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の改正を受け、体外診断用医薬品の製造販売承認申請に際しての留意事項を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9966&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9966&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9968",
+      "title": "医療機器、体外診断用医薬品及び再生医療等製品の供給不足に伴う優先審査等の取扱いについて",
+      "docNumber": "医薬機審発0331第20号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "供給不足のおそれがある医療機器、体外診断用医薬品、再生医療等製品について、優先審査等の対象と手続を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9968&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9969",
+      "title": "医療機器及び体外診断用医薬品の条件付承認の取扱いについて",
+      "docNumber": "医薬機審発0331第23号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "薬機法改正を受け、重篤な疾患等で必要性が高い医療機器や体外診断用医薬品の条件付承認の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9969&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9964",
+      "title": "「再生医療等製品の製造販売承認申請に際し留意すべき事項について」の一部改正について",
+      "docNumber": "医薬機審発0331第26号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "行政手続"
+      ],
+      "summary": "薬機法施行規則の改正を受け、再生医療等製品の製造販売承認申請に際しての留意事項を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9964&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9964&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9967",
+      "title": "「特定用途医療機器・体外診断用医薬品・再生医療等製品の指定に関する取扱いについて」の一部改正について",
+      "docNumber": "医薬機審発0331第29号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "小児向け製品などの開発促進に向け、特定用途医療機器・体外診断用医薬品・再生医療等製品の指定に関する取扱いを改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9967&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9967&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "別添 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9967&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9868",
+      "title": "厚生労働大臣が定める現物給与の価額について",
+      "docNumber": "基発0317第2号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局長",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "労働",
+        "労災保険"
+      ],
+      "summary": "労働保険料等の算定に用いる食事・住宅の現物給与の価額改定を労働局に通知する。食事は4月、住宅は10月から適用する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9868&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9864",
+      "title": "厚生労働大臣が定める現物給与の価額について",
+      "docNumber": "保発0317第3号・年管発0317第1号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・大臣官房",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本年金機構理事長",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "健康保険",
+        "年金"
+      ],
+      "summary": "健康保険・船員保険・厚生年金保険等に係る食事・住宅の現物給与の価額改定を日本年金機構に通知する。食事は4月、住宅は10月から適用する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9864&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9872",
+      "title": "厚生労働大臣が定める現物給与の価額の取扱いについて",
+      "docNumber": "基徴収発0317第1号・保保発0317第2号・年管管発0317第13号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局・保険局・年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局総務部（労働保険徴収部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "労働",
+        "健康保険",
+        "年金"
+      ],
+      "summary": "食事・住宅の現物給与について、労働保険料等の算定や社会保険の標準報酬月額の改定に関する事務の取扱いを労働局向けに示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9872&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9876",
+      "title": "厚生労働大臣が定める現物給与の価額の取扱いについて",
+      "docNumber": "基徴収発0317第2号・保保発0317第3号・年管管発0317第14号",
+      "issuedDate": "2026-03-17",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局・保険局・年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本年金機構事業管理部門担当理事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "労働",
+        "健康保険",
+        "年金"
+      ],
+      "summary": "食事・住宅の現物給与について、労働保険料等や社会保険の標準報酬月額に関する事務の取扱いを日本年金機構向けに示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9876&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9898",
+      "title": "令和8年度における厚生年金保険法第43条の2第1項第2号イに規定する標準報酬平均額及び同号イに規定する率について（報告）",
+      "docNumber": "厚生労働省発年0327第16号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "厚生労働省",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "財務大臣",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "年金"
+      ],
+      "summary": "令和8年度に用いる厚生年金保険法上の標準報酬平均額と、その変動に基づく率を財務大臣に報告する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9898&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 標準報酬平均額及び率",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9898&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9978",
+      "title": "「厚生年金基金の予定利率の下限等について」の一部改正について",
+      "docNumber": "年企発0331第1号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局健康福祉部保険年金（企業年金）課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "企業年金",
+        "年金"
+      ],
+      "summary": "厚生年金基金の予定利率の下限等に関する通知を改正し、地方厚生局等に基金への指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9978&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9978&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
     }
   ]
 }
