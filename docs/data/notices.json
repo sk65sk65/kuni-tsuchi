@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "sources": [
     {
       "ministry": "厚生労働省",
@@ -17336,6 +17336,480 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-11-27"
+    },
+    {
+      "id": "mhlw-db-00tc9798",
+      "title": "登録認証機関の登録申請等の取扱いについて",
+      "docNumber": "医薬機審発0306第1号",
+      "issuedDate": "2026-03-06",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "行政手続"
+      ],
+      "summary": "薬機法改正で登録認証機関の地位の承継が規定されたことを受け、登録申請、事業の廃止・休止、承継に関する手続を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9798&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9799",
+      "title": "登録認証機関等に対する立会検査の実施要領の設置及び立入検査の実施要領の一部改正について",
+      "docNumber": "医薬機審発0306第4号",
+      "issuedDate": "2026-03-06",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医薬品医療機器等法登録認証機関協議会代表幹事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "登録認証機関への立会検査の実施要領を新設し、立入検査の実施要領を改める。登録認証機関には、調査対象施設から立会検査への理解を得るよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9799&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 立入検査に関する実施要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9799&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "別添2 立会検査に関する実施要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9799&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9830",
+      "title": "治験の実施に係る業務等のパートナー医療機関への委託の取扱いについて",
+      "docNumber": "医薬薬審発0318第1号",
+      "issuedDate": "2026-03-18",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "研究倫理"
+      ],
+      "summary": "分散型治験などを想定し、治験や製造販売後臨床試験の業務の一部を他の医療機関に委託するときの取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9830&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9859",
+      "title": "「GMP調査要領の制定について」の一部改正について",
+      "docNumber": "医薬監麻発0319第2号",
+      "issuedDate": "2026-03-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "GMP"
+      ],
+      "summary": "国際整合と調査の透明性確保に向け、医薬品等の製造管理・品質管理に関するGMP調査要領を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9859&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 GMP調査要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9859&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00td0409",
+      "title": "「登録販売者に対する研修の実施要領」の一部改正について",
+      "docNumber": "医薬総発0319第1号",
+      "issuedDate": "2026-03-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "資格"
+      ],
+      "summary": "医薬品の販売制度の変更を踏まえ、登録販売者の継続的研修・追加的研修の実施要領を改め、研修実施機関による適切な届出の徹底を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0409&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0409&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9858",
+      "title": "「GMP調査結果報告書情報を用いた情報収集・蓄積・分析・共有等事業実施要領」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医薬品",
+        "GMP"
+      ],
+      "summary": "PMDAと都道府県のGMP調査結果を共有する事業の要領を改め、生物学的製剤等、放射性医薬品、一般用医薬品及び医薬部外品の報告書を対象に加える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9858&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正後の実施要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9858&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9886",
+      "title": "医療機器プログラムの取扱いに関するQ＆Aについて(その3)",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-25",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局薬務主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療機器",
+        "デジタル化"
+      ],
+      "summary": "家庭用など利用場面が広がる医療機器プログラムについて、製造販売や販売の開始時点の考え方などをQ&Aで示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9886&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 医療機器プログラムの取扱いに関するQ&A（その3）",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9886&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9907",
+      "title": "特区医療機器戦略相談の全国措置化について",
+      "docNumber": "医薬発0330第17号",
+      "issuedDate": "2026-03-30",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療機器"
+      ],
+      "summary": "特区医療機器戦略相談の実施要綱を改め、革新的医療機器戦略相談を全国の臨床研究中核病院の所属者が利用できるよう対象を広げる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9907&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 革新的医療機器戦略相談実施要綱",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9907&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9895",
+      "title": "レジストリ又は医療情報データベースのデータを医薬品の承認申請、再審査等申請に利用する場合の信頼性担保に係る留意点に関する質疑応答集(Q＆A)の一部改訂について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-30",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "デジタル化"
+      ],
+      "summary": "医薬品の承認・再審査等でレジストリや医療情報データベースを使う際の信頼性確保に関するQ&Aを、PMDAでの相談事例などを踏まえて改訂する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9895&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改訂箇所",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9895&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "別添 改訂後のQ&A",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9895&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9827",
+      "title": "国民健康保険の国庫負担金等の算定に関する政令等の一部を改正する政令の公布について（通知）",
+      "docNumber": "保発0306第1号",
+      "issuedDate": "2026-03-06",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-03-06",
+      "fields": [
+        "国民健康保険"
+      ],
+      "summary": "国民健康保険組合への事務費負担金の算定に使う被保険者一人当たりの基準額を改定し、令和7年度分の負担金から適用する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9827&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正政令",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9827&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9908",
+      "title": "「保険者協議会設置要領」の一部改正について",
+      "docNumber": "保保発0325第2号・保国発0325第1号・保高発0325第1号・保連発0325第1号",
+      "issuedDate": "2026-03-25",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "国民健康保険"
+      ],
+      "summary": "都道府県等が地域フォーミュラリを進める際に、医療関係者や保険者との調整の場として保険者協議会を活用できることを設置要領に明記する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9908&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9908&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9977",
+      "title": "高齢者の医療の確保に関する法律施行規則及び高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令等の公布について（通知）",
+      "docNumber": "保高発0331第9号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・市町村の後期高齢者医療担当部局長、後期高齢者医療広域連合事務局長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-03-31",
+      "fields": [
+        "後期高齢者医療",
+        "デジタル化"
+      ],
+      "summary": "後期高齢者医療の資格確認書の再交付等に係る電子申請の取扱いと、保険料の算定基準・財政安定化基金の見直し、前期高齢者加入率の公示内容を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9977&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "電子申請関係は2026年3月31日。ほかの省令・告示は2026年4月1日施行・適用。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9932",
+      "title": "「厚生年金基金の業務報告書の様式について」等の一部改正について",
+      "docNumber": "年企発0327第1号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局健康福祉部保険年金（企業年金）課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "年金",
+        "企業年金"
+      ],
+      "summary": "国民年金基金規則等の改正に伴い、厚生年金基金の業務報告書の様式と資産運用に係る事務の取扱いを改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9932&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添1 業務報告書の様式の改正",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9932&dataType=1&pageNo=1",
+          "inMain": true
+        },
+        {
+          "name": "別添2 資産運用に係る事務の改正",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9932&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9811",
+      "title": "国民健康保険の国庫負担金等の算定に関する政令等の一部を改正する政令の公布について（通知）",
+      "docNumber": "年管発0306第1号",
+      "issuedDate": "2026-03-06",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房",
+      "recipients": [
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長、日本年金機構理事長、市町村長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-03-06",
+      "fields": [
+        "年金",
+        "地方財政"
+      ],
+      "summary": "国家公務員の給与改定を受け、国民年金、特別障害給付金及び年金生活者支援給付金に係る令和7年度の市町村等の事務費交付金の基準額を改定する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9811&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正政令",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9811&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
+    },
+    {
+      "id": "mhlw-db-00tc9934",
+      "title": "国民年金法施行規則等の一部を改正する省令の公布及び健康保険法施行規則第二十三条の六第三項第三十二号、厚生年金保険法施行規則第九条の六第三項第三十二号及び国民年金法施行規則第七十七条の六第三十二号の規定に基づき厚生労働大臣が定める課程の一部を改正する件の告示について",
+      "docNumber": "保発0330第13号・年発0330第1号",
+      "issuedDate": "2026-03-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・年金局",
+      "recipients": [
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "市町村長、地方厚生（支）局長、日本年金機構及び健康保険関係団体",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "年金",
+        "健康保険",
+        "学校教育"
+      ],
+      "summary": "国民年金保険料の学生納付特例や、短時間労働者の健康保険・厚生年金保険の適用除外の対象となる教育施設・課程を見直す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9934&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-02"
     }
   ]
 }
