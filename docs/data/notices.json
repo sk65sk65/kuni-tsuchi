@@ -23879,6 +23879,198 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261126I0010",
+      "title": "「「薬局製造販売医薬品の取扱いについて」の一部改正について」の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-25",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区の衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "薬局",
+        "医薬品"
+      ],
+      "summary": "10月27日付け通知の別添「薬局製剤指針」にあった誤りを訂正し、都道府県等に管内事業者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261126I0010.pdf",
+      "attachments": [
+        {
+          "name": "別紙 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261126I0010.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261202E0050",
+      "title": "「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-30",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房・医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県、特別区、保健所設置市、大学・研究機関、日本医師会等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "研究倫理"
+      ],
+      "summary": "倫理指針の改正を受け、規定の解釈や手続上の留意点を説明するガイダンスを改訂し、関係機関に周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261202E0050.pdf",
+      "attachments": [
+        {
+          "name": "別添 自治体・研究機関等宛ての事務連絡",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261202E0051.pdf"
+        }
+      ],
+      "memo": "文部科学省・厚生労働省・経済産業省の連名。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261130I0010",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令の公布等について",
+      "docNumber": "医薬発1130第1号・政情発1130第1号",
+      "issuedDate": "2026-11-30",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局・政策統括官（情報政策担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "薬局",
+        "電子処方箋"
+      ],
+      "summary": "電子処方箋を利用できる場合の調剤結果の提供や、服薬指導前の重複投薬等の確認に関する薬局開設者の遵守事項を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261130I0010.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261201S0030",
+      "title": "「診療報酬の算定方法の一部改正に伴う実施上の留意事項について」等の一部改正について",
+      "docNumber": "保医発1130第1号",
+      "issuedDate": "2026-11-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課長等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-01",
+      "fields": [
+        "診療報酬",
+        "医療機器"
+      ],
+      "summary": "診療報酬の算定、特定保険医療材料の価格・定義、使用歯科材料料、特定診療報酬算定医療機器の定義等に関する5本の通知を一部改正する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261201S0030.pdf",
+      "attachments": [
+        {
+          "name": "別添1〜5 各通知の改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261201S0030.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261203I0010",
+      "title": "「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Ｑ＆Ａ）について」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-02",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "医薬品へのニトロソアミン類の混入リスクに関する自主点検のQ&Aを改訂し、生涯より短い期間の曝露に基づく限度値設定の考え方を更新する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261203I0010.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 改訂箇所",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261203I0011.pdf"
+        },
+        {
+          "name": "別紙2 改訂後のQ&A",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261203I0012.pdf"
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-T261203I0020",
+      "title": "「医薬品におけるニトロソアミン類の混入リスクに関する自主点検後の対応について」に関する質疑応答集（Ｑ＆Ａ）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-02",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "医薬品へのニトロソアミン類の混入リスクを評価した後、対応が完了するまでの自主管理に関するQ&Aを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261203I0020.pdf",
+      "attachments": [
+        {
+          "name": "別添 質疑応答集",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261203I0020.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
