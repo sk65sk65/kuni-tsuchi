@@ -24767,6 +24767,581 @@
       "memo": "都道府県経由で市町村へ周知依頼あり。",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-yobo1",
+      "title": "林野火災対策広報用リーフレットの送付・公表について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長、各消防本部消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災が増える時期に向け、林野火災注意報・警報などを紹介した広報用リーフレットを送付し、消防本部などに住民への周知での活用を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/yobo1.pdf",
+      "attachments": [
+        {
+          "name": "別添 林野火災対策広報用リーフレット",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/yobo1.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kenchikuhisisuu251224",
+      "title": "建物建築費指数について（通知）",
+      "docNumber": "消防情第308号",
+      "issuedDate": "2025-12-24",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "火災報告取扱要領に基づき、火災被害額の算定に用いる木造建物と鉄骨鉄筋・鉄筋コンクリート造建物の2025年9月期の建築費指数を示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kenchikuhisisuu251224.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251225_kiho_260",
+      "title": "危険物規制事務に関する執務資料の送付について",
+      "docNumber": "消防危第260号",
+      "issuedDate": "2025-12-25",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "危険物施設に係る設備や規制の取扱いを質疑応答形式の執務資料にまとめ、都道府県や消防本部に実務の参考として示した。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251225_kiho_260.pdf",
+      "attachments": [
+        {
+          "name": "別添 危険物規制事務に関する執務資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/251225_kiho_260.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251223_yobou_1",
+      "title": "蓄電池設備の出火防止措置及び延焼防止措置に関する基準における標準規格の例の追加について（通知）",
+      "docNumber": "消防予第558号",
+      "issuedDate": "2025-12-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "蓄電池設備の出火・延焼防止基準と同等以上の措置を定める標準規格の例を追加し、都道府県と消防本部に取扱いへの配慮と周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251223_yobou_1.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kouiki",
+      "title": "林野火災におけるグリッド図の活用について",
+      "docNumber": "消防広第416号",
+      "issuedDate": "2025-12-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災で地上・航空の消防部隊が活動場所や延焼状況を共有し、安全に連携できるよう、地図を格子状に区切ったグリッド図の活用を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kouiki.pdf",
+      "attachments": [
+        {
+          "name": "緊急消防援助隊動態情報システムの操作マニュアル抜粋",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/kouiki.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251223_kiho_4",
+      "title": "危険物の規制に関する規則の一部改正に伴う屋外貯蔵タンクにおける渦電流探傷試験に関する運用について",
+      "docNumber": "消防危第257号",
+      "issuedDate": "2025-12-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2025-12-24",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "特定屋外貯蔵タンクの底部溶接継手の検査方法に渦電流探傷試験が加わることを受け、消防機関に試験に関する運用上の留意事項を示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251223_kiho_4.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-c40c38e7abd87ea75ee46a7f750ec623247bdd9d",
+      "title": "危険物の規制に関する規則の一部を改正する省令の公布について",
+      "docNumber": "消防危第250号",
+      "issuedDate": "2025-12-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "省令改正",
+      "effectiveDate": "2025-12-24",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "特定屋外貯蔵タンクの底部溶接部の保安検査で渦電流探傷試験を活用できるよう規則を改正したことを通知し、市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/c40c38e7abd87ea75ee46a7f750ec623247bdd9d.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251222_tokusai_258",
+      "title": "林野火災に対する警戒の強化について",
+      "docNumber": "消防特第258号",
+      "issuedDate": "2025-12-22",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災が多い時期を前に、消防機関に警戒の強化、住民への火災予防の広報、注意報・警報の運用に向けた体制の整備を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251222_tokusai_258.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251217_yobou_01",
+      "title": "林野火災に活用できる技術情報の募集において応募のあった消火薬剤について（情報提供）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-17",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災対策の技術募集に応募のあった消火薬剤の情報を、前日の運用通知に関連する資料として都道府県に提供し、市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251217_yobou_01.pdf",
+      "attachments": [
+        {
+          "name": "別紙 応募のあった消火薬剤の情報",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/251217_yobou_01.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-cd1b6e11481a584c667cb9855546179ada0d1db9",
+      "title": "「製造所又は一般取扱所において電気機械器具等を使用する場合の運用について」の一部改正について",
+      "docNumber": "消防危第253号",
+      "issuedDate": "2025-12-17",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "危険物の製造所や一般取扱所で電気機械器具等を使用する場合の条件を示す従来の通知を一部改正し、都道府県を通じて市町村に周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/cd1b6e11481a584c667cb9855546179ada0d1db9.pdf",
+      "attachments": [
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/cd1b6e11481a584c667cb9855546179ada0d1db9.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-251216_yobou_01",
+      "title": "林野火災の残火処理等における消火薬剤の活用について（通知）",
+      "docNumber": "消防災第158号・消防広第407号・消防予第552号・消防特第255号",
+      "issuedDate": "2025-12-16",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災の残火処理などで消火薬剤を活用する際の当面の運用を示す。薬剤の選定に当たっては現場での作業への影響を考慮し、隊員の安全や環境への影響にも配慮するよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251216_yobou_01.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00066",
+      "title": "クマの出没に対する児童生徒等の安全確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-16",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "学校生活と登下校の安全確保に向け、通学路の点検や危機管理マニュアルの見直し、警察・鳥獣行政部局との連携を求める。教育委員会の取組事例を安全指導に活用するよう促す。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00066.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00064",
+      "title": "クマの出没に対する児童生徒等の安全確保に関する取組について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-14",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "学校や教育委員会によるクマ出没対策を支援する国などの取組をまとめ、登下校や学校生活の安全確保に活用するよう周知する。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00064.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00062",
+      "title": "校外活動等での船舶による運送利用時の安全確保の徹底について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "校外活動で船舶を利用する際に、事業者の許認可や保険加入、安全対策への取組を事前に確認するよう求める。確認に使える国土交通省の検索サイトと資料を案内する。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00062.htm",
+      "attachments": [
+        {
+          "name": "事務連絡一式",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260707-mxt_kyousei01_000050879_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00061",
+      "title": "「学校教育等に関する移動の安全確保のための対策」のとりまとめについて（通知）",
+      "docNumber": "8文科教第681号",
+      "issuedDate": "2026-06-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、指定都市教育委員会教育長、関係学校法人・大学法人等の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "部活動の遠征中のバス事故を受け、文部科学省と国土交通省がまとめた移動時の安全対策を学校設置者などに周知する。移動手段の選定や事業者の確認に使える学校向け資料も示す。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00061.htm",
+      "attachments": [
+        {
+          "name": "資料1 学校教育等に関する移動の安全確保のための対策",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260630-mxt_kyousei01-000050743_01.pdf",
+          "inMain": false
+        },
+        {
+          "name": "資料2 学校用フローチャート・Q&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mext.go.jp/content/20260630-mxt_kyousei01-000050743_02.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00059",
+      "title": "クマ被害防止対策動画・リーフレットについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-29",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "環境省が作成したクマ被害防止の動画とリーフレットを教育委員会などに案内し、児童生徒への安全指導や地域での注意喚起への活用を求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00059.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00054",
+      "title": "部活動の遠征等における安全確保について（通知）",
+      "docNumber": "8ス地ス第8号",
+      "issuedDate": "2026-05-19",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁・文部科学省",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "部活動の遠征中のバス事故を受け、学校や設置者が移動計画、車両や事業者の安全性、引率体制、緊急連絡体制を事前に確認するよう求める。地域クラブ活動でも事故防止に取り組むよう促す。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00054.htm",
+      "attachments": [
+        {
+          "name": "通知一式",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260519-mxt_kyousei01-000049965_02.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00053",
+      "title": "クマの出没に対する児童生徒等の安全確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・環境省自然環境局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "春以降に生活圏でクマの目撃が増えることを踏まえ、通学路の確認や学校の危機管理マニュアルの見直し、関係機関との連携を求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00053.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00056",
+      "title": "学校教育活動等における熱中症事故の防止について（依頼）",
+      "docNumber": "8教参学第1号",
+      "issuedDate": "2026-05-08",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局ほか",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校・専修学校主管課、関係省庁・団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "学校や教育委員会に、暑さ指数を踏まえた活動の見直しや、施設の空調状況などに応じた休業・日程調整の検討を求める。学校向けの事故防止資料と対策のチェックリストも案内する。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00056.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00050",
+      "title": "ストーカー行為等の規制等に関する法律の一部を改正する法律の公布について（通知）",
+      "docNumber": "7文科教第1391号",
+      "issuedDate": "2025-12-10",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・厚生労働省",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市教育委員会教育長、関係学校法人・大学法人等の長",
+      "revisionType": "法律改正",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "改正法の公布を受け、学校に被害者の安全確保に向けた警察との連携を求める。教育委員会や学校設置者に対し、所管の学校などへの周知を依頼している。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00050.htm",
+      "attachments": [
+        {
+          "name": "通知一式",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260205-mxt_kyousei01-000047223_5.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
