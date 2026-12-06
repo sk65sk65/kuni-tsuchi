@@ -24071,6 +24071,98 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "docNumber": "事務連絡",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県介護保険担当課（室）、各市町村介護保険担当課（室）、各介護保険関係団体",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "kaigo-1554",
+      "series": "介護保険最新情報 Vol.1554",
+      "title": "「介護保険資格確認等WEBサービスとの連携におけるAPI標準仕様書（第1.01版）」の公開について",
+      "issuedDate": "2026-11-27",
+      "fields": [
+        "介護",
+        "介護情報基盤",
+        "ケアマネジメント",
+        "デジタル化"
+      ],
+      "summary": "介護保険資格確認等WEBサービスと連携するためのAPI標準仕様書の第1.01版がWAM NETで公開された。ケアプランデータ連携標準仕様第5.01版の実装は2027年3月下旬ごろを予定し、介護ソフト事業者に改修の検討、都道府県と市町村に管内への周知を求めている。",
+      "url": "https://www.mhlw.go.jp/content/001773784.pdf",
+      "attachments": []
+    },
+    {
+      "docNumber": "事務連絡",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市介護保険主管課（室）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "memo": "暫定版。適用予定は2027年4月貸与分から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "kaigo-1555",
+      "series": "介護保険最新情報 Vol.1555",
+      "title": "令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について（暫定版）",
+      "issuedDate": "2026-12-01",
+      "fields": [
+        "介護",
+        "福祉用具"
+      ],
+      "summary": "2027年4月貸与分からの適用を予定する福祉用具の貸与価格上限と全国平均貸与価格を暫定公表した。上限設定済みで2026年4～6月の月平均請求件数が100件未満の商品は、上限を前回の見直し時の額に据え置く案を示す。正式版は2026年12月中をめどに公表予定。",
+      "url": "https://www.mhlw.go.jp/content/001775189.pdf",
+      "attachments": []
+    },
+    {
+      "docNumber": "事務連絡",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市介護保険主管部（局）",
+      "revisionType": "Q&A",
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "kaigo-1558",
+      "series": "介護保険最新情報 Vol.1558",
+      "title": "「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について",
+      "issuedDate": "2026-12-04",
+      "fields": [
+        "介護",
+        "介護報酬",
+        "処遇改善"
+      ],
+      "summary": "ケアプランデータ連携システムの介護情報基盤への移行予定を踏まえ、介護職員等処遇改善加算の2026年度特例要件について、2027年1月以降の取扱いに関する問答などを追加・更新した。都道府県などに管轄の市町村や事業所等への周知を求めている。",
+      "url": "https://www.mhlw.go.jp/content/001776729.pdf",
+      "attachments": [
+        {
+          "name": "別紙 介護職員等処遇改善加算に関するＱ＆Ａ（第２版）",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001776729.pdf",
+          "inMain": true
+        }
+      ]
     }
   ]
 }
