@@ -22802,6 +22802,1083 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9622",
+      "title": "「医療法等の一部を改正する法律」の公布及び一部施行について（通知）",
+      "docNumber": "医政発1212第2号・産情発1212第1号・健生発1212第14号・感発1212第167号・医薬発1212第2号・社援発1212第7号・障発1212第1号・老発1212第4号・保発1212第1号・府医事第201号・こ成母第2417号・こ支障第437号・7文科振第886号・20251212商局第1号・環保企発第2512122号",
+      "issuedDate": "2025-12-12",
+      "ministry": "厚生労働省",
+      "bureau": "医政局ほか（関係府省庁と連名）",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・各市区町村長・各地方厚生（支）局長",
+      "revisionType": "法律改正",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "デジタル化"
+      ],
+      "summary": "令和7年法律第87号の公布と段階的な施行を通知し、地域医療構想、医師偏在対策、オンライン診療などの改正の趣旨と内容を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9622&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9610",
+      "title": "「規制改革実施計画」等を踏まえた申請等手続のオンライン対応について",
+      "docNumber": "医薬総発1212第1号・医薬薬審発1212第1号・医薬機審発1212第1号・医薬安発1212第1号・医薬監麻発1212第1号",
+      "issuedDate": "2025-12-12",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各保健所設置市・各特別区衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "行政手続",
+        "デジタル化"
+      ],
+      "summary": "薬機法等に基づく申請・届出について、都道府県、保健所設置市及び特別区が受け付ける手続のオンライン対応を進めるための考え方を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9610&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9620",
+      "title": "第十八改正日本薬局方正誤表の送付について（その６）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-16",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）薬務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品"
+      ],
+      "summary": "第十八改正日本薬局方の誤植等を訂正する正誤表を送付する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9620&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 正誤表",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9620&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9626",
+      "title": "緊急避妊薬を販売する薬局・店舗販売業の店舗における近隣の産婦人科医等との連携体制の構築について（その２）",
+      "docNumber": "医薬総発1217第2号・医薬薬審発1217第3号",
+      "issuedDate": "2025-12-17",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各保健所設置市・各特別区衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "薬局",
+        "医療"
+      ],
+      "summary": "緊急避妊薬を販売する薬局等と近隣の産婦人科等との連携体制について、関係団体間で取り交わす名簿や連携文書の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9626&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9627",
+      "title": "患者向医薬品ガイド（必須版）及びワクチン接種を受ける人へのガイド（必須版）の作成について",
+      "docNumber": "医薬安発1219第1号",
+      "issuedDate": "2025-12-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本製薬団体連合会安全性委員会委員長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "予防接種"
+      ],
+      "summary": "患者向医薬品ガイドとワクチン接種を受ける人へのガイドの必須版について、作成要領と対象となる品目の考え方を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9627&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 ガイドの作成要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9627&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9633",
+      "title": "指定高度管理医療機器等の適合性チェックリストについて（その３５）",
+      "docNumber": "医薬機審発1222第1号",
+      "issuedDate": "2025-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "指定高度管理医療機器等の認証基準への適合性確認に用いるチェックリストを改め、取扱いを周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9633&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9729",
+      "title": "「登録販売者制度の取扱い等について」の一部改正について",
+      "docNumber": "医薬発1225第3号",
+      "issuedDate": "2025-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・各保健所設置市長・各特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "資格",
+        "デジタル化"
+      ],
+      "summary": "申請・届出のオンライン対応に関する通知を踏まえ、登録販売者制度の取扱いを一部改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9729&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9654",
+      "title": "再生医療等製品及び生物由来製品に関する感染症評価報告制度について",
+      "docNumber": "医薬発1226第7号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "感染症"
+      ],
+      "summary": "薬機法等の改正を受け、再生医療等製品・生物由来製品の感染症評価報告制度の取扱いを示し、従前の定期報告通知を廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9654&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9649",
+      "title": "要指導医薬品及び一般用医薬品の使用上の注意記載要領について",
+      "docNumber": "医薬発1226第10号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "薬物乱用防止"
+      ],
+      "summary": "要指導医薬品・一般用医薬品の使用上の注意の記載要領を定め、指定濫用防止医薬品の注意事項の記載に対応する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9649&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9650",
+      "title": "要指導医薬品及び一般用医薬品の添付文書記載要領について",
+      "docNumber": "医薬発1226第13号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "使用上の注意の記載要領の見直しに合わせ、要指導医薬品・一般用医薬品の添付文書の記載要領を定める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9650&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9728",
+      "title": "指定濫用防止医薬品の販売等について",
+      "docNumber": "医薬発1226第16号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・各保健所設置市長・各特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬物乱用防止"
+      ],
+      "summary": "薬機法等の改正による指定濫用防止医薬品の販売の取扱いを示し、自治体に周知と指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9728&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9655",
+      "title": "再生医療等製品及び生物由来製品の感染症評価報告に係る調査内容及び記載方法について",
+      "docNumber": "医薬安発1226第2号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-01",
+      "fields": [
+        "医薬品",
+        "感染症"
+      ],
+      "summary": "再生医療等製品・生物由来製品の感染症評価報告に関し、調査する内容や報告書の記載方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9655&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9653",
+      "title": "かぜ薬等の添付文書等に記載する使用上の注意の一部改正について",
+      "docNumber": "医薬薬審発1226第1号・医薬安発1226第5号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬物乱用防止"
+      ],
+      "summary": "指定濫用防止医薬品の適正使用に向け、かぜ薬等の添付文書等に記載する使用上の注意を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9653&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9653&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9651",
+      "title": "要指導医薬品及び一般用医薬品の添付文書記載要領の留意事項について",
+      "docNumber": "医薬安発1226第6号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "要指導医薬品・一般用医薬品の添付文書記載要領の運用に当たり、各項目に記載する内容等の留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9651&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9652",
+      "title": "要指導医薬品及び一般用医薬品の使用上の注意記載要領及び添付文書記載要領に関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "薬事"
+      ],
+      "summary": "要指導医薬品・一般用医薬品の使用上の注意と添付文書の記載要領について、運用上の疑問に答えるQ&Aを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9652&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9607",
+      "title": "変異原性が認められた化学物質の取扱いについて",
+      "docNumber": "基発1209第6号",
+      "issuedDate": "2025-12-09",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "労働安全衛生"
+      ],
+      "summary": "強い変異原性が認められた化学物質について、取扱事業者が労働者の健康障害防止措置を講じるよう労働局に周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9607&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9663",
+      "title": "高所作業車特定自主検査基準等の制定等について",
+      "docNumber": "基発1226第2号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局長",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "労働安全衛生"
+      ],
+      "summary": "労働安全衛生法の改正に伴う高所作業車等の特定自主検査基準の制定と、従前の定期自主検査指針等の取扱いを通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9663&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9900",
+      "title": "地域における医療及び介護の総合的な確保の促進に関する法律に基づく都道府県計画及び市町村計画並びに地域医療介護総合確保基金の令和７年度の取扱いに関する留意事項について",
+      "docNumber": "医政地発1224第4号・医政医発1224第1号・老高発1224第1号・老認発1224第1号・保連発1224第1号",
+      "issuedDate": "2025-12-24",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・老健局・保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長・各都道府県介護保険主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "介護"
+      ],
+      "summary": "令和7年度の地域医療介護総合確保基金の対象事業や、都道府県計画・市町村計画の作成・変更に当たっての留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9900&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0263",
+      "title": "令和７年青森県東方沖を震源とする地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-09",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金・国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険"
+      ],
+      "summary": "青森県東方沖を震源とする地震を受け、対象地域の医療機関・薬局で緊急時の資格確認等を12月15日まで有効にする。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0263&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0262",
+      "title": "医療保険者等向け中間サーバーに登録可能な漢字について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-11",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "全国健康保険協会・関係各省共済組合等所管課(室)",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "健康保険",
+        "デジタル化"
+      ],
+      "summary": "医療保険者等向け中間サーバーに登録可能な漢字等の取扱いについて、全国健康保険協会や共済組合等の所管課に周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0262&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0260",
+      "title": "令和７年青森県東方沖を震源とする地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（延長）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-15",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金・国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険"
+      ],
+      "summary": "青森県東方沖を震源とする地震に伴う緊急時の資格確認等の利用期間を12月19日まで延長する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0260&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9621",
+      "title": "データ提出の実績が認められた保険医療機関のデータ提出加算の取扱いについて",
+      "docNumber": "保医発1216第1号",
+      "issuedDate": "2025-12-16",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長・都道府県民生主管部（局）国民健康保険主管課(部)長・都道府県後期高齢者医療主管部（局）後期高齢者医療主管課(部)長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "DPC"
+      ],
+      "summary": "データ提出実績が認められた保険医療機関について、所定の届出によりデータ提出加算（A245）を算定できることを通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9621&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 対象医療機関",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9621&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9629",
+      "title": "健康保険法施行令及び船員保険法施行令の一部を改正する政令等の公布について（通知）",
+      "docNumber": "保発1217第1号",
+      "issuedDate": "2025-12-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "全国健康保険協会理事長・健康保険組合理事長・地方厚生（支）局長・社会保険診療報酬支払基金理事長・健康保険組合連合会長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "健康保険",
+        "子育て支援"
+      ],
+      "summary": "子ども・子育て支援法等の改正に伴う健康保険・船員保険関係の政令及び省令の公布と施行を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9629&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0259",
+      "title": "令和７年青森県東方沖を震源とする地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（延長）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-19",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金・国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険"
+      ],
+      "summary": "青森県東方沖を震源とする地震に伴う緊急時の資格確認等の利用期間を12月24日まで延長する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0259&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9639",
+      "title": "データ提出の実績が認められた保険医療機関の外来データ提出加算等の取扱いについて",
+      "docNumber": "保医発1222第1号",
+      "issuedDate": "2025-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長・都道府県民生主管部（局）国民健康保険主管課(部)長・都道府県後期高齢者医療主管部（局）後期高齢者医療主管課(部)長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬"
+      ],
+      "summary": "提出実績が認められた保険医療機関について、所定の届出により外来データ提出加算等を算定できることを通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9639&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 対象医療機関",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9639&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0256",
+      "title": "令和７年青森県東方沖を震源とする地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金・国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険"
+      ],
+      "summary": "青森県東方沖を震源とする地震に伴う緊急時の資格確認等の有効化を終了し、対象地域の医療機関・薬局への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0256&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9658",
+      "title": "「特定保険医療材料の材料価格算定に関する留意事項について」の一部改正について",
+      "docNumber": "保医発1226第2号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長・都道府県民生主管部（局）国民健康保険主管課(部)長・都道府県後期高齢者医療主管部（局）後期高齢者医療主管課(部)長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-01-01",
+      "fields": [
+        "診療報酬",
+        "医療機器"
+      ],
+      "summary": "特定保険医療材料の材料価格の算定に関する留意事項を一部改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9658&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9658&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0255",
+      "title": "医療保険者等に対するマイナ保険証の利用登録状況及びマイナンバーカードの電子証明書の有効期限の情報連携について（その５）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課(部)・後期高齢者医療主管課(部)・都道府県後期高齢者医療広域連合事務局・全国健康保険協会・健康保険組合・健康保険組合連合会・関係各省共済組合等所管課(室)",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "健康保険",
+        "デジタル化"
+      ],
+      "summary": "マイナ保険証の利用登録状況等を医療保険者に連携し、資格確認書の職権交付に活用する運用を引き続き行うことを周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0255&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0208",
+      "title": "医療保険者等向け中間サーバーに登録可能な漢字について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課(部)",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "デジタル化"
+      ],
+      "summary": "国民健康保険の資格情報を中間サーバーへ登録する際に使用できる漢字について、都道府県の国保主管課に取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0208&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9660",
+      "title": "国民健康保険法施行規則及び高齢者の医療の確保に関する法律施行規則の一部を改正する省令の公布及び施行について（通知）",
+      "docNumber": "保発1226第2号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事・都道府県後期高齢者医療広域連合長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2025-12-26",
+      "fields": [
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "2027年国際園芸博覧会に係る特定活動で在留する者の医療保険の重複を避けるため、国保・後期高齢者医療の適用に関する省令改正を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9660&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9662",
+      "title": "「規制改革実施計画」等を踏まえた行政手続のオンライン化の実現に向けた対応について",
+      "docNumber": "保国発1226第1号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課(部)長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "行政手続"
+      ],
+      "summary": "規制改革実施計画等を踏まえ、国民健康保険に関する行政手続のオンライン化に向けた対応を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9662&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 対応資料",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9662&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0245",
+      "title": "都道府県及び市町村における令和８年度国民健康保険特別会計予算編成に当たっての留意事項について（通知）",
+      "docNumber": "保国発1226第6号",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課(部)長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "地方財政"
+      ],
+      "summary": "令和8年度の国民健康保険特別会計の予算編成に当たり、診療費の推計等の留意事項を示し、市町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0245&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 予算編成上の留意事項",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0245&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9661",
+      "title": "子ども・子育て支援納付金の取扱いに関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課(部)",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "子育て支援"
+      ],
+      "summary": "子ども・子育て支援納付金に関するQ&Aを、関係政省令の改正案を前提に作成し、市町村や国保組合への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9661&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 Q&A",
+          "type": "Q&A",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9661&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9600",
+      "title": "令和７年度後期高齢者医療財政調整交付金算定に係る基礎数値等の報告について（第２回）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "後期高齢者医療",
+        "地方財政"
+      ],
+      "summary": "令和7年度の後期高齢者医療財政調整交付金の算定に必要な所得・被保険者数等を12月8日までに報告するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9600&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9625",
+      "title": "令和７年度後期高齢者医療財政調整交付金算定に係る基礎数値等の報告について（第３回）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "後期高齢者医療",
+        "地方財政"
+      ],
+      "summary": "令和7年度の後期高齢者医療財政調整交付金の算定に必要な被保険者数を令和8年1月23日までに報告するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9625&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9616",
+      "title": "国民年金法施行規則等の一部を改正する省令の公布について（通知）",
+      "docNumber": "年管発1212第1号",
+      "issuedDate": "2025-12-12",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房",
+      "recipients": [
+        "国の機関・関係団体",
+        "市区町村"
+      ],
+      "recipientsText": "日本年金機構理事長・地方厚生（支）局長・市町村長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "",
+      "fields": [
+        "年金"
+      ],
+      "summary": "特定親族特別控除の創設に伴う、国民年金や関連給付の所得確認等に関する省令改正の公布を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9616&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9601",
+      "title": "「確定拠出年金における他制度掛金相当額及び共済掛金相当額の算定方法について（通知）」の一部改正について",
+      "docNumber": "年企発1203第1号",
+      "issuedDate": "2025-12-03",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "年金",
+        "企業年金"
+      ],
+      "summary": "確定拠出年金における他制度掛金相当額と共済掛金相当額の算定方法の通知を一部改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9601&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9601&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9608",
+      "title": "確定拠出年金の企業型年金加入者掛金額の制限撤廃に係る事務の取扱いに関する参考資料の送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-10",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局保険年金(企業年金)課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "年金",
+        "企業年金"
+      ],
+      "summary": "企業型確定拠出年金の加入者掛金額の制限撤廃に向け、関係政省令の公布に先立って事務の取扱いに関する参考資料を送付する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9608&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9640",
+      "title": "確定拠出年金法施行令の一部を改正する政令の公布について（通知）",
+      "docNumber": "年発1219第1号",
+      "issuedDate": "2025-12-19",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "年金",
+        "企業年金"
+      ],
+      "summary": "企業型確定拠出年金の加入者掛金額の制限撤廃等に伴う確定拠出年金法施行令の改正を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9640&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9646",
+      "title": "国民年金基金令等の一部を改正する政令の公布について（通知）",
+      "docNumber": "年発1224第1号",
+      "issuedDate": "2025-12-24",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-12-01",
+      "fields": [
+        "年金",
+        "企業年金"
+      ],
+      "summary": "国民年金基金及び確定拠出年金の拠出限度額などを見直す政令の公布と施行日を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9646&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
