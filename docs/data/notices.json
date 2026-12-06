@@ -26704,6 +26704,524 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-20260508_shobo",
+      "title": "消防職団員の安全管理等（熱中症対策）の再徹底について（通知）",
+      "docNumber": "消防消第147号・消防地第384号",
+      "issuedDate": "2026-05-08",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "安全管理"
+      ],
+      "summary": "夏に向け、消防本部・消防学校・消防団に、暑さ指数などを活用した消防職団員の熱中症対策と安全管理を改めて徹底するよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20260508_shobo.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kikenbutsu",
+      "title": "令和７年中の危険物施設に係る事故の概要について（通知）",
+      "docNumber": "消防危第111号",
+      "issuedDate": "2026-05-29",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "危険物"
+      ],
+      "summary": "2025年の危険物施設における事故の概要を示し、消防機関に、別途示した年度の実施要領を参考に事故防止の取組を進めるよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kikenbutsu.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 令和７年中の危険物施設に係る事故の概要",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/kikenbutsu.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260529_bousai_1",
+      "title": "梅雨期及び台風期における防災態勢の強化について",
+      "docNumber": "中防消第5号",
+      "issuedDate": "2026-05-29",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "関係都道府県防災会議会長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "風水害"
+      ],
+      "summary": "梅雨期と台風期の風水害に備え、人命保護を優先して初動体制、関係機関との連携、避難情報の伝達などを強化するよう都道府県防災会議に求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260529_bousai_1.pdf",
+      "attachments": [],
+      "memo": "消防庁の通知一覧に掲載。本文の発出者は中央防災会議会長。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260526_sanzikan_01",
+      "title": "ロープ式エレベーターにおける戸開走行に伴う挟まれ事故を想定した救助活動対応に資する技術資料の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-26",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "関係都道府県消防防災主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "救助"
+      ],
+      "summary": "ロープ式エレベーターでの挟まれ事故に対応する消防本部向けの救助活動資料について、関係都道府県に管内消防本部への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260526_sanzikan_01.pdf",
+      "attachments": [
+        {
+          "name": "別紙 救助活動対応に資する技術資料",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260526_sanzikan_01.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-92db3bf98733d651697a9d67525f83fc8c044d61",
+      "title": "泡消火薬剤の取扱事業者及び所有者向けパンフレットの公表について（情報提供）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-22",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "消防設備"
+      ],
+      "summary": "泡消火薬剤の取扱事業者や所有者に、対象となる薬剤の確認と適切な処理を分かりやすく伝えるためのパンフレットを案内し、消防機関に周知への活用を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/92db3bf98733d651697a9d67525f83fc8c044d61.pdf",
+      "attachments": [
+        {
+          "name": "取扱事業者・所有者向けパンフレット",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/92db3bf98733d651697a9d67525f83fc8c044d61.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-c054a179b768d9827a80758b12d1f56a6857c83e",
+      "title": "火災予防分野の各種手続における電子申請等の導入状況等調査の結果について",
+      "docNumber": "消防予第208号",
+      "issuedDate": "2026-05-22",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "デジタル化"
+      ],
+      "summary": "火災予防手続の電子申請等の導入状況を示し、各消防機関に調査結果を参考に導入や利用促進に取り組むよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/c054a179b768d9827a80758b12d1f56a6857c83e.pdf",
+      "attachments": [
+        {
+          "name": "別添 電子申請等の導入状況調査結果",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/c054a179b768d9827a80758b12d1f56a6857c83e.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-9f6fc789c32dff852add52f82a730abde7681096",
+      "title": "ゴールデンウィークを迎えるにあたっての林野火災の予防の再徹底について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-28",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "林野火災"
+      ],
+      "summary": "岩手県大槌町の林野火災を受け、大型連休前に林野火災の予防と出火時の対応を再徹底するよう消防機関に求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/9f6fc789c32dff852add52f82a730abde7681096.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-a7ebe9ae2511d3c3a530e19358e08faa174ba7fc",
+      "title": "サウナ施設に係る衛生主管部局と連携した安全対策の徹底について",
+      "docNumber": "消防予第164号",
+      "issuedDate": "2026-04-21",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "施設安全"
+      ],
+      "summary": "サウナ施設の防火・避難安全対策を徹底するため、消防機関に衛生主管部局との情報共有や合同での立入検査・指導などを求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/a7ebe9ae2511d3c3a530e19358e08faa174ba7fc.pdf",
+      "attachments": [
+        {
+          "name": "別添 厚生労働省のサウナ施設に関する通知",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/a7ebe9ae2511d3c3a530e19358e08faa174ba7fc.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-2ed5701f1d6a4b88a401c5b17b1148d6b63649e7",
+      "title": "消防用設備等の設置に係る金融上の措置について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-20",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "消防設備"
+      ],
+      "summary": "中小企業者等が消防用設備等を設置する際に利用できる融資制度について、2026年4月1日時点の取扱いを示し、消防機関に事業者への案内・指導の参考とするよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/2ed5701f1d6a4b88a401c5b17b1148d6b63649e7.pdf",
+      "attachments": [
+        {
+          "name": "別添 中小企業者等に対する消防用設備等に係る融資制度",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/2ed5701f1d6a4b88a401c5b17b1148d6b63649e7.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-20260416_tuuti_159",
+      "title": "消防用設備等の非常電源として用いる自家発電設備の出力算定について（通知）",
+      "docNumber": "消防予第159号",
+      "issuedDate": "2026-04-16",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "消防設備"
+      ],
+      "summary": "消防用設備等の非常電源に用いる自家発電設備について、従来の通知を廃止し、出力算定の新たな取扱いを示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20260416_tuuti_159.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260403_kiho_65",
+      "title": "危険物の規制に関する規則の一部改正に伴う航空機給油取扱所の運用について",
+      "docNumber": "消防危第65号",
+      "issuedDate": "2026-04-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "危険物"
+      ],
+      "summary": "危険物規則の改正に伴い、航空機給油取扱所で施設基準を適用する際の運用上の留意事項を消防機関に示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260403_kiho_65.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260403_kiho_63",
+      "title": "危険物の規制に関する政令の一部を改正する政令等の運用について（通知）",
+      "docNumber": "消防危第63号",
+      "issuedDate": "2026-04-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "危険物"
+      ],
+      "summary": "危険物規制の政令・省令・告示の見直しを受け、消防機関に施設の技術基準に関する運用上の留意事項を示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260403_kiho_63.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260403_kiho2",
+      "title": "危険物の規制に関する政令の一部を改正する政令等の公布について",
+      "docNumber": "消防危第56号",
+      "issuedDate": "2026-04-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "危険物"
+      ],
+      "summary": "危険物施設の周囲に確保する空地や航空機給油取扱所などの技術基準を見直す政令・省令・告示の公布を周知する。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260403_kiho2.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-20260401jimurennraku",
+      "title": "緊急防災・減災事業債等における消防本部、防災部局及び消防団に整備される災害対応ドローンに係る事業の取扱いについて（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-01",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県の消防・防災、財政、市区町村担当課、各指定都市の消防・防災、財政担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "地方財政"
+      ],
+      "summary": "消防本部、防災部局、消防団が災害対応ドローンを整備する際に、緊急防災・減災事業債等を活用する場合の対象設備と事業の取扱いを示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20260401jimurennraku.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-a480346c1d3902e3fb9a5f738944c3debe5742de",
+      "title": "消防団員等公務災害補償等共済基金の会計及び資産の運用その他財務に関する規則の一部を改正する件の公布について（通知）",
+      "docNumber": "消防地第311号",
+      "issuedDate": "2026-04-01",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "公務災害"
+      ],
+      "summary": "手形・小切手の取扱い終了に対応し、消防団員等の公務災害補償等共済基金の支払方法に関する規則を見直したことを周知する。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/a480346c1d3902e3fb9a5f738944c3debe5742de.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260629-mxt_jogai01-000021518_001",
+      "title": "高等学校情報科に係る指導体制の一層の充実について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-08",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県教育委員会等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化"
+      ],
+      "summary": "公立高校の情報科担当教員の配置状況を示し、教育委員会に担当教員の採用・配置の改善と、研修等による指導力向上の取組を求める。",
+      "url": "https://www.mext.go.jp/content/20260629-mxt_jogai01-000021518_001.pdf",
+      "attachments": [
+        {
+          "name": "別添1 令和７年度高等学校情報科担当教員の配置状況",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260629-mxt_jogai01-000021518_001.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20251226",
+      "title": "令和８年度「生成AIパイロット校」実施に向けた指定希望調査等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会GIGAスクール構想主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化"
+      ],
+      "summary": "生成AIを学校で適切に活用するためのパイロット校事業の方向性を伝え、指定を希望する教育委員会と学校の数を把握する調査への回答や事前準備を求める。",
+      "url": "https://www.mext.go.jp/zyoukatsu/ai/moral-ai/assets/pdf/20251226.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260115",
+      "title": "令和８年度「生成AIパイロット校」実施に向けた指定希望調査等に係るC区分の取組と方向性について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-15",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会GIGAスクール構想主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化"
+      ],
+      "summary": "先に実施した指定希望調査に関連し、C区分の教材実証に参加する学校・教育委員会が取り組む内容と、その実施の方向性を示す。",
+      "url": "https://www.mext.go.jp/zyoukatsu/ai/moral-ai/assets/pdf/20260115.pdf",
+      "attachments": [
+        {
+          "name": "別紙 C区分の取組と方向性",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/zyoukatsu/ai/moral-ai/assets/pdf/20260115.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
