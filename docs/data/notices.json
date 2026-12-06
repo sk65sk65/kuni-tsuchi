@@ -22318,6 +22318,490 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9619",
+      "title": "令和８年における毎月勤労統計調査の調査票の提出期限について（通知）",
+      "docNumber": "政統発1215第2号",
+      "issuedDate": "2025-12-15",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官（統計・情報システム管理、労使関係担当）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "統計調査",
+        "労働"
+      ],
+      "summary": "令和8年の毎月勤労統計調査について、全国調査の調査票の審査・提出期限等を通知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9619&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別表 審査・提出期限",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9619&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9892",
+      "title": "医師の宿直義務の例外規定について",
+      "docNumber": "医政総発1225第1号",
+      "issuedDate": "2025-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "デジタル化"
+      ],
+      "summary": "医師の宿直義務の例外について、特別の事情で速やかに病院に駆けつけられない場合の指示に、電話以外の情報通信機器による対応も含まれることを明確にする。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9892&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9645",
+      "title": "公衆浴場における衛生等管理要領の一部改正について",
+      "docNumber": "健生発1223第3号",
+      "issuedDate": "2025-12-23",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "生活衛生"
+      ],
+      "summary": "飲用井戸等の衛生対策要領の改正を踏まえ、公衆浴場の飲用水供給設備等に関する衛生管理要領を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9645&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別紙 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9645&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9594",
+      "title": "「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二条第五項から第七項までの規定により厚生労働大臣が指定する高度管理医療機器、管理医療機器及び一般医療機器（告示）及び医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二条第八項の規定により厚生労働大臣が指定する特定保守管理医療機器（告示）の施行について」等の改正について",
+      "docNumber": "医薬発1201第1号",
+      "issuedDate": "2025-12-01",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "告示改正",
+      "effectiveDate": "2025-12-01",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "医療機器のクラス分類告示の改正に対応し、一般的名称や修理区分等に関する通知を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9594&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9596",
+      "title": "新たに追加された一般的名称の製品群への該当性について（通知）",
+      "docNumber": "医薬監麻発1201第1号",
+      "issuedDate": "2025-12-01",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県衛生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療機器",
+        "薬事"
+      ],
+      "summary": "クラス分類告示で新たに追加された一般的名称について、医療機器等の製品群への該当性に関する通知を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9596&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9634",
+      "title": "２０２４年度「家庭用品に係る健康被害の年次とりまとめ報告」の公表について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "生活衛生",
+        "消費者行政"
+      ],
+      "summary": "家庭用品に係る2024年度の健康被害事例を集計した報告を公表し、自治体に事業者・消費者への周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9634&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 健康被害の年次報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9634&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9636",
+      "title": "輸入生食用かきの取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "食品衛生"
+      ],
+      "summary": "ニュージーランド政府からの連絡を受け、生食用かきの荷送人に関する別紙を改めた検疫所宛て通知を周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9636&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 検疫所宛て通知",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9636&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0401",
+      "title": "電子処方箋を安全に運用できる仕組み・環境の整備のための措置について",
+      "docNumber": "医薬総発1217第1号",
+      "issuedDate": "2025-12-17",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "電子処方箋",
+        "医療"
+      ],
+      "summary": "電子処方箋の安全な運用に向け、医療機関・薬局等に必要な点検や運用上の対応を示し、従前の点検関連通知を廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0401&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0400",
+      "title": "電子処方箋管理サービスにおける重複投薬等チェックを踏まえた対応について",
+      "docNumber": "医薬総発1219第1号・保連発1219第1号・保医発1219第8号・社援保発1219第1号",
+      "issuedDate": "2025-12-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局・保険局・社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区衛生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "電子処方箋",
+        "医療"
+      ],
+      "summary": "電子処方箋管理サービスで重複投薬等の警告が出た場合の薬局・薬剤師の対応を整理し、自治体に周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0400&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 対応の参考資料",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0400&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0261",
+      "title": "オンライン資格確認の導入のための医療機関・薬局への財政支援の申請期限延長について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-15",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医師会・薬剤師会・病院協会等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "補助金"
+      ],
+      "summary": "医療機関・薬局でのオンライン資格確認の導入を支援する補助金について、申請期限の延長を知らせる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0261&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添1〜4 対象となる補助金",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0261&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0258",
+      "title": "医療費助成の受給者証及び診察券のマイナンバーカードへの一体化に関する補助金の令和７年度の申請受付について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房・保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医師会・薬剤師会・病院協会等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "補助金"
+      ],
+      "summary": "医療費助成受給者証・診察券のマイナンバーカードへの一体化に係る補助金について、事業別の受付終了または申請期限の延長を知らせる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0258&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0257",
+      "title": "オンライン資格確認等システムのメンテナンスに伴う資格確認端末の再起動等の案内について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医師会・薬剤師会・病院協会等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "オンライン資格確認システムの保守に伴うアプリ更新について、資格確認端末や顔認証付きカードリーダーの再起動などの対応を周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0257&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0209",
+      "title": "国民健康保険システム標準仕様書【第１．６版】の策定に係る意見照会について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県国民健康保険主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "デジタル化"
+      ],
+      "summary": "制度改正等を反映した国民健康保険システム標準仕様書第1.6版の案について、都道府県を通じて市町村等の意見を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0209&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00td0207",
+      "title": "市町村事務処理標準システムの導入意向等に関する調査の実施について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県国民健康保険主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "国民健康保険",
+        "デジタル化"
+      ],
+      "summary": "国保の市町村事務処理標準システムの導入支援に向け、全市町村の導入意向等を調査し、都道府県に回答の取りまとめを依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0207&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 調査票",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0207&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9926",
+      "title": "特定健康診査・特定保健指導における保険資格確認等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-01",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "別記関係団体",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "特定健診",
+        "医療保険"
+      ],
+      "summary": "従来の健康保険証の有効期限到来を受け、特定健診・特定保健指導での保険資格確認に関する経過的な取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9926&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9925",
+      "title": "第４期医療費適正化計画のＰＤＣＡ管理様式等について",
+      "docNumber": "保連発1210第1号",
+      "issuedDate": "2025-12-10",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "特定健診"
+      ],
+      "summary": "第4期医療費適正化計画について、進捗状況の公表・提出の内容や進捗管理の様式等を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9925&dataType=1&pageNo=1",
+      "attachments": [
+        {
+          "name": "別添 算定シート・推計資料",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9925&dataType=1&pageNo=1",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mhlw-db-00tc9924",
+      "title": "第３期医療費適正化計画の実績評価に対する令和５（２０２３）年度実績の追記について",
+      "docNumber": "保連発1225第1号",
+      "issuedDate": "2025-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "特定健診"
+      ],
+      "summary": "第3期医療費適正化計画の実績評価に2023年度の実績を追記し、改めて提出するよう都道府県に求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9924&dataType=1&pageNo=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
