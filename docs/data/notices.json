@@ -24163,6 +24163,114 @@
           "inMain": true
         }
       ]
+    },
+    {
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "fdma-d45e6ca0eb2643322588ca5f149059e37f10f617",
+      "title": "マイナ救急の積極的な広報について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "recipientsText": "各都道府県消防防災主管部（局）、各消防本部",
+      "revisionType": "その他",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "マイナ救急"
+      ],
+      "summary": "消防庁がマイナ救急の普及に向けた動画やポスター、救急車両用の広報素材を作成した。都道府県と消防本部に、公共施設や医療機関などでの広報への協力と、取組事例の情報提供を求めている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/d45e6ca0eb2643322588ca5f149059e37f10f617.pdf",
+      "attachments": [
+        {
+          "name": "別添1 広報素材の発送に関する資料",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/d45e6ca0eb2643322588ca5f149059e37f10f617.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別添2 広報活動等の情報提供に関する資料",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/d45e6ca0eb2643322588ca5f149059e37f10f617.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "fdma-1e9a1ad591d8d3a0ee0e6215f93ea76b81489d76",
+      "title": "「木造立体迷路に関する安全基準ガイドライン」の周知について（情報提供）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-01",
+      "recipientsText": "各都道府県消防防災主管課、各消防本部、非常備町村消防防災主管課",
+      "revisionType": "その他",
+      "fields": [
+        "消防・防災",
+        "火災予防",
+        "施設安全"
+      ],
+      "summary": "遊園地での転落事故を受けて経済産業省が作成した木造立体迷路の安全基準ガイドラインを周知する。消防庁は、火災対策について設置事業者から相談があった際に、消防機関が適切に対応するよう求めている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/1e9a1ad591d8d3a0ee0e6215f93ea76b81489d76.pdf",
+      "attachments": [
+        {
+          "name": "経済産業省事務連絡・木造立体迷路に関する安全基準ガイドライン",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/1e9a1ad591d8d3a0ee0e6215f93ea76b81489d76.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07",
+      "id": "fdma-kiken73",
+      "title": "中東情勢を踏まえた危険物施設における手続の迅速化について",
+      "docNumber": "消防危第73号",
+      "issuedDate": "2026-04-08",
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "その他",
+      "fields": [
+        "消防・防災",
+        "危険物",
+        "行政手続"
+      ],
+      "summary": "中東情勢を背景に危険物施設に関する消防法上の手続が必要になった場合、都道府県や消防本部などに遅滞なく進めるよう求める。石油コンビナート等の安全確保と行政手続に関する経済産業省の通知も添えている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kiken73.pdf",
+      "attachments": [
+        {
+          "name": "経済産業省通知 石油コンビナート等における安全確保及び円滑な行政手続の実施について",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/kiken73.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": ""
     }
   ]
 }
