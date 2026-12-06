@@ -25342,6 +25342,298 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-b68d34830c07eaa4483dfa649c3db13715d6789a",
+      "title": "感震ブレーカーの普及推進に関するフォローアップ調査について（令和８年９月30日時点）",
+      "docNumber": "消防予第422号",
+      "issuedDate": "2026-09-30",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県防災主管部長、各区市町村防災主管部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "地震火災"
+      ],
+      "summary": "地震時の電気火災対策として、感震ブレーカーの普及計画、補助制度、設置状況などの取組を自治体に照会する。2026年9月30日時点の状況について、12月11日までの回答を求めている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/b68d34830c07eaa4483dfa649c3db13715d6789a.pdf",
+      "attachments": [
+        {
+          "name": "感震ブレーカー普及推進フォローアップ調査票",
+          "type": "様式・記載例",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/b68d34830c07eaa4483dfa649c3db13715d6789a.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260929_soumu_02",
+      "title": "令和９年度にマイナ保険証を活用した救急業務（マイナ救急）を実施する救急隊数等の調査（照会）",
+      "docNumber": "消防救第355号",
+      "issuedDate": "2026-09-29",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "マイナ救急"
+      ],
+      "summary": "2027年度のマイナ救急の実施予定隊数などを把握するため、都道府県に管内消防本部への照会と回答の集約を求める。実施隊数はシステム利用料の算定にも用いる。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260929_soumu_02.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260831_soumu_99",
+      "title": "マイナ保険証を活用した救急業務（マイナ救急）で全国消防長会に対して支払う経費について（通知）",
+      "docNumber": "消防救第314号",
+      "issuedDate": "2026-08-31",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "マイナ救急"
+      ],
+      "summary": "マイナ救急で使用するオンライン資格確認等システムの2027年度利用料について、消防本部が負担する概算額と支払の流れを示す。確定額は2026年12月下旬に示す予定としている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260831_soumu_99.pdf",
+      "attachments": [
+        {
+          "name": "別紙 利用料の支払の流れ",
+          "type": "スケジュール",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260831_soumu_99.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kyuuki260929",
+      "title": "マイナ救急の一層の活用推進に向けて（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-29",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）、各消防本部",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "マイナ救急"
+      ],
+      "summary": "消防本部に、全救急事案でのマイナ救急の活用を基本とする運用の検討と、活用事例の情報提供を求める。救急医療情報連携プラットフォームとの連携など、システム改善の検討状況も共有する。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kyuuki260929.pdf",
+      "attachments": [
+        {
+          "name": "別添1 救急医療情報連携プラットフォームとの連携に関する資料",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/kyuuki260929.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260917_kyuuki",
+      "title": "「世界保健機関（WHO）による緊急事態宣言を受けたエボラ出血熱に係る対応について」の一部改正について",
+      "docNumber": "消防救第347号",
+      "issuedDate": "2026-09-17",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-09-16",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "感染症"
+      ],
+      "summary": "厚生労働省の通知を受け、救急活動で確認する流行地域にコンゴ民主共和国の南ウバンギ州を追加する。都道府県に管内市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260917_kyuuki.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正後の消防庁通知",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260917_kyuuki.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-teinennhikiage",
+      "title": "消防本部における定年引上げに伴う高齢期職員の活躍等のための対応状況調査結果について",
+      "docNumber": "消防消第375号",
+      "issuedDate": "2026-09-16",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "地方公務員"
+      ],
+      "summary": "消防本部の定年引上げに伴う取組の調査結果を示す。高齢期職員が現場で働き続けるための環境整備、長期的なキャリア形成、消防力を維持するための定員の見直しについて、結果を参考に準備を進めるよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/teinennhikiage.pdf",
+      "attachments": [
+        {
+          "name": "別添 対応状況調査結果",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/teinennhikiage.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kikennbutu208",
+      "title": "移動タンク貯蔵所等に対する立入検査の実施について",
+      "docNumber": "消防危第208号",
+      "issuedDate": "2026-09-02",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "危険物"
+      ],
+      "summary": "危険物の輸送に伴う事故防止のため、消防機関に2026年度下半期の立入検査を求め、検査の重点項目と結果の報告方法を示す。道路上での検査については警察などとの連携を求めている。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kikennbutu208.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260325-mxt_kenshoku-000048546_1",
+      "title": "給食費負担軽減交付金交付要綱",
+      "docNumber": "文部科学大臣決定",
+      "issuedDate": "2026-03-24",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県（交付事業者）、市町村（小学校等の設置者）",
+      "revisionType": "その他",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "学校給食",
+        "補助金"
+      ],
+      "summary": "公立小学校等の給食費の負担軽減を行う都道府県・市町村の事業に対し、国が都道府県を通じて支援する交付金の要綱。対象経費や申請、実績報告、交付額の確定などの手続を定める。",
+      "url": "https://www.mext.go.jp/content/20260325-mxt_kenshoku-000048546_1.pdf",
+      "attachments": [
+        {
+          "name": "給食費負担軽減交付金実施要領（2026年5月29日一部改正）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260325-mxt_kenshoku-000048546_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "交付要綱の施行は2026年3月24日、適用は同年4月1日。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1405481_00004",
+      "title": "「学校給食費の抜本的な負担軽減」に関するQ&A（自治体向け）",
+      "docNumber": "",
+      "issuedDate": "2026-07-23",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・市町村",
+      "revisionType": "Q&A",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校給食",
+        "補助金"
+      ],
+      "summary": "学校給食費の負担軽減について、事業の対象、交付金の取扱い、給食を食べない児童への対応などを都道府県向けと市町村向けの問答に分けて示す。",
+      "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/1405481_00004.htm",
+      "attachments": [
+        {
+          "name": "都道府県向けQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mext.go.jp/content/20260724-mxt-kenshoku-000047726_3.pdf",
+          "inMain": false
+        },
+        {
+          "name": "市町村向けQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mext.go.jp/content/20260724-mxt-kenshoku-000047726_4.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "発出日欄は最終更新日。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
