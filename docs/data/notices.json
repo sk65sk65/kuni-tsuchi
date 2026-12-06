@@ -25634,6 +25634,532 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-19da1499fe422e2825cd38412fddc84057e9e30b",
+      "title": "「世界保健機関（WHO）による緊急事態宣言を受けたエボラ出血熱に係る対応について」の一部改正について",
+      "docNumber": "消防救第312号",
+      "issuedDate": "2026-08-28",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-28",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "感染症"
+      ],
+      "summary": "流行の終息宣言を受け、救急活動時の確認対象となる流行国からウガンダを削除した。都道府県に管内市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/19da1499fe422e2825cd38412fddc84057e9e30b.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正後の消防庁通知",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/19da1499fe422e2825cd38412fddc84057e9e30b.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260818_kyuuki",
+      "title": "「世界保健機関（WHO）による緊急事態宣言を受けたエボラ出血熱に係る対応について」の一部改正について",
+      "docNumber": "消防救第291号",
+      "issuedDate": "2026-08-18",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-17",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "感染症"
+      ],
+      "summary": "厚生労働省の事務連絡を受け、救急活動時に確認する流行地域にコンゴ民主共和国のバ＝ズエレ州を追加した。都道府県に管内市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260818_kyuuki.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正後の消防庁通知",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260818_kyuuki.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-e0d453ac8297ad9c778effdcbc86e6140757f726",
+      "title": "「特定非常災害の被害者の権利利益の保全等を図るための特別措置に関する法律第三条第二項の規定に基づき、同条第一項に規定する延長の措置の対象となる特定権利利益、対象者及び延長後の満了日を定める件」の公布・施行について",
+      "docNumber": "消防予第370号",
+      "issuedDate": "2026-08-14",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-08-14",
+      "fields": [
+        "消防・防災",
+        "災害対応"
+      ],
+      "summary": "熊本地震を受け、防火対象物や防災管理対象物の点検に関する特例認定について、有効期間を延長する対象と延長後の満了日を定めた告示を周知する。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/e0d453ac8297ad9c778effdcbc86e6140757f726.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260810_yobou_1",
+      "title": "「令和八年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令」の公布・施行に伴う消防法令の運用について（通知）",
+      "docNumber": "消防予第368号・消防危第195号",
+      "issuedDate": "2026-08-10",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害対応"
+      ],
+      "summary": "熊本地震が特定非常災害に指定されたことを受け、消防法令に基づく点検特例認定の有効期間や、被災で期限内に履行できなかった義務に関する取扱いを示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260810_yobou_1.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260810_yobou_2",
+      "title": "令和８年熊本地震に対応した消防関係手数料の減免措置について（通知）",
+      "docNumber": "消防予第369号・消防危第196号",
+      "issuedDate": "2026-08-10",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害対応"
+      ],
+      "summary": "熊本地震で消防設備士や危険物取扱者の免状を失った場合の再交付などと、被害を受けた危険物施設の手続に係る手数料について、自治体に減免の取扱いを示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260810_yobou_2.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-21e56c5c489832d4ccdf49afcc5eb5b6a708bf09",
+      "title": "「林野火災用消火薬剤の評価ガイドラインについて（通知）」の一部改正等について",
+      "docNumber": "消防災第133号・消防広第421号・消防予第356号・消防特第142号",
+      "issuedDate": "2026-08-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "林野火災"
+      ],
+      "summary": "林野火災用消火薬剤の試験手順書の作成に合わせて評価ガイドラインを見直し、その運用上の配慮を求める。試験手順書の掲載先と新旧対照表も示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/21e56c5c489832d4ccdf49afcc5eb5b6a708bf09.pdf",
+      "attachments": [
+        {
+          "name": "別添 改正後の評価ガイドライン",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/21e56c5c489832d4ccdf49afcc5eb5b6a708bf09.pdf",
+          "inMain": true
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/21e56c5c489832d4ccdf49afcc5eb5b6a708bf09.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-dbf9e09a226e17b93c2bde9f66e752c936896539",
+      "title": "消防用設備等に係る執務資料の送付について（通知）",
+      "docNumber": "消防予第359号",
+      "issuedDate": "2026-08-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "消防設備"
+      ],
+      "summary": "消防用設備等の基準の取扱いについて質疑応答をまとめ、都道府県と消防機関に実務の参考として示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/dbf9e09a226e17b93c2bde9f66e752c936896539.pdf",
+      "attachments": [
+        {
+          "name": "別添 消防用設備等に係る質疑応答",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/dbf9e09a226e17b93c2bde9f66e752c936896539.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-beef058c9c02772d62261f84a0094b77f47a81e7",
+      "title": "地方自治法施行規則の一部を改正する省令の公布等に係る消防防災分野における対応について（通知）",
+      "docNumber": "消防消第306号",
+      "issuedDate": "2026-07-31",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-07-01",
+      "fields": [
+        "消防・防災",
+        "デジタル化",
+        "公共調達"
+      ],
+      "summary": "自治体の情報システムに関する規則改正を踏まえ、消防本部や自治体の消防防災部局に、ドローンなどの機器調達でサプライチェーン・リスク対策の選定基準や仕様書の手引を参照するよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/beef058c9c02772d62261f84a0094b77f47a81e7.pdf",
+      "attachments": [
+        {
+          "name": "別添 機器等の調達に係る総務省自治行政局通知",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/beef058c9c02772d62261f84a0094b77f47a81e7.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-kiken202608",
+      "title": "令和８年熊本地震を踏まえた危険物規制の運用について（通知）",
+      "docNumber": "消防危第185号",
+      "issuedDate": "2026-08-01",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害対応",
+        "危険物"
+      ],
+      "summary": "熊本地震の被災地での危険物の仮貯蔵・仮取扱いの手続や、被災した危険物施設の点検に関する取扱いを示し、管内市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/kiken202608.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-anzennkannrimanyuaru",
+      "title": "「警防活動時等における安全管理マニュアル」の一部改正について",
+      "docNumber": "消防消第301号",
+      "issuedDate": "2026-07-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "安全管理"
+      ],
+      "summary": "消防職員の警防活動時の安全管理を強化するため、消防庁のマニュアルを一部改正した。都道府県に管内消防機関への周知を求め、各消防機関に安全管理体制の点検や見直しを促す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/anzennkannrimanyuaru.pdf",
+      "attachments": [
+        {
+          "name": "別紙 安全管理マニュアルの新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/anzennkannrimanyuaru.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260716_kyuuki",
+      "title": "「世界保健機関（WHO）による緊急事態宣言を受けたエボラ出血熱に係る対応について」の一部改正について",
+      "docNumber": "消防救第258号",
+      "issuedDate": "2026-07-16",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-15",
+      "fields": [
+        "消防・防災",
+        "救急",
+        "感染症"
+      ],
+      "summary": "厚生労働省の事務連絡を受け、救急活動時に確認する流行地域にコンゴ民主共和国のオー＝ウエレ州とチョポ州を追加した。都道府県に管内市町村への周知を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260716_kyuuki.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正後の消防庁通知",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260716_kyuuki.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-5527d1867a72015d0d010eeaac9b852dce67a2c8",
+      "title": "令和８年度総合防災訓練大綱について",
+      "docNumber": "消防災第118号",
+      "issuedDate": "2026-07-15",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "防災訓練"
+      ],
+      "summary": "中央防災会議が決定した総合防災訓練大綱を消防庁が都道府県に周知した。地域の災害特性に応じ、関係機関や住民と連携して、避難情報の伝達などを含む防災訓練を実施するよう求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/5527d1867a72015d0d010eeaac9b852dce67a2c8.pdf",
+      "attachments": [
+        {
+          "name": "別添 令和８年度総合防災訓練大綱",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/5527d1867a72015d0d010eeaac9b852dce67a2c8.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260713_yobou327",
+      "title": "非常電源（自家発電設備）の点検における負荷運転の状況等に係る調査の実施について",
+      "docNumber": "消防予第327号",
+      "issuedDate": "2026-07-13",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "消防設備"
+      ],
+      "summary": "非常電源の点検方法を見直してからの負荷運転などの実施状況を把握するため、消防機関を通じて調査への協力を求める。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260713_yobou327.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-boujou217",
+      "title": "建物建築費指数について（通知）",
+      "docNumber": "消防情第217号",
+      "issuedDate": "2026-07-09",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害報告"
+      ],
+      "summary": "火災報告取扱要領に基づき、火災による建物被害の算定に用いる木造建物と鉄骨鉄筋・鉄筋コンクリート造建物の2026年3月期の建築費指数を示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/boujou217.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-eea7a45b39eddcd5592f1ec5c5bdaf3c769a3d90",
+      "title": "上引き排気ダクト等の適切な管理に関する運用について（通知）",
+      "docNumber": "消防予第279号",
+      "issuedDate": "2026-07-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、東京消防庁・各指定都市消防長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "消防・防災",
+        "火災予防"
+      ],
+      "summary": "火災予防条例例の改正を受け、飲食店などで調理器具の周囲に設ける上引き排気ダクト等について、改正後の管理基準の運用上の留意事項を示す。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/eea7a45b39eddcd5592f1ec5c5bdaf3c769a3d90.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-260703_yobou_278",
+      "title": "火災予防条例（例）の一部改正について（通知）",
+      "docNumber": "消防予第278号",
+      "issuedDate": "2026-07-03",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "消防・防災",
+        "火災予防"
+      ],
+      "summary": "調理器具の周囲で使用する上引き排気ダクト等の火災を防ぐため、火災予防条例の例に管理に関する規定を整備し、自治体に周知する。",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/260703_yobou_278.pdf",
+      "attachments": [
+        {
+          "name": "別添 条例案の新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/260703_yobou_278.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260703-mxt_kyokasyo01-000050844_1",
+      "title": "学校教育法等の一部を改正する法律の公布について（通知）",
+      "docNumber": "8文科初第824号",
+      "issuedDate": "2026-06-17",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、関係地方公共団体・学校法人・国公立大学法人等の長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "学校教育",
+        "教科書",
+        "デジタル化"
+      ],
+      "summary": "デジタルな形態を含む教科書の発行・検定・採択や無償措置を可能にする学校教育法等の改正を通知する。制度の概要と留意事項を示し、教育委員会などに関係機関への周知を求める。",
+      "url": "https://www.mext.go.jp/content/20260703-mxt_kyokasyo01-000050844_1.pdf",
+      "attachments": [
+        {
+          "name": "別添1〜3 法律の概要・条文等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260703-mxt_kyokasyo01-000050844_1.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別添4・5 関連資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260703-mxt_kyokasyo01-000050844_1.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "一部は2026年6月17日の公布日から施行。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
