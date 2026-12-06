@@ -24303,6 +24303,470 @@
       "memo": "総行公第97号（令和8年11月18日）の追加資料。都道府県経由で市区町村へ周知依頼あり。",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260828-mxt_kyokoku-000051821_1",
+      "title": "秩序ある共生社会の実現に向けた日本語教育の充実について（通知）",
+      "docNumber": "8文科教第977号",
+      "issuedDate": "2026-08-28",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市市長・教育委員会教育長、認定地方公共団体の長、関係学校法人・国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "日本語教育"
+      ],
+      "summary": "日本語教育支援の総合パッケージを示し、外国人の子供の就学促進、初期の日本語指導、学校の指導体制や地域の日本語教育の充実を求めている。学校や地域で使える支援事業と参考資料を案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260828-mxt_kyokoku-000051821_1.pdf",
+      "attachments": [],
+      "memo": "関連資料は文部科学省の告示・通達ページに掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260828-mxt_kyokoku-000051819_00",
+      "title": "外国人児童生徒等の就学の促進について（通知）",
+      "docNumber": "8文科教第974号",
+      "issuedDate": "2026-08-28",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市市長・教育委員会教育長、認定地方公共団体の長、関係学校法人・国公立大学法人の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援",
+        "日本語教育"
+      ],
+      "summary": "外国人の子供の就学促進と就学状況の把握に関する指針を改訂した。市町村教育委員会などに就学案内、就学状況の確認、不就学のおそれがある子供への支援を進めるよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260828-mxt_kyokoku-000051819_00.pdf",
+      "attachments": [
+        {
+          "name": "別添 外国人の子供の就学促進及び就学状況の把握等に関する指針",
+          "type": "改正後全文",
+          "url": "https://www.mext.go.jp/content/20260828-mxt_kyokoku-000051819_01.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "都道府県経由で市町村教育委員会へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260707-mxt_chisui-000050931_2",
+      "title": "長期休業期間中等の学び・体験の充実について（要請）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-03",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の社会教育主管課、各都道府県・指定都市の生涯学習・青少年教育主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "社会教育",
+        "子どもの居場所"
+      ],
+      "summary": "夏休みや冬休みなどに子供の学びと体験の機会を確保するため、教育委員会に学校施設や公民館、図書館などの活用と関係部局・地域団体との連携を求める。酷暑時に安全に過ごせる空調付き施設の活用も促している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260707-mxt_chisui-000050931_2.pdf",
+      "attachments": [
+        {
+          "name": "別添 取組事例",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260707-mxt_chisui-000050931_2.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市区町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260708-mxt-kenshoku-000050947_01",
+      "title": "第5次食育推進基本計画について（通知）",
+      "docNumber": "8文科教第683号",
+      "issuedDate": "2026-07-07",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・指定都市教育長、各都道府県知事、各指定都市市長、関係地方公共団体・学校法人・大学法人等の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "食育"
+      ],
+      "summary": "2026年6月24日に決定した第5次食育推進基本計画を周知し、教育委員会などに学校・地域での食育を進めるよう求める。農林漁業に関する教育などの重点事項や、個人と地域の目標を示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260708-mxt-kenshoku-000050947_01.pdf",
+      "attachments": [
+        {
+          "name": "別添1 第5次食育推進基本計画",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260708-mxt-kenshoku-000050947_02.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 第5次食育推進基本計画の概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20260708-mxt-kenshoku-000050947_03.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "文部科学省が学校・教育委員会等に向けて発出した通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260706-mxt-kenshoku-000050758_4",
+      "title": "食育基本法の一部を改正する法律の施行について（通知）",
+      "docNumber": "8文科教第503号",
+      "issuedDate": "2026-06-03",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・指定都市教育長、各都道府県知事、各指定都市市長、関係地方公共団体・学校法人・大学法人等の長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-05-27",
+      "fields": [
+        "学校教育",
+        "食育"
+      ],
+      "summary": "2026年5月27日に施行された食育基本法改正の趣旨を教育委員会などに周知する。農林漁業に関する教育の促進や食環境の改善など、改正の内容を示し、趣旨を踏まえた取組を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260706-mxt-kenshoku-000050758_4.pdf",
+      "attachments": [
+        {
+          "name": "別添3 食育基本法の一部を改正する法律 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mext.go.jp/content/20260706-mxt-kenshoku-000050758_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260309-mxt_syoto01-000048076_1",
+      "title": "公立の義務教育諸学校等の教育職員の給与等に関する特別措置法等の一部を改正する法律の施行に伴う文部科学省関係省令の整備に関する省令の制定等について（通知）",
+      "docNumber": "7文科初第2441号",
+      "issuedDate": "2026-03-09",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市・中核市市長、各指定都市教育委員会教育長、関係大学法人・学校法人・認定地方公共団体の長",
+      "revisionType": "省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "教職員"
+      ],
+      "summary": "給特法等の改正を受けた文部科学省の関係省令・告示の整備を通知する。学校教育法施行規則の主任等に関する規定をはじめ、関係する制度の改正内容と施行上の留意事項を示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260309-mxt_syoto01-000048076_1.pdf",
+      "attachments": [
+        {
+          "name": "別添1 関係省令の整備に関する省令",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260309-mxt_syoto01-000048076_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 関係告示の整備に関する告示",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260309-mxt_syoto01-000048076_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-mext_000126",
+      "title": "教職員等の選挙運動の禁止等について（通知）",
+      "docNumber": "7文科初第2074号",
+      "issuedDate": "2026-01-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市・中核市市長、各指定都市教育委員会教育長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員",
+        "選挙"
+      ],
+      "summary": "教職員等に適用される選挙運動や政治的行為の制限と、教育上の地位の利用に関する規定を周知する。教育委員会などに所管の学校・教職員への周知と服務規律の確保を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/nc/mext_000126.html",
+      "attachments": [
+        {
+          "name": "参考 教育公務員の違反行為の具体例",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260126-mxt_syoto01_000046908_1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "参考条文 教職員等の選挙運動の禁止等について",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260126-mxt_syoto01_000046908_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-20261023_kyuuki_01",
+      "title": "「救急蘇生法の指針2025（市民用）」への対応について",
+      "docNumber": "消防救第385号",
+      "issuedDate": "2026-10-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "救急"
+      ],
+      "summary": "市民向けの救急蘇生法の指針改訂を受け、消防庁が一次救命処置の内容を別紙に整理した。都道府県を通じて消防本部等に周知し、市民向けの応急手当講習等に反映するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20261023_kyuuki_01.pdf",
+      "attachments": [
+        {
+          "name": "別紙 主に市民が行う一次救命処置",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/20261023_kyuuki_01.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-261023_yobou_467",
+      "title": "作業中の防火管理に対する注意喚起について（通知）",
+      "docNumber": "消防予第467号",
+      "issuedDate": "2026-10-23",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "火災予防"
+      ],
+      "summary": "熊本県内の工場火災を受け、消防機関に対して、火災予防条例の例に基づく作業中の防火管理を徹底するよう工事関係者や建物関係者へ注意喚起することを求める。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261023_yobou_467.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-261013_syokyu-yobou",
+      "title": "密集住宅市街地における防火対策及び火災防ぎょ計画の充実について",
+      "docNumber": "消防消第395号・消防予第458号",
+      "issuedDate": "2026-10-13",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "火災予防"
+      ],
+      "summary": "伊勢市の商店街での火災を受け、密集市街地の継続的な防火指導と、空き家・空き店舗の防火対策を求める。地域の状況を踏まえた火災防ぎょ計画の見直しや、関係機関との連携も促す。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261013_syokyu-yobou.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-261009_sanjikan",
+      "title": "救助隊の編成、装備及び配置の基準を定める省令の一部を改正する省令等の公布等について",
+      "docNumber": "消防参第194号",
+      "issuedDate": "2026-10-09",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "省令改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "消防・防災",
+        "救助"
+      ],
+      "summary": "救助隊の装備基準に都市型ロープレスキュー器具を加えるなど、救助活動の基準と消防救助操法を見直す。自治体に改正内容の確認と管内への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261009_sanjikan.pdf",
+      "attachments": [],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-20261002_shoukyu384",
+      "title": "警防活動時等における消防職員の安全管理の再徹底について",
+      "docNumber": "消防消第384号",
+      "issuedDate": "2026-10-02",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "安全管理"
+      ],
+      "summary": "川崎市の火災現場で消防職員が死傷した事故を受け、警防活動時の安全管理体制を再点検し、災害現場での安全管理を徹底するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20261002_shoukyu384.pdf",
+      "attachments": [],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-0157ffda5156f93ad95c768be1f2d329292cbd9e",
+      "title": "火災・災害等即報要領の一部改正について（通知）",
+      "docNumber": "消防応第78号",
+      "issuedDate": "2025-12-22",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害報告",
+        "林野火災"
+      ],
+      "summary": "火災の即報様式の記入要領を改め、林野火災の覚知時における警報・注意報の発令状況や対象区域などを報告事項に追加する。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/0157ffda5156f93ad95c768be1f2d329292cbd9e.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 火災・災害等即報要領 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/0157ffda5156f93ad95c768be1f2d329292cbd9e.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 改正後の火災・災害等即報要領",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/0157ffda5156f93ad95c768be1f2d329292cbd9e.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-9b1cd775fd04e9b8c09766d04837fa4dc5f4dd94",
+      "title": "指定都市以外の市町村が負担する緊急消防援助隊の活動経費に係る財政措置について",
+      "docNumber": "消防広第400号",
+      "issuedDate": "2025-12-11",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県総務部長（市町村担当課扱い）、都道府県消防防災主管部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "地方財政"
+      ],
+      "summary": "指定都市以外の市町村が負担する2025年以降の緊急消防援助隊の活動経費に、8割を特別交付税、残る2割を全国市町村振興協会の交付金で措置する。受援側自治体の申請などの手続を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/9b1cd775fd04e9b8c09766d04837fa4dc5f4dd94.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 手続の流れ",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/9b1cd775fd04e9b8c09766d04837fa4dc5f4dd94.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 消防広域応援交付金交付規程",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/9b1cd775fd04e9b8c09766d04837fa4dc5f4dd94.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙3 消防広域応援交付金交付細則",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/9b1cd775fd04e9b8c09766d04837fa4dc5f4dd94.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
