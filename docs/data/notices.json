@@ -29417,6 +29417,375 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00033",
+      "title": "児童生徒の自殺予防に係る取組について（通知）",
+      "docNumber": "8初児生第10号",
+      "issuedDate": "2026-07-03",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課長、各都道府県私立学校主管課長、附属学校を置く国公立大学法人の担当課長、認定地方公共団体の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "夏季休業の前後に、学校が心身の変化に早く気付き、教育相談や個別の面談を通じて支援につなげるよう求める。相談体制の充実と、保護者・関係機関との連携も求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00033.htm",
+      "attachments": [
+        {
+          "name": "心の健康観察の導入推進",
+          "url": "https://www.mext.go.jp/content/20260707-mext_jidou01-000050895_7.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260401-mxt_jidou02-100002759-001_1",
+      "title": "学びの多様化学校の設置を促進するための啓発及びマイスター派遣事業について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-01",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課、各都道府県私立学校主管課、附属学校を置く国公立大学法人の担当課、認定地方公共団体の担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "不登校支援"
+      ],
+      "summary": "令和８年度も、学びの多様化学校の設置を支援するため専門家を派遣する。未設置の都道府県・指定都市に事業の活用と設置の検討を呼びかけ、都道府県教育委員会には市区町村への周知を求める。",
+      "url": "https://www.mext.go.jp/content/20260401-mxt_jidou02-100002759-001_1.pdf",
+      "attachments": [
+        {
+          "name": "令和８年度の派遣事業実施要領",
+          "url": "https://www.mext.go.jp/content/20260401-mxt_jidou02-100002759-003.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00032",
+      "title": "自殺対策基本法に基づく協議会の設置及び運営に関するガイドラインの策定について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・高等教育局・総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の指導事務主管課等、各都道府県私立学校主管課、認定地方公共団体の担当課、関係大学・短期大学・高等専門学校の担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "自治体が子どもの自殺予防と支援に関する協議会を設置・運営する際のガイドラインを周知する。教育委員会や学校と、自治体の子ども政策担当部局などとの連携強化を求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00032.htm",
+      "attachments": [
+        {
+          "name": "協議会の設置及び運営に関するガイドライン",
+          "url": "https://www.mext.go.jp/content/20260406-mxt_jidou02-000048778_001.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00031",
+      "title": "自殺対策基本法の一部を改正する法律の施行について（通知）",
+      "docNumber": "こ支総第125号・7文科初第2849号・社援発0331第52号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、指定都市市長、都道府県・指定都市教育委員会教育長、大学・短期大学・高等専門学校の長、認定地方公共団体の長、関係学校設置会社",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "改正自殺対策基本法の全面施行を周知する。子どもの自殺予防と支援に取り組むため、自治体が学校や教育委員会などで構成する協議会を設置できることを示す。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00031.htm",
+      "attachments": [
+        {
+          "name": "改正法の概要",
+          "url": "https://www.mext.go.jp/content/20260406-mxt_jidou02-000048776_001.pdf",
+          "type": "概要資料",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省・厚生労働省の連名。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00030",
+      "title": "「いじめの重大事態の調査に関するガイドライン」のチェックリストを活用した平時からの備えに関する点検の調査結果及びこれを踏まえた対応について（通知）",
+      "docNumber": "7初児生第30号",
+      "issuedDate": "2026-03-19",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課長、各都道府県私立学校主管課長、附属学校を置く国公立大学法人の担当課長、認定地方公共団体の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "いじめ防止"
+      ],
+      "summary": "学校と設置者による、いじめの重大事態への備えの点検結果をまとめた。調査で明らかになった課題を踏まえ、学校いじめ防止基本方針の運用や、早期発見・早期対応を徹底するよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00030.htm",
+      "attachments": [
+        {
+          "name": "平時からの備えに関する点検の調査結果",
+          "url": "https://www.mext.go.jp/content/20260319-mxt_jidou02_000048465-001.pdf",
+          "type": "参考資料",
+          "inMain": false
+        },
+        {
+          "name": "学校いじめ防止基本方針の見直しの留意点と取組例",
+          "url": "https://www.mext.go.jp/content/20260319-mxt_jidou02_000048465-002-1.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260302-ope_dev02-1",
+      "title": "SNS上における暴力行為等の動画の投稿・拡散を受けた情報モラル教育の動画教材等について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-03",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会情報教育主管課、各都道府県私立学校事務主管課、国立大学法人附属学校事務主管課、認定地方公共団体の株式会社立学校事務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "いじめ防止"
+      ],
+      "summary": "SNSでの投稿・拡散による誹謗中傷などを題材とした情報モラル教育の教材を紹介する。学校での活用を求め、児童生徒や保護者への周知も促す。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/20260302-ope_dev02-1.pdf",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00029",
+      "title": "児童生徒の自殺予防に係る取組について（通知）",
+      "docNumber": "7初児生第29号",
+      "issuedDate": "2026-02-27",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課長、各都道府県私立学校主管課長、附属学校を置く国公立大学法人の担当課長、認定地方公共団体の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "進学・進級を控える時期や春季休業の前後に、進路の悩みを抱える児童生徒への見守りと教育相談を強化するよう求める。保護者や自治体の関係部局との連携も促す。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00029.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00028",
+      "title": "SNS上における暴力行為等の動画の投稿・拡散を受けた緊急の対応等について（通知）",
+      "docNumber": "7文科初第2109号",
+      "issuedDate": "2026-01-30",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、附属学校を置く国公立大学法人学長、学校設置会社を所轄する認定地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "いじめ防止"
+      ],
+      "summary": "児童生徒間の暴力行為やいじめの見落としがないか、学校にアンケートや面談などで確認するよう求める。被害児童生徒の保護、必要に応じた関係機関との連携、情報モラル教育の取組も求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00028.htm",
+      "attachments": [
+        {
+          "name": "情報モラル教育関連資料一覧",
+          "url": "https://www.mext.go.jp/content/20260130_mxt_jidou02_000047078-006.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00025",
+      "title": "児童生徒の自殺が起きたときの背景調査の指針について（通知）",
+      "docNumber": "7文科初第1944号",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、附属学校を置く国公立大学法人学長、学校設置会社を所轄する認定地方公共団体の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-02-01",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "背景調査の流れや遺族への説明、基本調査の共通様式などを明確にするため、指針を改訂した。令和８年２月１日以降に発生した事案から新指針に沿った対応を求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00025.htm",
+      "attachments": [
+        {
+          "name": "背景調査の指針の概要",
+          "url": "https://www.mext.go.jp/content/20260109-mxt_jidou02-000046508-001-01.pdf",
+          "type": "概要資料",
+          "inMain": false
+        },
+        {
+          "name": "改訂後の背景調査の指針",
+          "url": "https://www.mext.go.jp/content/20260109-mxt_jidou02-000046508-002-01.pdf",
+          "type": "改正後全文",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1406070_00003",
+      "title": "いじめの未然防止に関する啓発動画について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-25",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課、各都道府県私立学校主管課、附属学校を置く国公立大学法人の担当課、認定地方公共団体の担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "いじめ防止"
+      ],
+      "summary": "ネットいじめを含むいじめの未然防止に向けた啓発動画を周知する。学校いじめ防止基本方針や相談窓口を児童生徒・保護者に説明する際などに活用するよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1406070_00003.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1414737_00024",
+      "title": "児童生徒の自殺予防に係る取組について（通知）",
+      "docNumber": "7初児生第25号",
+      "issuedDate": "2025-12-12",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会指導事務主管課長、各都道府県私立学校主管課長、附属学校を置く国公立大学法人の担当課長、認定地方公共団体の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "教育相談"
+      ],
+      "summary": "冬季休業の前後に、学校が悩みを抱える児童生徒の早期発見と見守りを強化するよう求める。改正自殺対策基本法で明記された学校の責務を踏まえ、保護者や関係機関との連携を促す。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1414737_00024.htm",
+      "attachments": [],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
