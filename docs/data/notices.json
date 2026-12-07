@@ -28912,6 +28912,228 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1421128_00023",
+      "title": "夏休み期間における河川等水難事故防止の普及啓発についての協力願い（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-01",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、各都道府県私立学校主管課、認定地方公共団体の学校設置会社担当課、各都道府県・指定都市・中核市認定こども園主管課、附属学校を置く各国公立大学法人担当課、各国公私立高等専門学校担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "夏休み期間の水難事故を防ぐため、ライフジャケット着用の呼びかけなど、関係省庁の取組を学校での指導に活用するよう求める。船舶利用時の安全確認に関する通知も参照するよう促す。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1421128_00023.html",
+      "attachments": [
+        {
+          "name": "海での水難事故防止の協力依頼",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260702-mxt_kyousei01-000050824_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00060",
+      "title": "学校における防火防災に係る安全点検等の実施等について（通知）",
+      "docNumber": "8教参学第9号",
+      "issuedDate": "2026-06-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・文教施設企画・防災部",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の学校安全・施設主管部課長、各都道府県私立学校所管部課長・施設担当部課長、各文部科学大臣所轄学校法人担当部課長、認定地方公共団体の学校設置会社担当部課長、附属学校を置く各国立大学法人担当部課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "小学校で発生した火災を受け、全国の学校と設置者に施設・設備の法定点検や定期・臨時の安全点検を徹底するよう求める。避難訓練の実施や危機管理マニュアルの点検・見直しも求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00060.htm",
+      "attachments": [
+        {
+          "name": "通知一式",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260624-mxt_kyousei01-000050724_12.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1421128_00022",
+      "title": "新たな防災気象情報に関する周知への協力依頼等について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-08",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、各都道府県私立学校主管課、認定地方公共団体の学校設置会社担当課、各都道府県・指定都市・中核市認定こども園主管課、附属学校を置く各国公立大学法人担当課、各国公私立高等専門学校担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "新たな防災気象情報を教育委員会や学校に周知するよう求める。学校の危機管理マニュアルを必要に応じて見直し、地域の災害特性に応じた避難訓練や防災教育を実施するよう促す。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1421128_00022.html",
+      "attachments": [
+        {
+          "name": "防災気象情報と防災教育の周知依頼",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260521-mxt_kyousei01-000050056_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "国土交通省の防災教育の取組",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260521-mxt_kyousei01-000050056_1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1421128_00021",
+      "title": "北朝鮮による弾道ミサイル等の発射に係る全国瞬時警報システム（Jアラート）等の情報伝達及び国民保護ポータルサイト等の変更に関する周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-08",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、各都道府県私立学校主管課、認定地方公共団体の学校設置会社担当課、各都道府県・指定都市・中核市認定こども園主管課、附属学校を置く各国公立大学法人担当課、各国公私立高等専門学校担当課、各都道府県教育委員会専修学校主管課、専修学校を置く各国立大学法人担当課、厚生労働省の関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "Ｊアラート等による情報伝達と国民保護ポータルサイトの更新を学校関係者に周知する。自治体の危機管理部局と連携し、必要に応じて学校の危機管理マニュアルや避難訓練を見直すよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1421128_00021.html",
+      "attachments": [
+        {
+          "name": "内閣官房の周知依頼",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260521-mxt_kyousei01-000050051_1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1421128_00019",
+      "title": "水難事故防止に係る農林水産省、国土交通省及び海上保安庁の取組について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-21",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、各都道府県私立学校主管課、認定地方公共団体の学校設置会社担当課、各都道府県・指定都市・中核市認定こども園主管課、附属学校を置く各国公立大学法人担当課、各国公私立高等専門学校担当課、各都道府県教育委員会専修学校主管課、専修学校を置く各国立大学法人担当課、厚生労働省の関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "大型連休から夏休みにかけ、農業用水路・ため池・河川・海での事故を防ぐための関係省庁の取組を周知する。ライフジャケット着用の呼びかけなどを、学校での指導に活用するよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1421128_00019.html",
+      "attachments": [
+        {
+          "name": "農業用水路・ため池での転落事故防止",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260421-mxt_kyousei02-000049357_1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "河川水難事故防止",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260421-mxt_kyousei02-000049357_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "海での水難事故防止",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260421-mxt_kyousei02-000049357_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1417343_00052",
+      "title": "学校における校外活動の安全確保の徹底等について（通知）",
+      "docNumber": "8文科初第58号",
+      "issuedDate": "2026-04-07",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・総合教育政策局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各指定都市教育委員会教育長、各都道府県知事、附属学校を置く各国公立大学法人学長、各文部科学大臣所轄学校法人理事長、学校設置会社を所轄する認定地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "校外活動中の事故を受け、学校と設置者に校外活動の安全確保を徹底するよう求める。修学旅行などで旅客運送を利用する際には、事業者の登録や保険加入の有無などを事前に確認するよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00052.htm",
+      "attachments": [
+        {
+          "name": "通知一式",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260408-mxt_kyousei01-000048885_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
