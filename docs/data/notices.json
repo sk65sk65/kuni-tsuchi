@@ -29134,6 +29134,289 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260708-mxt_tokubetu02-000051133_00",
+      "title": "「令和６年度通級による指導実施状況調査」、「令和７年度学校における医療的ケアに関する実態調査」、「令和７年度特別支援教育体制整備状況調査」及び「令和７年度特別支援学校教員の特別支援学校教諭等免許状保有状況等調査」の結果について（通知）",
+      "docNumber": "8文科初第1050号",
+      "issuedDate": "2026-07-21",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、各国公立大学法人の長、認定を受けた各地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "通級による指導、医療的ケア、支援体制、教員の免許状保有状況に関する４つの調査結果を通知する。教育委員会に、調査結果を踏まえた体制整備と域内市区町村への周知を求める。",
+      "url": "https://www.mext.go.jp/content/20260708-mxt_tokubetu02-000051133_00.pdf",
+      "attachments": [
+        {
+          "name": "通級による指導実施状況調査結果",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260708-mxt_tokubetu02-000051133_01.pdf",
+          "inMain": false
+        },
+        {
+          "name": "学校における医療的ケアに関する実態調査結果",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260708-mxt_tokubetu02-000051133_02.pdf",
+          "inMain": false
+        },
+        {
+          "name": "特別支援教育体制整備状況調査結果",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260708-mxt_tokubetu02-000051133_03.pdf",
+          "inMain": false
+        },
+        {
+          "name": "教員の免許状保有状況等調査結果と訂正",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/tokubetu/1402845_00014.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1408866_00005",
+      "title": "高等学校等就学支援金制度等及び高等教育の修学支援新制度の周知について（通知）",
+      "docNumber": "8文科初第644号",
+      "issuedDate": "2026-05-29",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・総合教育政策局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長、高等専門学校長、関係独立行政法人、厚生労働省社会・援護局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "修学支援"
+      ],
+      "summary": "拡充した高校段階の就学支援金・奨学給付金や大学等の修学支援制度について、自治体や学校に周知を求める。進学前から制度を知ることができるよう、初等中等教育段階でも案内資料を活用するよう求める。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/career/05010502/1408866_00005.htm",
+      "attachments": [
+        {
+          "name": "高校生等に対する修学支援リーフレット",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260605-mxt_shuukyo03-000050269_1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "高等教育の修学支援新制度",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260605-mxt_shuukyo03-000050269_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "小学校段階から大学段階までの修学支援リーフレット",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260605-mxt_shuukyo03-000050269_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260421-mxt_tokubetu01-000049220_008",
+      "title": "特別支援学校における教室不足の解消について（通知）",
+      "docNumber": "8施施助第5号",
+      "issuedDate": "2026-04-10",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部・初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県教育委員会施設主管課長、都道府県教育委員会特別支援教育主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "公立特別支援学校の教室不足調査を踏まえ、設置者に集中取組計画に沿った施設整備などを求める。都道府県教育委員会には、域内の設置者への周知を求める。",
+      "url": "https://www.mext.go.jp/content/20260421-mxt_tokubetu01-000049220_008.pdf",
+      "attachments": [
+        {
+          "name": "公立特別支援学校の教室不足調査結果",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260421-mxt_tokubetu01-000049220_007.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260331-mext-tokubetu01-100002896_00",
+      "title": "「高次脳機能障害者支援法」の施行について（通知）",
+      "docNumber": "7文科初第2870号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、国公立大学法人等、大学設置自治体、認定自治体、関係学校法人・機関、厚生労働省関係局",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "高次脳機能障害者支援法の施行に伴い、教育委員会や学校に教職員への理解啓発、所管校の実態把握、合理的配慮を含む教育的支援を求める。就労支援や関係機関との連携に関する留意事項も示す。",
+      "url": "https://www.mext.go.jp/content/20260331-mext-tokubetu01-100002896_00.pdf",
+      "attachments": [
+        {
+          "name": "1月23日付けの公布事務連絡",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260331-mext-tokubetu01-100002896_00.pdf#page=4",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-1408866_00004",
+      "title": "高等学校等就学支援金の支給に関する法律の一部を改正する法律の施行等について（通知）",
+      "docNumber": "7文科初第2880号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各都道府県知事、認定を受けた各地方公共団体の長、附属学校を置く国公立大学法人の長、高等専門学校長、関係独立行政法人",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "修学支援"
+      ],
+      "summary": "高等学校等就学支援金の改正法と関係政省令の施行を周知する。所得制限の撤廃、国籍・在留資格等による支給対象の見直し、国と都道府県の費用負担の変更などを示す。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/career/05010502/1408866_00004.htm",
+      "attachments": [
+        {
+          "name": "改正法律の概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20260521-mxt_shuukyo03-000049639_1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260421-mxt_tokubetu01-000049220_006",
+      "title": "発達障害を含む特別な教育的支援を必要とする児童生徒への適切な支援に向けた新年度における対応について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会特別支援教育主管課、各都道府県私立学校主管課、附属学校を置く国公立大学法人の担当課、認定自治体の学校設置会社担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "新年度に向け、特別な教育的支援が必要な児童生徒と保護者への確実な情報提供を求める。校内支援体制の整備、合理的配慮の提供、端末のアクセシビリティ機能などの活用を促す。",
+      "url": "https://www.mext.go.jp/content/20260421-mxt_tokubetu01-000049220_006.pdf",
+      "attachments": [
+        {
+          "name": "事務連絡の概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20260421-mxt_tokubetu01-000049220_005.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260331-mext-tokubetu01-100002896_00-page4",
+      "title": "「高次脳機能障害者支援法」の公布について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-23",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会特別支援教育主管課、各都道府県私立学校主管課、大学・短大・高等専門学校等の担当課、厚生労働省障害保健福祉部企画課",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "令和７年12月24日に公布された高次脳機能障害者支援法の趣旨と施行日を、教育委員会や学校関係者に周知する。施行に向けた準備を求める。",
+      "url": "https://www.mext.go.jp/content/20260331-mext-tokubetu01-100002896_00.pdf#page=4",
+      "attachments": [],
+      "memo": "3月31日付けの施行通知に添付された、1月23日付け事務連絡。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
+    },
+    {
+      "id": "fdma-072ac9af3e71efa5c2f89fba45c22020d1b0b638",
+      "title": "融雪出水期における防災態勢の強化について",
+      "docNumber": "中防消第2号",
+      "issuedDate": "2026-03-06",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "関係都道府県防災会議会長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "災害対策"
+      ],
+      "summary": "融雪に伴う河川の氾濫、土砂災害や、雪崩・落雪に備え、関係都道府県に気象情報の収集・伝達や警戒避難体制の強化を求める。市町村防災会議などへの周知と、除雪作業中の事故防止の取組も求める。",
+      "url": "https://www.bousai.go.jp/setsugai/pdf/yusetsu.pdf#page=5",
+      "attachments": [],
+      "memo": "消防庁の通知一覧に掲載。発出者は中央防災会議会長（内閣総理大臣）。本文は内閣府公表資料の5ページ目から。",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-07"
     }
   ]
 }
