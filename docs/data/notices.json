@@ -29982,6 +29982,451 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20261204-mxt_chousa02-000045240-01",
+      "title": "令和９年度全国学力・学習状況調査の実施について（通知）",
+      "docNumber": "8文科教第1403号",
+      "issuedDate": "2026-12-04",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "令和９年度調査の実施要領を決定した。全校対象の教科調査をすべて端末で実施し、学校ごとの実施日の指定、予備日、特別な配慮が必要な児童生徒への対応などを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261204-mxt_chousa02-000045240-01.pdf",
+      "attachments": [
+        {
+          "name": "令和９年度の実施要領",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20261204-mxt_chousa02-000045240-02.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20261204-mxt_chousa02-000045240-03",
+      "title": "令和９年度全国学力・学習状況調査への参加及び協力について（照会）",
+      "docNumber": "8文科教第1406号",
+      "issuedDate": "2026-12-04",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "教育委員会などに、令和９年度調査への参加・協力の意向を確認する。都道府県教育委員会に市区町村分を取りまとめ、令和８年12月21日までに回答するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261204-mxt_chousa02-000045240-03.pdf",
+      "attachments": [
+        {
+          "name": "参加意向の回答様式",
+          "type": "様式・記載例",
+          "url": "https://www.mext.go.jp/content/20261204-mxt_chousa02-000045240-03.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20261021-mxt_chousa02-000045240-01",
+      "title": "令和９年度全国学力・学習状況調査のCBT方式での実施に係るサンプル問題の公開及び説明会について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-09",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "全教科の端末実施に向けて、サンプル問題を文部科学省のCBTシステムで公開した。教育委員会に学校等への周知を求め、実施準備に関する説明会も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261021-mxt_chousa02-000045240-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260930-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査の結果公表③及び調査結果の活用や取扱いについて（通知）",
+      "docNumber": "8文科教第1096号",
+      "issuedDate": "2026-09-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "第３段階として都道府県・指定都市別のデータに基づく分析結果を公表した。教育委員会や学校に、分析結果と課題を共有し、調査結果を適切に活用するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260930-mxt_chousa02-000038631-01.pdf",
+      "attachments": [
+        {
+          "name": "結果公表③の別添・参考資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/gakuryoku-chousa/zenkoku/1417152_00016.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260731-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査の結果公表②及び調査結果の活用や取扱いについて（通知）",
+      "docNumber": "8文科教第830号",
+      "issuedDate": "2026-08-03",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "第２段階として全国データに基づく分析結果を公表した。教育委員会や学校に、教育施策の検証や学習指導の改善に役立てるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260731-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260826-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査の結果公表①及び学校への提供について（通知）",
+      "docNumber": "8文科教第755号",
+      "issuedDate": "2026-07-16",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "第１段階として正答率などの全国平均を公表し、参加校や設置管理者等に結果を提供した。調査結果の活用と取扱いに関する留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260826-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "リンク先は令和８年８月26日の訂正を反映した版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260312-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査に関する準備のための「学校基本情報の確認（Ｃ）及び（Ｄ）」で登録した情報の確認及びCBT（中学校英語・児童生徒質問調査）の実施指定日の二次調整結果について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-12",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "学校の統廃合や児童生徒の転出入などを踏まえ、登録済みの学校基本情報を確認・更新するよう求める。端末で実施する調査の指定日に関する二次調整結果の確認も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260312-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260521-mxt_shuukyo03-000049639_12",
+      "title": "「高校教育改革に関する基本方針（グランドデザイン）～2040年に向けた「N-E.X.T.（ネクスト）ハイスクール構想」～」の公表について（通知）",
+      "docNumber": "7文科初第2242号",
+      "issuedDate": "2026-02-13",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "高校教育"
+      ],
+      "summary": "2040年を見据えた高校教育改革の方向性と目標を示す。都道府県に、教育委員会、知事部局、大学、地域や産業界と連携した実行計画の策定と改革先導拠点の運用を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260521-mxt_shuukyo03-000049639_12.pdf",
+      "attachments": [
+        {
+          "name": "高校教育改革の基本方針（概要）",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20260213-mxt_koukou01-000046079_04.pdf",
+          "inMain": false
+        },
+        {
+          "name": "高校教育改革の基本方針（本文）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260213-mxt_koukou01-000046079_03.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260206-mxt_chousa02-000038631-02",
+      "title": "令和８年度全国学力・学習状況調査におけるCBT方式での実施指定日の決定及び二次調整について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-02-06",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "学校が回答した希望に基づき、小学校の児童質問調査と中学校の英語・生徒質問調査の実施指定日を決定した。やむを得ず指定日に実施できない学校の二次調整方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260206-mxt_chousa02-000038631-02.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260128-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査のCBT方式での実施（中学校英語）に向けた事前検証の実施について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-28",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "中学校英語を端末で調査するため、参加する中学校等に事前検証を求める。学校設置者に準備への協力と関係校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260128-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260128-mxt_chousa02-000038631-02",
+      "title": "令和８年度全国学力・学習状況調査における児童質問調査のオンライン実施に向けた事前接続テストの実施について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-28",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "小学校段階の児童質問調査をオンラインで実施するため、参加校に事前接続テストを求める。学校のネットワークから文部科学省のCBTシステムに接続できるか確認する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260128-mxt_chousa02-000038631-02.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260116-mxt_chousa02-000038631-01",
+      "title": "令和８年度全国学力・学習状況調査において特別な配慮を必要とする生徒のためのCBTサンプル問題（中学校英語）のMEXCBTへの搭載について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-16",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "中学校英語の端末実施に向け、拡大文字やルビ振りなど特別な配慮に対応するサンプル問題を公開した。教育委員会などに関係校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260116-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260206-mxt_koukou02-000047191_02",
+      "title": "高等学校等教育改革促進事業費補助金交付要綱",
+      "docNumber": "文部科学大臣決定",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県（基金造成事業の実施主体）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "高校教育",
+        "補助金"
+      ],
+      "summary": "公立高校等の教育改革を先導する拠点づくりのため、都道府県による基金の造成を補助対象とする。交付額の算定や申請などの手続を定める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260206-mxt_koukou02-000047191_02.pdf",
+      "attachments": [
+        {
+          "name": "基金管理運営要領",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260213-mxt_koukou02-000047191_03.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260108-mxt_chousa02-000038631-01",
+      "title": "「令和８年度全国学力・学習状況調査」担当者会議での主な説明内容等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "担当者会議で説明した調査の実施方法や準備事項を、会議後に追加した内容とともに周知する。端末を使う調査に備え、教育委員会等のICT担当部署にも共有を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260108-mxt_chousa02-000038631-01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20251217-mxt_chousa02-000038631-02",
+      "title": "令和８年度全国学力・学習状況調査に関する準備のための「学校基本情報の確認（Ｃ）・（Ｄ）」及びCBT方式での実施に関する実施希望日の調査について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-19",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、国公立大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "参加校に学校基本情報と端末で実施する調査の希望日を回答するよう求める。中学校には、英語調査で使用できるヘッドセットの保有数の確認も求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251217-mxt_chousa02-000038631-02.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
