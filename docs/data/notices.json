@@ -31162,6 +31162,39 @@
       "memo": "総務省・文部科学省の連名通知。地方自治法第245条の4第1項に基づく技術的助言。",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "fdma-tutibunn20260609",
+      "title": "住宅用火災警報器の設置促進及び維持管理に係る優良事例の展開について",
+      "docNumber": "消防予第205号",
+      "issuedDate": "2026-06-08",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "火災予防"
+      ],
+      "summary": "住宅用火災警報器の設置促進や維持管理に関する消防本部の取組事例を共有する。自治体や消防本部に、事例を参考にしながら地域の関係機関や団体と連携し、設置や維持管理をさらに進めるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/tutibunn20260609.pdf",
+      "attachments": [
+        {
+          "name": "別添 住宅火災死者数の将来推計について",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/tutibunn20260609.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
