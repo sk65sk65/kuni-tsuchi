@@ -31195,6 +31195,52 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-jsa_00057",
+      "title": "冬山登山の事故防止について（通知）",
+      "docNumber": "8ス庁第1687号",
+      "issuedDate": "2026-12-02",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長、各都道府県・指定都市教育委員会教育長、各国公私立大学長、附属学校を置く各公立大学法人の理事長、各国公私立高等専門学校長、構造改革特別区域法第12条第1項の認定を受けた各地方公共団体の長、日本山岳・スポーツクライミング協会会長、全国高等学校体育連盟会長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校安全",
+        "スポーツ"
+      ],
+      "summary": "自治体や教育委員会などに、冬山登山の事故防止に関する資料を管内の学校や関係機関に周知し、連携して安全対策を徹底するよう求める。高校生等の冬山登山は原則として行わない扱いを改めて示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/b_menu/hakusho/nc/jsa_00057.html",
+      "attachments": [
+        {
+          "name": "別添1 冬山登山の警告文",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/content/20261202-spt_kensport01-000053680_01.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 平成29年度 冬山登山の事故防止について（通知）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/b_menu/hakusho/nc/1398952.htm",
+          "inMain": false
+        },
+        {
+          "name": "参考 登山届フォーム",
+          "type": "様式・記載例",
+          "url": "https://www.mext.go.jp/sports/content/20251203-spt_kensport01-000046161_02.docx",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
