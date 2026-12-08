@@ -30843,6 +30843,187 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20261020-mxt_sisetujo_100001895-1",
+      "title": "エコスクール・プラスに係る計画書（令和８年度追加募集）の提出について（通知）",
+      "docNumber": "8施施助第26号",
+      "issuedDate": "2026-10-19",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会の施設・指導事務主管課長、各都道府県の生涯学習・社会教育、民生、林業政策、建築行政、環境・エネルギー主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "環境に配慮した学校施設の整備と環境教育を進めるエコスクール・プラスの追加募集を案内する。都道府県の関係部局に検討を求め、認定を受けるための計画書の提出方法や支援制度の留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261020-mxt_sisetujo_100001895-1.pdf",
+      "attachments": [],
+      "memo": "関係府省庁の連名通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-1413885_00007",
+      "title": "公立小学校・中学校の適正規模・適正配置等に関する手引の改訂等について（通知）",
+      "docNumber": "8文科初第1125号",
+      "issuedDate": "2026-08-05",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、各国公私立大学長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "公立小中学校の規模や配置を検討するための手引を改訂した。近隣市町村や首長部局との連携、通学手段の確保を重視し、統合・存続のいずれの場合も市町村が計画を策定することが重要と示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/tekisei/1413885_00007.htm",
+      "attachments": [
+        {
+          "name": "改訂版の手引",
+          "type": "改正後全文",
+          "url": "https://www.mext.go.jp/content/20260803-mtx_syoto02-000051341-1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260430-ope_dev04-3-unyou",
+      "title": "学校施設環境改善交付金交付要綱",
+      "docNumber": "8文科施第49号",
+      "issuedDate": "2026-04-13",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "施設整備計画を作成する地方公共団体",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "自治体の施設整備計画に基づく事業を対象とする学校施設環境改善交付金の要綱。交付対象事業や、交付額の算定、申請等の手続を定める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyosei/unyou/20260430-ope_dev04-3.pdf",
+      "attachments": [],
+      "memo": "発出日欄は公表された要綱の最終改正日。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260813-ope_dev03-1",
+      "title": "公立学校施設費国庫負担金等に関する関係法令等の運用細目",
+      "docNumber": "8文科施第63号",
+      "issuedDate": "2026-04-13",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "公立学校施設の整備・災害復旧を行う地方公共団体",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "公立学校施設の整備費や災害復旧費に係る国庫負担金等の取扱いを定める。関連法令に基づき、事業の区分、費用の算定や手続の細目を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyosei/unyou/20260813-ope_dev03-1.pdf",
+      "attachments": [],
+      "memo": "発出日欄は公表された運用細目の最終改正日。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260331-mxt_sisetujo-100003148_01",
+      "title": "公立学校施設整備費補助金等に係る財産処分の承認等について（通知）",
+      "docNumber": "7文科施第1190号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "国庫補助等で整備した公立学校施設の用途変更、譲渡、貸付け、取壊しなどに関する財産処分手続を示す。承認が必要な場合や、一定の要件を満たす場合に報告で済む手続を整理する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260331-mxt_sisetujo-100003148_01.pdf",
+      "attachments": [
+        {
+          "name": "財産処分手続の必要書類一覧",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260331-mxt_sisetujo-100003148_04.pdf",
+          "inMain": false
+        },
+        {
+          "name": "財産処分手続ハンドブック",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260331-mxt_sisetujo-100003148_05.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260326-mxt_sisetuki-000009392_2",
+      "title": "個別施設毎の長寿命化計画に係る調査等の結果について（通知）",
+      "docNumber": "7施施企第72号",
+      "issuedDate": "2026-03-23",
+      "ministry": "文部科学省",
+      "bureau": "文教施設企画・防災部",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会施設主管課長、各都道府県の社会教育施設・スポーツ施設・文化会館等主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設"
+      ],
+      "summary": "公立文教施設の長寿命化計画と施設点検に関する調査結果を通知する。施設設置者に計画の策定・充実と適切な点検を求め、都道府県に市区町村への周知と指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260326-mxt_sisetuki-000009392_2.pdf",
+      "attachments": [
+        {
+          "name": "施設区分ごとの調査結果等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260326-mxt_sisetuki-000009392_2.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "文部科学省・スポーツ庁・文化庁の連名通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
