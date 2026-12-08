@@ -30721,6 +30721,128 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-1417343_00065",
+      "title": "令和８年秋の全国交通安全運動の実施について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事・指定都市市長、関係大学・学校法人等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "秋の全国交通安全運動に合わせ、学校での交通安全教育を充実させるよう求める。警察や道路管理者などと連携し、通学路の安全確保を進めるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00065.htm",
+      "attachments": [
+        {
+          "name": "秋の全国交通安全運動推進要綱",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260820-mext_kyosei01_000051673_1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260424-mxt_kyoikujinzai02-000011979_01",
+      "title": "「教育職員等による児童生徒性暴力等の防止等に関する法律」の附則に定める法の施行後３年見直しに伴う「教育職員等による児童生徒性暴力等の防止等に関する基本的な指針」の改訂等について",
+      "docNumber": "8文科教第340号",
+      "issuedDate": "2026-04-24",
+      "ministry": "文部科学省",
+      "bureau": "文部科学省（事務次官通知）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、各指定都市・中核市市長、認定地方公共団体、関係学校法人、大学・教員養成機関の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "法の施行後３年の見直しを踏まえ、児童生徒を守るための基本指針を改訂した。教育委員会や学校等に、未然防止や早期把握、相談体制、児童生徒への支援に関する留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260424-mxt_kyoikujinzai02-000011979_01.pdf",
+      "attachments": [
+        {
+          "name": "改訂後の基本指針",
+          "type": "改正後全文",
+          "url": "https://www.mext.go.jp/content/20260424-mxt_kyoikujinzai02-000011979_03.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260327-mxt_kyoikujinzai02-000011979_01",
+      "title": "「教育職員等による児童生徒性暴力等の防止等に関する法律」に基づくデータベースの活用徹底について",
+      "docNumber": "7初教職第12号",
+      "issuedDate": "2026-03-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教職員人事主管課長、都道府県認定こども園・私立学校主管課長、認定地方公共団体・学校法人・大学法人の関係課長、各都道府県教育委員会教員免許事務主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員人事"
+      ],
+      "summary": "教育職員等の採用時に、特定免許状失効者等のデータベースを法に基づき確認するよう改めて求める。登録と利用に関する留意事項や、手順を説明する資料も周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260327-mxt_kyoikujinzai02-000011979_01.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20251223-mxt_kyoikujinzai01-000011979_1",
+      "title": "「教育職員等による児童生徒性暴力等の防止等に関する法律」に基づくデータベースの活用状況等調査の結果を踏まえたデータベースの活用徹底について",
+      "docNumber": "7初教職第6号",
+      "issuedDate": "2025-12-23",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教職員人事主管課長、都道府県認定こども園・私立学校主管課長、認定地方公共団体・学校法人・大学法人の関係課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員人事"
+      ],
+      "summary": "特定免許状失効者等のデータベースに関する登録・活用状況の調査結果を周知する。教育職員等を採用する際の法定の確認手続を徹底し、未登録や未活用の是正を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251223-mxt_kyoikujinzai01-000011979_1.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
