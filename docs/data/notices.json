@@ -30427,6 +30427,300 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20261201-mxt_kyokasyo01-000045017_1",
+      "title": "デジタルな形態を含む教科書の発行・採択等に関する指針",
+      "docNumber": "文部科学大臣決定",
+      "issuedDate": "2026-12-01",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "教科書の採択権者（教育委員会・学校長）、教科書発行者等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教科書"
+      ],
+      "summary": "紙とデジタルを組み合わせた教科書を基本に、学年や学習場面に応じた活用の考え方を示す。教科書を発行する事業者と、採択する教育委員会・学校長等の留意事項をまとめた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261201-mxt_kyokasyo01-000045017_1.pdf",
+      "attachments": [
+        {
+          "name": "指針の概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20261201-mxt_kyokasyo01-000045017_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "教育委員会等の採択権者が参照する大臣決定の指針。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260824-spt_oripara-000037224-001",
+      "title": "休業日明けの時期等における熱中症事故の防止について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、都道府県私立学校主管課、関係大学・学校法人、認定地方公共団体、厚生労働省等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "夏季休業明けは児童生徒が暑さや活動に慣れていないことを踏まえ、学校や設置者に熱中症対策を再確認するよう求める。学校向けのチェックリストや水筒の持ち歩きに関する事故防止資料も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20260824-spt_oripara-000037224-001.pdf",
+      "attachments": [
+        {
+          "name": "熱中症対策チェックリスト等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/content/20260824-spt_oripara-000037224-001.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260615-spt_oripara-000037224-018",
+      "title": "総合型地域スポーツクラブ登録・認証制度について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-04",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県スポーツ主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "地域スポーツ"
+      ],
+      "summary": "総合型地域スポーツクラブの登録制度と、部活動の地域展開や障害者スポーツ推進に関する認証制度の運用を周知する。都道府県にクラブとの連携や、市区町村の担当課への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20260615-spt_oripara-000037224-018.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260602-mxt_kyokasyo01-000048815_4_1",
+      "title": "令和９年度使用文部科学省検定済教科書及び文部科学省著作教科書の需要数報告に当たっての留意事項等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-01",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会教科書関係事務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教科書"
+      ],
+      "summary": "令和９年度に使う検定済教科書・文部科学省著作教科書の需要数の報告方法と留意事項を示す。都道府県教育委員会に、管内市区町村と学校への周知や、報告漏れ・誤りを防ぐための指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260602-mxt_kyokasyo01-000048815_4_1.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260615-spt_oripara-000037224-007",
+      "title": "水泳等の事故防止について（通知）",
+      "docNumber": "8ス庁第224号",
+      "issuedDate": "2026-04-28",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長、各都道府県・指定都市教育委員会教育長、関係大学法人・学校等、認定地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "夏季を前に、プール施設・設備の安全点検と監視体制の徹底を求める。不備が見つかった施設では、安全対策がとられるまで使用を中止するよう求め、水難事故防止と衛生管理にも注意を促す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20260615-spt_oripara-000037224-007.pdf",
+      "attachments": [
+        {
+          "name": "プールの安全標準指針等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/content/20260615-spt_oripara-000037224-007.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260615-spt_oripara-000037224-008",
+      "title": "スポーツ活動における熱中症事故の防止について（依頼）",
+      "docNumber": "8ス健ス第10号",
+      "issuedDate": "2026-04-28",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県スポーツ主管課・スポーツ施設主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "地域スポーツ"
+      ],
+      "summary": "スポーツ活動中の熱中症を防ぐため、暑さに慣れていない時期への配慮や、安全対策資料の活用などを求める。都道府県に市区町村のスポーツ・施設担当課への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20260615-spt_oripara-000037224-008.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260408-mxt_kyokasyo01-000048815_1",
+      "title": "教科書採択における公正確保の徹底等について（通知）",
+      "docNumber": "7文科初第2868号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教科書"
+      ],
+      "summary": "教科書を採択する教育委員会や学校長に、公正で透明な手続と、採択結果・理由についての説明責任を求める。発行者からの不当な利益供与などにより採択の公正さが損なわれないよう、留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260408-mxt_kyokasyo01-000048815_1.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260408-mxt_kyokasyo01-000048815_2",
+      "title": "令和９年度使用教科書の採択事務処理について（通知）",
+      "docNumber": "7初教科第21号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会教科書関係事務主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教科書"
+      ],
+      "summary": "令和９年度に使う教科書の採択事務を進める際の留意事項を示す。採択と需要数報告の情報をまとめたポータルを案内し、管内市区町村教育委員会と学校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260408-mxt_kyokasyo01-000048815_2.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260615-spt_oripara-000037224-009",
+      "title": "学校における体育活動中の体罰・ハラスメント等の根絶及び事故防止について",
+      "docNumber": "7ス政策第19号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校体育主管課長、都道府県私立学校主管課長、関係大学法人・高等専門学校等、認定地方公共団体の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "体育の授業、運動会、部活動などでの体罰・ハラスメント等の根絶と事故防止について、学校に必要な取組を徹底するよう求める。教育委員会等に、学校の体育活動に関わる関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20260615-spt_oripara-000037224-009.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20251226-spt_oripara-000046627_005",
+      "title": "「部活動改革及び地域クラブ活動の推進等に関する総合的なガイドライン」の策定について（通知）",
+      "docNumber": "7ス庁第1839号",
+      "issuedDate": "2025-12-22",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁・文化庁・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長、各都道府県・指定都市教育委員会教育長、関係大学法人・学校等、認定地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "部活動"
+      ],
+      "summary": "令和８年度から令和13年度の改革実行期間における、部活動の地域展開と地域クラブ活動の推進方針を示す。地域クラブの認定制度や、自治体・学校等の役割、生徒の活動機会と安全の確保に関する方針をまとめた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/content/20251226-spt_oripara-000046627_005.pdf",
+      "attachments": [
+        {
+          "name": "ガイドラインの概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/sports/content/20251226-spt_oripara-000046627_001.pdf",
+          "inMain": false
+        },
+        {
+          "name": "ガイドライン本文・別冊資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/content/20251226-spt_oripara-000046627_00234.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
