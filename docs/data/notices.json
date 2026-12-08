@@ -31024,6 +31024,118 @@
       "memo": "文部科学省・スポーツ庁・文化庁の連名通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260907-kyoikujinzai-000011998",
+      "title": "教員採用選考試験の実施に関する留意点等について（通知）",
+      "docNumber": "8初職第29号",
+      "issuedDate": "2026-08-10",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県教育委員会教職員人事主管課長、各指定都市教育委員会教職員人事主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員"
+      ],
+      "summary": "公立学校教員の採用選考について、令和9年度以降に実施する第一次選考の日程や、複数回実施・大学3年生等を対象とする選考の留意点を示す。大学との調整、多様な経験を持つ人材の採用、第一次選考の自治体間での共同実施にも触れている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260907-kyoikujinzai-000011998.pdf",
+      "attachments": [
+        {
+          "name": "教員採用選考等に関する別添資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260907-kyoikujinzai-000011998.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260717-mxt_zaimu-000051099_1",
+      "title": "学校における補助教材及び学用品等に係る保護者等の負担軽減策の事例周知について（事務連絡）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-17",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育長、各指定都市教育長、各都道府県知事、附属学校を置く各国公立大学法人の長、構造改革特別区域法第12条第1項の認定を受けた各地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援"
+      ],
+      "summary": "教材の学校備品化、学校指定品の見直し、制服や教材の再利用など、保護者の負担を軽減する事例を示す。教育委員会等に、教材や学用品の必要性を見直し、特定の職員に管理負担が集中しないよう配慮しながら、地域の実情に合った取組を検討するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260717-mxt_zaimu-000051099_1.pdf",
+      "attachments": [
+        {
+          "name": "別添1　学校における補助教材及び学用品等に係る保護者等の負担軽減策の事例",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260717-mxt_zaimu-000051099_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2　教育委員会が取り組んでいる事例の詳細について",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260717-mxt_zaimu-000051099_3.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3　PTA関係団体への協力依頼",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260717-mxt_zaimu-000051099_4.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260303-mxt_syoto01-000046407_1",
+      "title": "令和6年度公立学校教職員の人事行政状況調査結果等に係る留意事項について（通知）",
+      "docNumber": "7文科初第2106号",
+      "issuedDate": "2026-01-28",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各指定都市教育委員会教育長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員"
+      ],
+      "summary": "公立学校教職員の人事行政状況調査を踏まえ、メンタルヘルス不調の予防や早期対応、労働安全衛生、懲戒処分、人事評価などの留意事項を示す。都道府県教育委員会に域内の市区町村教育委員会への周知と取組の促進を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260303-mxt_syoto01-000046407_1.pdf",
+      "attachments": [
+        {
+          "name": "通知の概要",
+          "type": "概要資料",
+          "url": "https://www.mext.go.jp/content/20260220-mxt_syoto01-000046407_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
