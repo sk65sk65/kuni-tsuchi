@@ -29786,6 +29786,202 @@
       "summaryBy": "ai",
       "addedBy": "manual",
       "addedDate": "2026-12-07"
+    },
+    {
+      "id": "mext-20260529-mxt_kyokoku-100013413_001",
+      "title": "令和８年度「外国人児童生徒等教育アドバイザー」の派遣申請について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-29",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会外国人児童生徒等教育主管課、教職課程を置く各国公私立大学",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "日本語教育"
+      ],
+      "summary": "地方公共団体や大学等を対象に、外国人児童生徒等の教育体制づくりなどを支援する専門家の派遣申請を受け付ける。都道府県・指定都市教育委員会に関係部署への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260529-mxt_kyokoku-100013413_001.pdf",
+      "attachments": [
+        {
+          "name": "派遣運用細則",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260529-mxt_kyokoku-100013413_003.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260427-mxt_kenshoku-000031776_2",
+      "title": "学校等におけるアナフィラキシーショック時のアドレナリン点鼻液（ネフィー®）の投与について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-16",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市等の保育や児童福祉の担当課、教育委員会の学校保健・幼稚園事務等の担当課、関係学校法人・大学法人等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "学校、幼稚園、保育所、認定こども園などでの緊急時の対応に関する厚生労働省への照会と回答を周知する。施設での対応体制の整備について留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260427-mxt_kenshoku-000031776_2.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁・文部科学省の連名。照会・回答は本文PDFに収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-1416686_00041",
+      "title": "児童生徒等の登下校時の安全確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-01",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、自治体の認定こども園・私立学校等の担当課、関係学校法人・大学等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "新学期の登下校時の事故を防ぐため、家庭や地域と連携した安全教育と見守りを進めるよう求める。自転車の交通反則通告制度の導入を踏まえた交通安全教育も求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1416686_00041.htm",
+      "attachments": [
+        {
+          "name": "事務連絡本文",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260420-mxt_kyousei01-000049289.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-1416686_00039",
+      "title": "令和８年春の全国交通安全運動の実施について（依頼）",
+      "docNumber": "7文科教第1823号",
+      "issuedDate": "2026-03-06",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事・指定都市市長、関係大学・学校法人・機関等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "学校での交通安全教育を充実させ、警察や道路管理者などと連携して通学路の安全確保に努めるよう求める。幼稚園や認定こども園での安全教育や、通学路の点検に関する留意事項も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1416686_00039.htm",
+      "attachments": [
+        {
+          "name": "春の全国交通安全運動推進要綱",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260310-mxt_kyousei02-000048099_01.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260324-mxt_kenshoku-100000613_01",
+      "title": "学校環境衛生基準の一部改正について（通知）",
+      "docNumber": "7文科教第1746号",
+      "issuedDate": "2026-02-27",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、関係地方公共団体・大学法人・学校法人等",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "学校環境衛生基準のうち、室内空気中のエチルベンゼンの基準値と、揮発性有機化合物の測定方法の記載を改める。改正基準は令和８年４月１日から施行され、幼保連携型認定こども園を含む関係施設への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260324-mxt_kenshoku-100000613_01.pdf",
+      "attachments": [
+        {
+          "name": "改正告示",
+          "type": "法令・告示の本文",
+          "url": "https://www.mext.go.jp/content/20260324-mxt_kenshoku-100000613_02.pdf",
+          "inMain": false
+        },
+        {
+          "name": "改正反映後の学校環境衛生基準",
+          "type": "改正後全文",
+          "url": "https://www.mext.go.jp/content/20260324-mxt_kenshoku-100000613_03.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-1416686_00038",
+      "title": "「自転車の交通安全教育ガイドライン」の周知・活用の推進について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校安全主管課、都道府県私立学校主管課、関係自治体・大学法人・高等専門学校等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全"
+      ],
+      "summary": "年齢や生活段階に応じた自転車の交通安全教育の目標と内容を示すガイドラインを周知する。教育委員会に、学校での指導や地域と連携した交通安全教育への活用を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1416686_00038.htm",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
