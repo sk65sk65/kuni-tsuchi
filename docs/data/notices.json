@@ -31241,6 +31241,40 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20251212-mxt_daigakuc02-000005144_2",
+      "title": "大学入学者選抜における不正行為防止に係る周知について（依頼）",
+      "docNumber": "7文科高第1263号",
+      "issuedDate": "2025-12-11",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、高等学校を設置する学校設置会社を所轄する構造改革特別区域法第12条第1項の認定を受けた各地方公共団体の長、各国公立附属学校の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "入学者選抜"
+      ],
+      "summary": "大学入試の不正行為を防ぐため、教育委員会等に、受験生が募集要項などで不正行為の取扱いを事前に確認するよう注意喚起を依頼する。都道府県・指定都市教育委員会には所管の高校や域内の市区町村教育委員会などへの周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251212-mxt_daigakuc02-000005144_2.pdf",
+      "attachments": [
+        {
+          "name": "注意喚起用資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20251212-mxt_daigakuc02-000005144_5.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-08"
     }
   ]
 }
