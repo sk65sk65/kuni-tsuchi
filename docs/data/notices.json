@@ -31643,6 +31643,41 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260409-mxt_kyousei01-000047289_4",
+      "title": "性的ディープフェイクによる児童生徒の被害・加害防止のための広報啓発資料の活用等について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-12",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の指導事務主管課及び学校安全主管課、各都道府県私立学校主管課、附属学校を置く各国公立大学法人担当課、特区認定を受けた関係地方公共団体の担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "児童生徒の安全",
+        "情報モラル"
+      ],
+      "summary": "児童生徒の性的ディープフェイク被害・加害を防ぐため、教育委員会等に広報啓発資料の活用と学校への周知を求める。事案が起きた場合には、警察との連携、被害を受けた児童生徒への支援、加害児童生徒への指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260409-mxt_kyousei01-000047289_4.pdf",
+      "attachments": [
+        {
+          "name": "参考資料1〜5 啓発チラシ・学校向け資料等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260409-mxt_kyousei01-000047289_4.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
