@@ -31745,6 +31745,45 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260408-mxt_syoto01-000044454_05",
+      "title": "公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律の一部を改正する法律等の施行通知の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-08",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各都道府県教育委員会教育長、各指定都市市長、各指定都市教育委員会教育長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員"
+      ],
+      "summary": "公立中学校等の学級編制の標準を段階的に35人へ引き下げる経過措置について、4月1日付け施行通知が引用した改正法と政令の条番号を訂正する。都道府県教育委員会に、域内の市区町村教育委員会への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260408-mxt_syoto01-000044454_05.pdf",
+      "attachments": [
+        {
+          "name": "正誤表",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260408-mxt_syoto01-000044454_05.pdf",
+          "inMain": true
+        },
+        {
+          "name": "関連 4月1日付け施行通知（8文科初第32号）",
+          "type": "通知本文",
+          "url": "https://www.mext.go.jp/content/20260408-mxt_syoto01-000044454_06.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
