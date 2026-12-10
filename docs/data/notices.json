@@ -31853,6 +31853,46 @@
       "memo": "文部科学省の資料には事務連絡の抜粋を掲載。全文は北海道教育委員会の周知文に添付された写し（PDFの2ページ目から）。",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260312_policies_boshihoken_tsuuchi_2026_06",
+      "title": "こどもの性と健康に関する普及啓発等の取組のさらなる充実について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-11",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・市区町村の母子保健主管部局、各都道府県・指定都市教育委員会学校保健担当課、各都道府県私立学校主管部課、国公立大学法人附属学校事務主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校保健",
+        "母子保健"
+      ],
+      "summary": "学校に、児童生徒の発達段階に応じた性と健康に関する指導を進めるよう求める。自治体には、教育委員会と母子保健部局が連携し、医師や助産師などの協力を得て啓発や相談支援を充実させるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/312634d2/20260312_policies_boshihoken_tsuuchi_2026_06.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 成育医療等の提供に関する基本的な方針（抜粋）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/312634d2/20260312_policies_boshihoken_tsuuchi_2026_06.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 プレコンセプションケア推進５か年計画（抜粋）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/312634d2/20260312_policies_boshihoken_tsuuchi_2026_06.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "原文は連名の発出元であるこども家庭庁の掲載PDF。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
