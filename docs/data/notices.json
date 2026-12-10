@@ -31349,6 +31349,130 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-08"
+    },
+    {
+      "id": "mext-20260316-mxt_syogai01-000044501_001",
+      "title": "専修学校の専門課程又は専攻科のうち、当該課程を修了した者が大学（短期大学を除く。）の専攻科又は大学院への入学に関し大学を卒業した者と同等以上の学力があると認められるものに係る基準に関する告示の公布について（通知）",
+      "docNumber": "7文科教第1461号",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各都道府県知事、各国公私立大学・高等専門学校の長、大学を設置する地方公共団体の長、各公立大学法人等の関係機関・団体、厚生労働省関係局長",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "専修学校の専門課程を大学院等の入学資格の対象に指定する基準に、第三者評価の結果の公表を加える。一定の要件を満たす専攻科も指定できるよう基準を定め、都道府県に所管・所轄の専修学校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260316-mxt_syogai01-000044501_001.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正告示本文",
+          "type": "法令・告示の本文",
+          "url": "https://www.mext.go.jp/content/20260316-mxt_syogai01-000044501_002.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260916-mxt_syogai01-000044501_01",
+      "title": "学校教育法の一部を改正する法律の施行に伴う文部科学省関係告示の整備等に関する告示の公布について（通知）",
+      "docNumber": "7文科教第2209号",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各都道府県知事、各国公私立大学・高等専門学校の長、大学を設置する地方公共団体の長、各公立大学法人等の関係機関・団体、厚生労働省関係局長",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "専修学校の制度改正に伴い、大学等で単位として認められる学修や、職業実践専門課程・キャリア形成促進プログラムなどの認定に関する告示を改める。都道府県に所管・所轄の専修学校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260916-mxt_syogai01-000044501_01.pdf",
+      "attachments": [
+        {
+          "name": "別添1 改正告示本文",
+          "type": "法令・告示の本文",
+          "url": "https://www.mext.go.jp/content/20260916-mxt_syogai01-000044501_02.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260513-mxt_syogai01-000024670_005",
+      "title": "専修学校における外国人留学生の在籍管理等について（依頼）",
+      "docNumber": "8教生推第16号",
+      "issuedDate": "2026-04-27",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県専修学校主管課長、各都道府県教育委員会専修学校主管課長、専修学校を置く国立大学法人担当課長、厚生労働省医政局医療経営支援課長・社会・援護局障害保健福祉部企画課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "都道府県などの所轄庁に、専修学校の外国人留学生の受入れ・在籍管理状況を報告で把握し、管理が不十分な学校を指導するよう求める。同意した所轄庁は文部科学省との共同調査で状況を把握できる。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260513-mxt_syogai01-000024670_005.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260511-mxt_syogai01-000024670_001",
+      "title": "各種学校における遠隔授業の取扱いについて（通知）",
+      "docNumber": "8教生推第18号",
+      "issuedDate": "2026-05-08",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "各種学校"
+      ],
+      "summary": "各種学校で遠隔授業を行う場合の留意事項を示す。都道府県知事と教育委員会に、設置認可や指導・助言の際に内容を踏まえ、所管・所轄の学校へ周知するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260511-mxt_syogai01-000024670_001.pdf",
+      "attachments": [
+        {
+          "name": "別紙 遠隔授業を実施する際の留意事項",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260511-mxt_syogai01-000024670_001.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
