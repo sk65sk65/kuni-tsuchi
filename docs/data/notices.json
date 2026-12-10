@@ -31712,6 +31712,39 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mhlw-T261208I0020",
+      "title": "「ヘルスケアアプリに係る広告表現の取扱い等について」の送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-07",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県、各保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品・医療機器",
+        "広告"
+      ],
+      "summary": "厚生労働省が、医療機器に該当しないヘルスケアアプリの広告表現に関する民間団体の資料を、自治体の衛生主管部局に参考情報として送付した。資料は、診断や治療をうたうなど医療機器と誤認されるおそれのある表現と、日常の健康管理を支援する表現の例を示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261208I0020.pdf",
+      "attachments": [
+        {
+          "name": "別添 ヘルスケアアプリに係る広告表現の取扱い等について",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261208I0020.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
