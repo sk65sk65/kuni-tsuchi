@@ -31678,6 +31678,40 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "id": "mext-20260316_mxt_shuukyo01-000013393_1",
+      "title": "文部科学省CBTシステム（MEXCBT：メクビット）の活用促進について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-19",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会担当課、各都道府県私立学校担当課、特区認定を受けた地方公共団体の学校設置会社担当課、附属学校を置く国公立大学法人の附属学校事務担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育ICT"
+      ],
+      "summary": "教育委員会等に、授業・家庭学習や自治体独自の学力調査でMEXCBTを活用し、関係する学校等へ周知するよう求める。利用対象校、利用申込の手続き、登録済みの学校の継続利用について案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260316_mxt_shuukyo01-000013393_1.pdf",
+      "attachments": [
+        {
+          "name": "別添 MEXCBTの利用申込について",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260316_mxt_shuukyo01-000013393_1.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10"
     }
   ]
 }
