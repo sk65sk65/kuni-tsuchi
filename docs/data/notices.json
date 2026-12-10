@@ -31893,6 +31893,78 @@
       "memo": "原文は連名の発出元であるこども家庭庁の掲載PDF。",
       "addedBy": "manual",
       "addedDate": "2026-12-10"
+    },
+    {
+      "docNumber": "事務連絡",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "memo": "文部科学省の行政担当者向け資料に収録された事務連絡を掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10",
+      "id": "mext-20260226-school-health-posters",
+      "title": "脊柱側弯症及び近視への理解促進に係るポスターの送付について",
+      "issuedDate": "2026-02-26",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県教育委員会学校保健主管課、各区市町村教育委員会学校保健主管課",
+      "fields": [
+        "学校保健"
+      ],
+      "summary": "小中学生向けに、脊柱側弯症と近視について理解を深めるためのポスターを作成した。都道府県・市区町村教育委員会に、所管の小中学校、義務教育学校、中等教育学校への配布を求める。",
+      "url": "https://www.mext.go.jp/content/20260610-mxt_kenshoku-000018564_0102.pdf#page=6",
+      "attachments": [
+        {
+          "name": "脊柱側弯症対策",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/kenko/hoken/1370005_00008.htm",
+          "inMain": false
+        },
+        {
+          "name": "近視対策",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/kenko/hoken/1370005_00009.htm",
+          "inMain": false
+        }
+      ]
+    },
+    {
+      "docNumber": "事務連絡",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "summaryBy": "ai",
+      "memo": "文部科学省の行政担当者向け資料に収録された事務連絡を掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-10",
+      "id": "mext-20260526-fragrance-poster",
+      "title": "「その香り困っている人もいます」ポスターの更新について（周知）",
+      "issuedDate": "2026-05-26",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会学校保健主管課、都道府県の私立学校・専修学校等の担当課、大学・高等専門学校等の事務局、学校設置会社担当課等",
+      "fields": [
+        "学校保健",
+        "学校環境衛生"
+      ],
+      "summary": "香りへの配慮を呼びかける啓発ポスターに、関係省庁としてこども家庭庁と国土交通省が加わったことを周知する。教育委員会などに、教育関係機関への周知と、学校でのポスター掲示などを通じた普及啓発への協力を求める。",
+      "url": "https://www.mext.go.jp/content/20260610-mxt_kenshoku-000018564_0103.pdf#page=37",
+      "attachments": [
+        {
+          "name": "「その香り困っている人もいます」啓発ポスター",
+          "type": "参考資料",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_safety/other/assets/consumer_safety_cms205_260514_01.pdf",
+          "inMain": false
+        }
+      ]
     }
   ]
 }
