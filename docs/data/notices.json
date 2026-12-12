@@ -32092,6 +32092,32 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-12"
+    },
+    {
+      "id": "mhlw-000507911",
+      "title": "院内感染対策サーベイランス事業（JANIS）のシステム停止期間中における参加登録等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-12",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局、保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "診療報酬"
+      ],
+      "summary": "院内感染対策サーベイランス（JANIS）のシステム停止でデータを提出できない期間も、医療機関の参加登録と発行済みの参加証明書は有効とする。停止を理由とする施設基準の届出の取下げ等は不要で、サーベイランス強化加算等は引き続き算定できると示す。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/shikoku/000507911.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-13"
     }
   ]
 }
