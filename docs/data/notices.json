@@ -32118,6 +32118,91 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-13"
+    },
+    {
+      "id": "mhlw-001739256",
+      "title": "「社会福祉法等の一部を改正する法律」（令和８年法律第51号）による改正後の社会福祉法（昭和26年法律第45号）等において新設された協議会の基本的な考え方について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局、老健局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の民生、障害保健福祉、児童福祉、介護保険主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "社会福祉",
+        "障害福祉",
+        "介護保険"
+      ],
+      "summary": "改正社会福祉法等で新設された福祉人材確保、介護の生産性向上、障害福祉・障害児支援の生産性向上に関する3つの協議会について、役割や運営の考え方を示す。自治体に令和8年度中の準備と管内市町村・関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12200000/001739256.pdf",
+      "attachments": [],
+      "memo": "福祉人材確保と介護の協議会に関する規定は令和9年4月1日施行。障害福祉の協議会に関する規定は政令で定める日に施行。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-13"
+    },
+    {
+      "id": "mhlw-001706147",
+      "title": "障害福祉分野の生産性向上に関する各種資料の公表について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市・児童相談所設置市の障害保健福祉・児童福祉主管部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "児童福祉"
+      ],
+      "summary": "障害福祉現場の業務改善や介護テクノロジーの活用、都道府県サポートセンターの設置・運営に関する資料を案内し、自治体に管内への周知を求める。センター設置済みの都道府県には、センターの概要と窓口を掲載したページの報告を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12200000/001706147.pdf",
+      "attachments": [
+        {
+          "name": "生産性向上に関する資料の掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/seisansei/index.html",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-13"
+    },
+    {
+      "id": "mhlw-001673325",
+      "title": "障害福祉分野における協働化等の取組について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-13",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉主管課（室）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉"
+      ],
+      "summary": "小規模な障害福祉事業所などが人材確保や経営基盤の強化に共同で取り組んだ事例を紹介する。自治体に、地域の課題解決に向けた活用と管内市町村・障害福祉サービス事業所等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12200000/001673325.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-13"
     }
   ]
 }
