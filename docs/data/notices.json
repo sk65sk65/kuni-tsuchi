@@ -31965,6 +31965,133 @@
           "inMain": false
         }
       ]
+    },
+    {
+      "id": "mhlw-T261209U0010",
+      "title": "人口動態調査に関する事務の処理基準について（通知）",
+      "docNumber": "政総発1208第6号",
+      "issuedDate": "2026-12-08",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官（総合政策、労使関係担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各市区町村長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-01-01",
+      "fields": [
+        "統計調査"
+      ],
+      "summary": "令和9年1月から、市区町村・保健所・都道府県が行う人口動態調査事務の処理基準を、令和9年の調査必携に基づいて定める。調査票情報の開示など、処理基準から除き技術的助言や資料提出要求として扱う事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261209U0010.pdf",
+      "attachments": [],
+      "memo": "令和8年3月25日付けの旧通知（政統発0325第4号）は令和8年12月31日で廃止。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-12"
+    },
+    {
+      "id": "mhlw-001779301",
+      "title": "承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準について",
+      "docNumber": "医薬安発1211第1号",
+      "issuedDate": "2026-12-11",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-11",
+      "fields": [
+        "医薬品",
+        "医薬品安全対策"
+      ],
+      "summary": "ICH E2D(R1)ガイドラインに基づき、承認後の医薬品の個別症例安全性報告の定義と報告基準を更新する。医療情報データベースやウェブサイト、SNSなどから得た情報の取扱いを整理し、都道府県に管内関係業者等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/11120000/001779301.pdf",
+      "attachments": [
+        {
+          "name": "別添 ICH E2D(R1)ガイドライン",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/11120000/001779301.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-12"
+    },
+    {
+      "id": "mhlw-001779302",
+      "title": "「「承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準」（ICH E2D(R1)ガイドライン）に関するQ&A」について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-11",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）薬務主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "医薬品安全対策"
+      ],
+      "summary": "改訂されたICH E2D(R1)ガイドラインに関するQ&Aを示し、都道府県に管内関係業者等への周知を求める。旧ガイドラインに関する平成17年のQ&Aは廃止する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/11120000/001779302.pdf",
+      "attachments": [
+        {
+          "name": "別紙 ICH E2D(R1)ガイドラインに関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/11120000/001779302.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-12"
+    },
+    {
+      "id": "mhlw-001779303",
+      "title": "「E2B（R3）実装ガイドに対応した市販後副作用等報告及び治験副作用等報告に関するQ&A」の改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-11",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）薬務主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "医薬品安全対策"
+      ],
+      "summary": "ICH E2D(R1)ガイドラインを踏まえ、市販後や治験の副作用等報告に関するQ&Aを改正する。報告対象となる副作用の考え方などを見直し、都道府県に管内関係業者等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/11120000/001779303.pdf",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/11120000/001779303.pdf",
+          "inMain": true
+        },
+        {
+          "name": "参考 改正後のQ&A全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/11120000/001779304.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-12"
     }
   ]
 }
