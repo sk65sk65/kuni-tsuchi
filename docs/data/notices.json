@@ -33170,8 +33170,8 @@
       "title": "「障害福祉分野における手続負担の軽減について」の一部改正について",
       "docNumber": "事務連絡",
       "issuedDate": "2025-12-26",
-      "ministry": "厚生労働省・こども家庭庁",
-      "bureau": "社会・援護局・支援局",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
       "recipients": [
         "都道府県",
         "市区町村"
@@ -33195,6 +33195,138 @@
         }
       ],
       "memo": "本文リンクは厚生労働省が掲載した改正後全文（令和6年4月12日付け事務連絡、令和7年12月26日最終改正）。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001701608",
+      "title": "「厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法の一部改正等に伴う実施上の留意事項について」の一部改正について",
+      "docNumber": "保医発0414第3号",
+      "issuedDate": "2026-04-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険主管課（部）長・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "DPCの診断群分類定義表で、喘息と乳房の悪性腫瘍に係る手術・処置等の区分を改める。旧・新通知に対応する改正内容を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001701608.pdf",
+      "attachments": [
+        {
+          "name": "別紙 診断群分類定義表",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12404000/001701608.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001701611",
+      "title": "「厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法第一項第五号の規定に基づき厚生労働大臣が別に定める者について」の一部改正について",
+      "docNumber": "保医発0414第4号",
+      "issuedDate": "2026-04-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険主管課（部）長・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "DPCの包括評価の対象外となる高額薬剤などを定めた旧・新通知の別表1を改める。対象薬剤や適応症を追加する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001701611.pdf",
+      "attachments": [
+        {
+          "name": "別添 別表1",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12404000/001701611.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730261",
+      "title": "「診療報酬請求書等の記載要領等について」の一部改正について",
+      "docNumber": "保医発0729第2号",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険主管課（部）長・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-01",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "高額療養費制度の見直しに伴い、70歳以上の低所得者Ⅱ区分の多数回該当について、指定難病等の公費負担医療に係る診療報酬明細書の特記事項欄の記載方法を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001730261.pdf",
+      "attachments": [
+        {
+          "name": "別紙 記載要領の改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12404000/001730261.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001737744",
+      "title": "「「厚生労働大臣が指定する病院の病棟における療養に要する費用の額の算定方法の一部改正等に伴う実施上の留意事項について」の一部改正について」の一部訂正について",
+      "docNumber": "保医発0812第4号",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険主管課（部）長・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "DPCの算定に関する7月14日付け通知の一部を訂正する。新旧対照表で参照する告示番号と、重症薬疹の手術・処置等の区分を正す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001737744.pdf",
+      "attachments": [
+        {
+          "name": "別添 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/12404000/001737744.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-14"
     }
