@@ -32243,6 +32243,960 @@
       "memo": "関連通知は介護保険最新情報 Vol.1549（令和8年10月26日付け）。",
       "addedBy": "manual",
       "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001678310",
+      "title": "疑義解釈資料の送付について（その1）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "抗菌薬適正使用体制加算、電子的診療情報連携体制整備加算、外来データ提出加算・充実管理加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001678310.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001678310.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001689076",
+      "title": "疑義解釈資料の送付について（その2）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-01",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子的診療情報連携体制整備加算、急性期病院一般入院基本料、重症度、医療・看護必要度などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001689076.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001689076.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。4月9日付け事務連絡などで一部が訂正されている。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001698334",
+      "title": "令和8年度診療報酬改定関連通知及び官報掲載事項の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項、施設基準、訪問看護などの通知6件を訂正し、3月5日付官報に掲載された関係告示の訂正予定を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001698334.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001698334.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001689078",
+      "title": "「疑義解釈資料の送付について（その２）」の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-09",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "4月1日付けの診療報酬改定の疑義解釈資料（その2）について、複数手術に関する問104などを訂正する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001689078.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001689078.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001693874",
+      "title": "疑義解釈資料の送付について（その3）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-20",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "施設基準の届出、包括期充実体制加算、病棟薬剤業務実施加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001693874.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001693874.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001694332",
+      "title": "疑義解釈資料の送付について（その4）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-21",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子処方箋・電子カルテ情報共有サービスに係る施設基準、重症度、医療・看護必要度、急性期病院一般入院基本料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001694332.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001694332.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001700249",
+      "title": "令和8年度診療報酬改定関連通知及び官報掲載事項の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-01",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項などの通知11件を訂正し、3月5日・27日付官報に掲載された関係告示の訂正予定を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001700249.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001700249.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001698587",
+      "title": "疑義解釈資料の送付について（その5）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-08",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子的診療情報連携体制整備加算、産科管理加算、精神科慢性身体合併症管理加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001698587.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001698587.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001703573",
+      "title": "疑義解釈資料の送付について（その6）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子的診療情報連携体制整備加算、看護師等遠隔診療補助加算、訪問看護遠隔診療補助料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001703573.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001703573.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001707505",
+      "title": "疑義解釈資料の送付について（その7）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子的診療情報連携体制整備加算、精神病棟看護・多職種協働加算、特定機能病院入院基本料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001707505.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707505.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001706045",
+      "title": "療養の給付と直接関係ないサービス等の取扱いに関する疑義解釈資料の送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "療養の給付と直接関係しないサービスに該当する予約キャンセル料の取扱いについて、疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001706045.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001706045.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001707506",
+      "title": "令和8年度診療報酬改定関連通知及び官報掲載事項の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項、施設基準、訪問看護、請求書の記載要領などの訂正と、官報掲載事項の訂正を案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001707506.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707506.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001712853",
+      "title": "疑義解釈資料の送付について（その8）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "電子的診療情報連携体制整備加算、身体的拘束最小化推進体制加算、回復期リハビリテーション入院医療管理料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001712853.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001712853.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001713779",
+      "title": "令和8年度診療報酬改定関連通知及び官報掲載事項の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-19",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項、施設基準、訪問看護ステーションの届出や請求書の記載要領に関する通知を訂正する。3月5日・18日・27日付官報に掲載された関係告示の訂正予定も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001713779.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001713779.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001716069",
+      "title": "疑義解釈資料の送付について（その9）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "特定感染症入院医療管理加算等、口腔管理連携加算、介護保険施設等連携往診加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001716069.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001716069.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001725624",
+      "title": "疑義解釈資料の送付について（その10）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "リハビリテーション・栄養・口腔連携体制加算、診療情報提供料（Ⅰ）、在宅時医学総合管理料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001725624.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001725624.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001731253",
+      "title": "疑義解釈資料の送付について（その11）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "コンタクトレンズ装用者の初診料、看護・多職種協働加算、精神科慢性身体合併症管理加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001731253.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001731253.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001731226",
+      "title": "令和8年度診療報酬改定関連通知及び官報掲載事項の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項などの通知6件を訂正する。4月2日付事務連絡で示した官報掲載事項の訂正内容も一部改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001731226.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001731226.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001744953",
+      "title": "疑義解釈資料の送付について（その12）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "特定機能病院等紹介患者受入加算、電子的診療情報連携体制整備加算、身体的拘束最小化推進体制加算などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001744953.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001744953.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001752608",
+      "title": "疑義解釈資料の送付について（その13）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-25",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "一般不妊治療管理料、包括型訪問看護療養費などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001752608.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001752608.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001757358",
+      "title": "令和8年度診療報酬改定関連通知の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-07",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "診療報酬の算定上の留意事項、施設基準、請求書の記載要領、災害時の保険診療などに関する通知5件を訂正する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001757358.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001757358.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001763780",
+      "title": "疑義解釈資料の送付について（その14）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "外来緩和ケア管理料、経皮的動脈管閉鎖セット、有床義歯・CAD/CAMブリッジなどの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001763780.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001763780.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001774430",
+      "title": "疑義解釈資料の送付について（その15）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "培養ヒト角膜内皮細胞移植術、CAD/CAMチタンブリッジなどの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001774430.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001774430.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001775725",
+      "title": "令和8年度診療報酬改定関連通知の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "3月5日付けの診療報酬の算定上の留意事項と、基本診療料・特掲診療料の施設基準および届出手続きに関する通知を訂正する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001775725.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001775725.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001778720",
+      "title": "疑義解釈資料の送付について（その16）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-10",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険主管課・後期高齢者医療主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "急性期総合体制加算、心不全再入院予防継続管理料などの算定や運用に関する疑義に回答する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001778720.pdf",
+      "attachments": [
+        {
+          "name": "別添 疑義解釈資料",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12400000/001778720.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年度診療報酬改定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001776471",
+      "title": "「基本診療料の施設基準等及びその届出に関する手続きの取扱いについて」等における「第４ 経過措置等」に掲げる施設基準の届出について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "2026年8月1日以降も算定する場合に届出が必要な施設基準と様式を示す。8月12日までに提出し、同月中に受理された場合の遡及算定も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001776471.pdf",
+      "attachments": [
+        {
+          "name": "別紙 届出が必要な施設基準の一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001776471.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001776472",
+      "title": "令和８年度診療報酬改定において経過措置を設けた施設基準の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-10",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "2026年10月1日以降も算定する場合に届出が必要な施設基準を示す。10月14日までに提出し、同月中に受理された場合の遡及算定も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001776472.pdf",
+      "attachments": [
+        {
+          "name": "別紙 届出が必要な施設基準の一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001776472.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001776473",
+      "title": "令和８年度診療報酬改定において経過措置を設けた施設基準の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-04",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "医療保険"
+      ],
+      "summary": "2027年1月1日以降も算定する場合に届出が必要な施設基準を示す。1月12日までに提出し、同月中に受理された場合の遡及算定も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001776473.pdf",
+      "attachments": [
+        {
+          "name": "別紙 届出が必要な施設基準の一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001776473.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001244741",
+      "title": "「障害福祉分野における手続負担の軽減について」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省・こども家庭庁",
+      "bureau": "社会・援護局・支援局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市・児童相談所設置市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "児童福祉"
+      ],
+      "summary": "障害福祉サービス等事業者が自治体に行う指定申請などの負担を減らすため、標準様式・標準添付書類の運用や提出方法の簡素化について、自治体への技術的助言を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12200000/001244741.pdf",
+      "attachments": [
+        {
+          "name": "令和7年12月26日最終改正後の全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12200000/001244741.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "本文リンクは厚生労働省が掲載した改正後全文（令和6年4月12日付け事務連絡、令和7年12月26日最終改正）。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
     }
   ]
 }
