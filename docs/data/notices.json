@@ -32203,6 +32203,46 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-13"
+    },
+    {
+      "id": "kaigo-1559",
+      "series": "介護保険最新情報 Vol.1559",
+      "title": "「通信機能を備えた福祉用具の取扱いに関するQ&Aについて」及び「通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について」",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-14",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の介護保険主管部局、各都道府県・市区町村の介護保険主管課（室）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "介護保険",
+        "福祉用具"
+      ],
+      "summary": "通信機能付き福祉用具について、介護保険の給付対象となる機能や費用、位置情報を扱う際の説明・同意などをQ&Aで示す。自治体に管内への周知を求め、用具の効果を調べた報告書の活用も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001779369.pdf",
+      "attachments": [
+        {
+          "name": "通信機能を備えた福祉用具の取扱いに関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001779369.pdf#page=3",
+          "inMain": true
+        },
+        {
+          "name": "通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001779369.pdf#page=14",
+          "inMain": true
+        }
+      ],
+      "memo": "関連通知は介護保険最新情報 Vol.1549（令和8年10月26日付け）。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
     }
   ]
 }
