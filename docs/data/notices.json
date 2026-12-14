@@ -33368,6 +33368,466 @@
       "memo": "令和8年4月17日付け保高発0417第1号の交付基準を一部改正。",
       "addedBy": "manual",
       "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mext-1411765_00013",
+      "title": "令和8年度全国学力・学習状況調査の実施について（通知）",
+      "docNumber": "7文科教第1370号",
+      "issuedDate": "2025-12-05",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "令和8年度調査の実施要領を定め、中学校英語のCBT方式とIRTスコアによる結果表示、学校外での受検が可能な場合、特別な配慮、調査結果の管理や公表の取扱いを示す。教育委員会などに関係学校等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/gakuryoku-chousa/zenkoku/1411765_00013.htm",
+      "attachments": [
+        {
+          "name": "令和8年度全国学力・学習状況調査に関する実施要領",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20251208-mxt_chousa02-000046236-01.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mext-20251208-mxt_chousa02-000043165-03",
+      "title": "令和８年度全国学力・学習状況調査への参加及び協力について（照会）",
+      "docNumber": "7文科教第1374号",
+      "issuedDate": "2025-12-05",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県知事、認定地方公共団体の長、附属学校を置く国公立大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学力調査"
+      ],
+      "summary": "令和8年度調査への参加・協力の意向を照会する。都道府県教育委員会などに、所管する市町村や学校の回答を取りまとめ、令和7年12月22日までに提出するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251208-mxt_chousa02-000043165-03.pdf",
+      "attachments": [
+        {
+          "name": "回答方法・回答様式",
+          "type": "様式・記載例",
+          "url": "https://www.mext.go.jp/content/20251208-mxt_chousa02-000043165-03.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001769432",
+      "title": "医療措置協定の措置に係る協定締結医療機関の運営の状況等の報告開始について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-16",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "感染症対策"
+      ],
+      "summary": "令和8年度の医療措置協定に関する平時の年次報告を、11月24日から12月22日までG-MISで受け付ける。都道府県に対し、協定を締結した管内の医療機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10800000/001769432.pdf",
+      "attachments": [
+        {
+          "name": "別紙 平時報告（年次調査）の開始について",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10800000/001768570.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001768590",
+      "title": "協定締結医療機関の協定の実施状況等の報告及び医療機関等情報支援システム（G-MIS）のID付与について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-07",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "感染症対策"
+      ],
+      "summary": "医療措置協定を締結した病院・診療所、薬局、訪問看護事業所について、平時の年次報告と感染症発生・まん延時の報告時期、G-MISのID付与の留意事項を示す。自治体に管内医療機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10800000/001768590.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001684004",
+      "title": "「訪問系サービスに係る国庫負担基準について」の一部改正について",
+      "docNumber": "障障発0331第2号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "障害福祉",
+        "国庫負担金"
+      ],
+      "summary": "居宅介護や重度訪問介護などの訪問系障害福祉サービスについて、令和8年度報酬改定を踏まえ国庫負担基準の算定の取扱いを改める。新旧対照表のほか、単位数の算定手順や誤りのチェック項目も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001684004.pdf",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/001684004.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "訪問系サービスに係る国庫負担基準について（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/001684007.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙1 国庫負担基準概要",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001684010.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙2 障害福祉サービス費等負担対象額に関する基準等",
+          "type": "法令・告示の本文",
+          "url": "https://www.mhlw.go.jp/content/001684012.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙3 算定誤り例及びチェック項目",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001684016.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙4 国庫負担基準単位の算定手順",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001684020.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001705650",
+      "title": "「障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービス等及び基準該当障害福祉サービスに要する費用の額の算定に関する基準等の制定に伴う実施上の留意事項について」の一部改正について",
+      "docNumber": "障発0528第1号・こ支障第148号",
+      "issuedDate": "2026-05-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長・児童相談所設置市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "障害福祉",
+        "障害福祉サービス等報酬"
+      ],
+      "summary": "突発的で予測が難しいやむを得ない事情で一時的に職員が不足した事業所について、一定の条件を満たす場合の人員欠如減算の特例を示す。都道府県等に管内市町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1779954832534/simple/jininketsujotsuchi.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 算定上の留意事項の新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/001705650.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "通知本文は福島県いわき市掲載の厚生労働省・こども家庭庁連名通知。新旧対照表は厚生労働省掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001683290",
+      "title": "令和８年度障害福祉サービス等報酬改定等に関するＱ＆Ａ VOL.１",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [],
+      "recipientsText": "",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "障害福祉サービス等報酬"
+      ],
+      "summary": "応急的な報酬単価の特例、就労継続支援B型の基本報酬区分、就労移行支援体制加算の見直しについて、自治体や事業者の実務上の疑問に答える。配慮措置の確認・審査手順や届出様式も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001683290.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 障害児通所支援の配慮措置の指定申請時の確認・伝達",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683292.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙1 参考様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001683293.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別紙2 障害児通所支援の配慮措置の請求審査",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683294.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙3 障害福祉サービスの配慮措置の指定申請時の確認・伝達",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683295.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙3 参考様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001683298.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別紙4 障害福祉サービスの配慮措置の請求審査",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683300.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙5-1 就労継続支援B型の基本報酬算定区分の届出書",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001683301.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別紙5-2 就労継続支援B型の基本報酬算定区分の届出書",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001683302.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別紙6 就労移行支援体制加算の見直し",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683303.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添 就労継続支援B型の基本報酬区分の基準の見直し",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001683311.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "厚生労働省の令和8年度障害福祉サービス等報酬改定ページの事務連絡欄に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001722503",
+      "title": "令和８年度障害福祉サービス等報酬改定等に関するＱ＆Ａ VOL.２",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [],
+      "recipientsText": "",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "障害福祉サービス等報酬"
+      ],
+      "summary": "多機能型事業所からサービスを分離する場合の応急的報酬単価の適用と、事業承継時などの就労継続支援B型の報酬区分や実績の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001722503.pdf",
+      "attachments": [],
+      "memo": "厚生労働省の令和8年度障害福祉サービス等報酬改定ページの事務連絡欄に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001705652",
+      "title": "「「障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービス等及び基準該当障害福祉サービスに要する費用の額の算定に関する基準等の制定に伴う実施上の留意事項について」の一部改正について」等の発出に伴うＱ＆Ａ",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [],
+      "recipientsText": "",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "障害福祉サービス等報酬"
+      ],
+      "summary": "障害福祉サービス等の事業所でやむを得ない事情により一時的な人員不足が生じた場合の減算の特例について、対象となり得る事情や事業所・指定権者の対応を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001705652.pdf",
+      "attachments": [],
+      "memo": "厚生労働省の令和8年度障害福祉サービス等報酬改定ページの事務連絡欄に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "ministry": "厚生労働省",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "revisionType": "運用・解釈の変更",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14",
+      "id": "mhlw-260608-0",
+      "title": "指定障害福祉サービス事業者等の指導監査について",
+      "docNumber": "障発0608第1号",
+      "issuedDate": "2026-06-08",
+      "bureau": "社会・援護局",
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "指導監査"
+      ],
+      "summary": "自治体向けの技術的助言として、指定障害福祉サービス事業者等の集団指導・運営指導と監査に関する指針・マニュアルを定める。運営指導で確認する文書や、監査結果に応じた処分の考え方も示す。",
+      "url": "https://www.mhlw.go.jp/content/260608-0.pdf",
+      "attachments": [
+        {
+          "name": "別添1 指定障害福祉サービス事業者等指導指針",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260608-1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 集団指導・運営指導マニュアル",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260609-2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "確認項目及び確認文書（PDF）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260608-22.pdf",
+          "inMain": false
+        },
+        {
+          "name": "確認項目及び確認文書（Excel）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260608-22.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別添3 指定障害福祉サービス事業者等監査指針",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260608-3.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添4 指定障害福祉サービス事業者等に対する監査マニュアル",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/260609-4.pdf",
+          "inMain": false
+        },
+        {
+          "name": "障害福祉分野における運営指導・監査の強化について（令和8年12月）",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/261201-1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "平成26年1月23日付け障発0123第2号は本通知の発出に伴い廃止。"
+    },
+    {
+      "ministry": "厚生労働省",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "revisionType": "運用・解釈の変更",
+      "summaryBy": "ai",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14",
+      "id": "mhlw-261002-1",
+      "title": "「指定障害児通所支援事業者等の指導監査について」の一部改正について",
+      "docNumber": "こ支障第266号・障発1001第5号",
+      "issuedDate": "2026-10-01",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長・児童相談所設置市市長",
+      "effectiveDate": "2026-12-25",
+      "fields": [
+        "障害児支援",
+        "指導監査"
+      ],
+      "summary": "こども性暴力防止法に基づく所轄庁等の監督を踏まえ、障害児通所支援事業者等への指導監査で確認する事項を改める。令和8年12月25日から適用する。",
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/350470.pdf",
+      "attachments": [
+        {
+          "name": "別添 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/261002-2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "指定障害児通所支援事業者等の指導監査について（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/261002-1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "通知本文は広島県福山市掲載のこども家庭庁・厚生労働省連名通知。新旧対照表と改正後全文は厚生労働省掲載。"
     }
   ]
 }
