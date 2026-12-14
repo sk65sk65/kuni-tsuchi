@@ -36552,6 +36552,716 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-127998_20260904163937-1",
+      "title": "医療措置協定に基づく協定の実施状況等の報告体制の整備に係る作業について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "感染症対策",
+        "デジタル化"
+      ],
+      "summary": "協定締結医療機関による令和８年度の報告に備え、都道府県に、各医療機関との協定内容を指定の様式と作業要領に沿って登録するよう依頼する。登録した内容は医療機関等情報支援システム（G-MIS）に反映され、年１回の報告時期は別途案内される。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kagoshima.jp/ae01/documents/127998_20260904163937-1.pdf",
+      "attachments": [],
+      "memo": "鹿児島県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746131",
+      "title": "令和８年熊本地震による災害に係る「社会福祉施設等災害復旧費国庫補助金」及び「令和８年度社会福祉施設等設備災害復旧費国庫補助金（介護事業所・施設等復旧支援事業分）」における特例等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "ministry": "厚生労働省",
+      "bureau": "老健局高齢者支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "令和８年熊本地震被災自治体 高齢者施設等災害復旧事業担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "介護",
+        "補助金",
+        "災害対策"
+      ],
+      "summary": "被災した高齢者施設等の復旧・事業再開支援について、一定の有料老人ホームを補助対象に加えるなどの特例を示す。災害復旧費の協議書は令和８年10月末と令和９年１月末の２回に分けて受け付ける。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746131.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738246",
+      "title": "「熊本県の一部の地域における社会保険料及び労働保険料等に関する納期限等を延長する件」の制定等について",
+      "docNumber": "基発0812第1号・職発0812第2号",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局・職業安定局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-12",
+      "fields": [
+        "労働",
+        "災害対策"
+      ],
+      "summary": "厚生労働省告示第314号の公布・施行に伴い、熊本県の対象地域における労働保険料、一般拠出金、障害者雇用納付金等の納期限延長の取扱いを示す。労働局に対し、事業主への案内と関係機関への照会の取次ぎを求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738246.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738292",
+      "title": "令和８年熊本地震における厚生年金保険料等に関する納期限の延長について",
+      "docNumber": "年管発0812第1号",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房年金管理審議官",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本年金機構理事長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "年金",
+        "医療保険",
+        "災害対策"
+      ],
+      "summary": "厚生労働省告示第314号に基づく厚生年金保険料等の納期限延長について、保険料の範囲と被災地域の取扱いを示す。日本年金機構に事業所への再周知と、被災状況に応じた納付猶予等の相談対応を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738292.pdf",
+      "attachments": [
+        {
+          "name": "地方厚生（支）局向け通知（年管発0812第2号）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001738293.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746147",
+      "title": "令和８年熊本地震に係る雇用調整助成金特例措置の留意事項について",
+      "docNumber": "職企発0825第2号",
+      "issuedDate": "2026-08-25",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局雇用開発企画課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局職業安定部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "労働",
+        "補助金",
+        "災害対策"
+      ],
+      "summary": "地震に係る雇用調整助成金の特例について、自治体や経済団体への周知協力依頼、要件を満たす申請の迅速な支給など、労働局での実務上の留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746147.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746148",
+      "title": "令和８年熊本地震に係る雇用調整助成金の特例措置に関する業務体制の整備等について",
+      "docNumber": "職企発0825第3号",
+      "issuedDate": "2026-08-25",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局雇用開発企画課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本労働局職業安定部長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "労働",
+        "補助金",
+        "災害対策"
+      ],
+      "summary": "熊本労働局に、他局からの応援職員を活用した役割分担を整備し、雇用調整助成金の審査・支給を迅速化するよう求める。地域の経済団体や関係機関を通じた事業主への周知も求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746148.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746149",
+      "title": "雇用安定事業の実施等について（雇用調整助成金関係）",
+      "docNumber": "職発0825第1号",
+      "issuedDate": "2026-08-25",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-28",
+      "fields": [
+        "労働",
+        "補助金",
+        "災害対策"
+      ],
+      "summary": "熊本地震の影響で事業活動を縮小した事業主に対する雇用調整助成金の特例を定める。対象期間の初日が令和８年７月28日から令和９年１月27日までの場合に、生産量要件の確認方法などを特例として扱う。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746149.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732300",
+      "title": "令和８年熊本地震の被災に伴う診療録等の文書の保存に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・医薬局・保険局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県医務・薬務主管課、保健所設置市及び特別区の医務・薬務主管課、地方厚生（支）局医療課・医事課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続",
+        "災害対策"
+      ],
+      "summary": "熊本地震で診療録や調剤録などが滅失した場合に、災害時の文書保存に関する取扱いを適用する。滅失した文書の確認等は、医療機関が復旧作業に着手できる段階で行って差し支えないとする。",
+      "summaryBy": "ai",
+      "url": "https://www.city.kumamoto.jp/kiji00370171/3_70171_513078_up_qhl3j1oi.pdf",
+      "attachments": [],
+      "memo": "熊本市が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732279",
+      "title": "令和８年熊本地震における医療用麻薬の譲渡の取扱いについて（医療機関及び薬局への周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局監視指導・麻薬対策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）、地方厚生（支）局麻薬取締部（支所）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "災害対策"
+      ],
+      "summary": "被災県内で医療用麻薬の供給を確保するため、麻薬診療施設や麻薬小売業者による譲渡の取扱いを示す。都道府県と麻薬取締部門に関係者への周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732279.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732348",
+      "title": "令和８年熊本地震における医療用麻薬の県境移動の取扱いについて（卸売業者、医療機関及び薬局への周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局監視指導・麻薬対策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）、地方厚生（支）局麻薬取締部（支所）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医薬品",
+        "災害対策"
+      ],
+      "summary": "被災県に必要な医療用麻薬を供給するため、他県の卸売業者や医療機関、薬局から被災県へ供給する場合の取扱いを示す。都道府県と麻薬取締部門に関係者への周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732348.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732304",
+      "title": "令和８年熊本地震に関する求職者支援制度に係る運用上の留意事項について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局総務課訓練受講支援室",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局職業安定部訓練課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "就労支援",
+        "職業能力開発",
+        "災害対策"
+      ],
+      "summary": "被災した訓練受講者や訓練実施機関に関する求職者支援制度の運用を示す。長期欠席を余儀なくされる受講者について、やむを得ない理由による訓練の中途終了等の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732304.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732305",
+      "title": "令和８年熊本地震に伴う職業訓練の受講あっせん等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局総務課訓練受講支援室",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局職業安定部訓練課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "就労支援",
+        "職業能力開発",
+        "災害対策"
+      ],
+      "summary": "被災により公的職業訓練を受けられない場合の受講指示やあっせんの取扱いを示す。予定期間内に修了できる場合の対応や、補講等で訓練期間が変更される場合の扱いを整理する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732305.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732306",
+      "title": "災害救助法適用区域に居住する訓練受講者に係る職業訓練受講給付金の特例措置について",
+      "docNumber": "職訓発0730第1号",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局総務課訓練受講支援室",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局職業安定部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "就労支援",
+        "職業能力開発",
+        "災害対策"
+      ],
+      "summary": "災害救助法の適用を受ける災害で訓練施設等が被災した場合に、災害による休講日を給付金の出席要件の計算で出席扱いとする。被災受講者に対する土地・建物要件等の取扱いも示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732306.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732340",
+      "title": "令和８年熊本地震に伴う災害による前期高齢者納付金等、後期高齢者支援金等、病床転換支援金等、介護給付費・地域支援事業支援納付金及び子ども・子育て支援納付金の納付猶予に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・老健局（こども家庭庁成育局と連名）",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金財政調整事業部",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "介護保険",
+        "子育て支援",
+        "災害対策"
+      ],
+      "summary": "地震の影響を受けた保険者に対する医療・介護等の納付金や支援金の納付猶予について、支払基金に事務取扱いを示す。対象となる保険者を把握し、個別の事情に応じて手続を行うよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732340.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732332",
+      "title": "令和８年熊本地震による災害の復旧工事における労働災害防止対策の徹底について",
+      "docNumber": "基安安発0731第1号・基安労発0731第2号・基安化発0731第1号",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局安全衛生部",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本労働局労働基準部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "労働安全衛生",
+        "建設",
+        "災害対策"
+      ],
+      "summary": "地震後の復旧工事での熱中症、建設機械による事故、墜落などを防ぐため、熊本労働局に対し、発注機関との連携、関係団体への周知、現場への指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732332.pdf",
+      "attachments": [
+        {
+          "name": "関係団体向け通知",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732331.pdf",
+          "inMain": false
+        },
+        {
+          "name": "発注機関向け通知",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732333.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-315869",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "熊本地震への対応として、熊本県内の対象市町村に所在する医療機関・薬局で緊急時機能を有効にする。通知に記載された有効期限は８月３日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/315869.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/315869.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732308",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その2）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "従来の対象地域に加え、熊本県玉名市と佐賀県佐賀市の医療機関を各１か所追加する。通知に記載された有効期限は８月３日。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732308.pdf",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732309.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-316534",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その3）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-03",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・医薬局・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "緊急時機能の有効期間を延長し、対象市町村に加えて個別申請のあった医療機関も対象に含める。通知に記載された有効期限は８月10日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316534.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316534.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-316622",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その4）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-10",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "緊急時機能の有効期間を延長し、対象市町村に加えて個別申請のあった医療機関・薬局も対象とする。通知に記載された有効期限は８月17日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316622.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316622.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-316980",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その5）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "対象市町村の医療機関・薬局等で、緊急時機能の有効期間を引き続き延長する。通知に記載された有効期限は８月24日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316980.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316980.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-317888",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その6）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-24",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "対象市町村の医療機関・薬局等で、緊急時機能の有効期間を引き続き延長する。通知に記載された有効期限は８月31日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/317888.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/317888.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-318148",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その7）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-31",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "対象市町村の医療機関・薬局等で、緊急時機能の有効期間を引き続き延長する。通知に記載された有効期限は９月７日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318148.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318148.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-318475",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その8）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-07",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "対象市町村の医療機関・薬局等で、緊急時機能の有効期間を引き続き延長する。通知に記載された有効期限は９月14日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318475.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318475.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-318775",
+      "title": "令和８年熊本地震に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-14",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官・社会・援護局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-09-14",
+      "fields": [
+        "災害対策",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "熊本地震に対応するため有効にしていた緊急時機能を、対象の医療機関・薬局で９月14日をもって終了するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318775.pdf#page=2",
+      "attachments": [
+        {
+          "name": "関係団体向け周知",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/318775.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
     }
   ]
 }
