@@ -33828,6 +33828,2730 @@
         }
       ],
       "memo": "通知本文は広島県福山市掲載のこども家庭庁・厚生労働省連名通知。新旧対照表と改正後全文は厚生労働省掲載。"
+    },
+    {
+      "id": "mhlw-001732920",
+      "title": "令和８年熊本地震による被災者に係る一部負担金・利用料免除等の実施について（要請・意向確認依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-03",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・老健局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本県の国民健康保険・後期高齢者医療・介護保険所管課（部）、熊本県後期高齢者医療広域連合事務局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "介護保険"
+      ],
+      "summary": "熊本県内の保険者に、被災者の医療・介護の一部負担金や利用料の免除等を要請し、実施する意向の取りまとめを求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732920.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001733560",
+      "title": "被災された方の心のケアに関する対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [],
+      "recipientsText": "各障害保健福祉関係主管課（室）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "精神保健"
+      ],
+      "summary": "避難生活が長引く被災者の心の健康に配慮し、各支援チームと連携して継続的な相談を行い、支援情報を伝えるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001733560.pdf",
+      "attachments": [
+        {
+          "name": "心の健康を守るために（被災された方へ）",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001733563.pdf",
+          "inMain": false
+        },
+        {
+          "name": "心の健康を守るために（支援される方へ）",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001733565.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001733561",
+      "title": "令和８年熊本地震による障害福祉サービス等の利用料等免除の実施について（意向確認依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "熊本県に、災害救助法の適用地域で障害福祉サービス等の利用料免除を実施する意向を市町村から確認し、取りまとめるよう依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001733561.pdf",
+      "attachments": [
+        {
+          "name": "利用料免除の意向とりまとめ",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001733562.xlsx",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001733566",
+      "title": "令和８年熊本地震に伴い避難先市町村の地域密着型（介護予防）サービス等を利用する場合の手続について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "避難先で地域密着型サービスや介護予防・日常生活支援総合事業を利用する際、自治体間の事業所指定手続きを事後に行うなど柔軟に扱えることを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001733566.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001762033",
+      "title": "令和８年熊本地震による被災者の治療用装具に係る療養費の取扱いについて（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-21",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者の治療用装具の購入・修理に係る療養費について、義肢装具製作所による代理受領の取扱いを更新する。都道府県等に関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001762033.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001762036",
+      "title": "令和８年熊本地震に伴う災害の被災者が受けたはり師、きゅう師及びあん摩マッサージ指圧師の施術に係る医師の同意書等の取扱いについて（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-21",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者が受けるはり、きゅう、あん摩マッサージ指圧の療養費に関し、対象となる患者と医師の同意書等の取扱いを更新する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001762036.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001763036",
+      "title": "令和８年熊本地震による被災者に係る利用料等の介護サービス事業所等における取扱いについて（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-16",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "被災者の介護サービス利用料の支払猶予や事業所の請求に関する8月7日付けの取扱いを更新する。都道府県に関係市町村や事業所への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001763036.pdf",
+      "attachments": [
+        {
+          "name": "介護サービス事業所等向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001763038.pdf",
+          "inMain": false
+        },
+        {
+          "name": "関係団体一覧",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001763041.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001763039",
+      "title": "令和８年熊本地震で被災した被保険者に係る利用料の負担等の取扱いについて（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-16",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "事業所の支払猶予を受けた被災者の介護利用料を、市町村の判断で申請を待たずに免除できることを示す。事業所向け通知の更新も熊本県に伝える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001763039.pdf",
+      "attachments": [
+        {
+          "name": "別添 介護サービス事業所等における取扱い",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001763036.pdf",
+          "inMain": false
+        },
+        {
+          "name": "リーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001763040.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001764125",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る保険医療機関等における一部負担金等の取扱いについて（その５）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-16",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合、全国健康保険協会、健康保険組合",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者が医療機関や薬局等で支払う一部負担金等について、対象者、窓口での確認、請求事務などの取扱いを更新する。医療機関等と被災者向けのリーフレットを添える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001764125.pdf",
+      "attachments": [
+        {
+          "name": "医療機関・薬局向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001764133.pdf",
+          "inMain": false
+        },
+        {
+          "name": "被災者向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001764143.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001756961",
+      "title": "令和８年熊本地震による被災者に係る一部負担金・利用料免除等の実施について（要請・意向確認依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・老健局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本県の国民健康保険・後期高齢者医療・介護保険所管課（部）、熊本県後期高齢者医療広域連合事務局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "介護保険"
+      ],
+      "summary": "被災者の医療・介護の一部負担金や利用料について、令和8年12月から令和9年2月末までの免除等に関する保険者の意向を、熊本県に取りまとめるよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001756961.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001756958",
+      "title": "令和８年熊本地震に伴い避難先市町村の地域密着型（介護予防）サービス等を利用する場合の手続について（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-18",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "避難先の市町村で被災者が地域密着型サービス等を利用する場合に、事業所指定と市町村の同意に関する事務を簡素化する方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001756958.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001734252",
+      "title": "令和８年熊本地震における医師等の保健医療従事者の派遣及び薬局における調剤に係る費用の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-05",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房・医政局・健康・生活衛生局・医薬局・社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区の医務・衛生主管課、都道府県・政令市の精神保健福祉主管課、都道府県災害救助担当主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "財政支援"
+      ],
+      "summary": "被災地で活動する医師等の保健医療従事者の派遣費用と、薬局で行う調剤の費用の取扱いを整理し、自治体に管内関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001734252.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001734250",
+      "title": "令和８年熊本地震の発生に伴う社会福祉施設等に対する介護職員等の派遣依頼について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-05",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県災害福祉支援ネットワーク担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護",
+        "障害福祉"
+      ],
+      "summary": "熊本県の協力要請を受け、被災した福祉施設への介護職員等の派遣に備え、都道府県に災害福祉支援ネットワーク内での周知と協力を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001734250.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732346",
+      "title": "令和８年熊本地震に係る保健師等チームの追加応援派遣可否について（照会）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "保健師"
+      ],
+      "summary": "熊本県の要請を受け、保健師等チームの追加派遣が可能な都道府県に対し、派遣調整システムへの回答を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732346.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732344",
+      "title": "令和８年熊本地震にかかる福祉避難所等に対する福祉関係職員等の派遣に係る費用の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の民生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "財政支援",
+        "障害福祉"
+      ],
+      "summary": "被災地の福祉避難所や社会福祉施設などに福祉関係職員を派遣する際の費用の取扱いを整理する。都道府県等に管内市町村と関係施設への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732344.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732345",
+      "title": "高齢者、障害者等の要配慮者への緊急的対応及び職員の応援確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の民生主管部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護",
+        "障害福祉"
+      ],
+      "summary": "被災した高齢者、障害者、子どもなどを社会福祉施設等で緊急に受け入れる取扱いと、施設の職員を確保するための広域調整を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732345.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742953",
+      "title": "令和８年熊本地震に係る災害派遣福祉チーム（DWAT）の派遣について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県災害福祉支援ネットワーク担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "災害福祉"
+      ],
+      "summary": "熊本県が災害派遣福祉チーム（DWAT）の派遣を依頼したことを受け、都道府県に派遣可能な人員や期間の事前確認、関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742953.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732343",
+      "title": "令和８年熊本地震による災害に係る介護給付費等及び障害児通所給付費等の請求の取扱いについて（令和８年７月サービス提供分）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県障害保健福祉主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉",
+        "障害児支援"
+      ],
+      "summary": "令和8年7月提供分の障害福祉・障害児支援の給付費について、記録の被災等で通常どおり請求できない場合の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732343.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732313",
+      "title": "被災者の要介護認定事務の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "避難先市町村が避難元市町村の委託を受けて要介護認定等の事務を代行し、緊急時は事後に報告するなど柔軟に対応できることを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732313.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001741289",
+      "title": "令和８年熊本地震により被災した高齢の要援護者への対応及びこれに伴う特例措置等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の民生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護"
+      ],
+      "summary": "被災した要援護高齢者に介護サービスを確保するため、社会福祉施設等への受入れや広域調整、関係者の連携に関する留意事項と特例を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001741289.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732341",
+      "title": "令和８年熊本地震にかかる災害による被災に関する診療報酬等の請求の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "診療録や請求システムが被災した保険医療機関・薬局・訪問看護事業所について、令和8年7月診療等分の概算請求などの取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732341.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732314",
+      "title": "石綿等が吹き付けられた建築物等からの石綿等の飛散及びばく露防止対策の徹底について",
+      "docNumber": "基安化発0731第2号・環水大管発第2607311号",
+      "issuedDate": "2026-07-31",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局（環境省と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本労働局労働基準部長、熊本県及び管内大気汚染防止法政令市の大気環境担当部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "労働安全衛生",
+        "環境"
+      ],
+      "summary": "被災した建築物の調査や解体・撤去に伴う石綿の飛散・ばく露防止を徹底するよう、熊本県等と熊本労働局に求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732314.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732350",
+      "title": "令和８年熊本地震による被災地において医療用酸素ガスボンベの代わりに工業用酸素ガスボンベを用いて医療用酸素ガスを供給すること等について（医療機関及び製造販売業者等への周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "医薬品"
+      ],
+      "summary": "医療用酸素の容器が不足した被災地で、工業用の容器を暫定使用して供給する際の取扱いを示す。都道府県に医療機関・製造販売業者等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732350.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732302",
+      "title": "令和８年熊本地震により被災した要援護者への対応及びこれに伴う特例措置等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市・児童相談所設置市の民生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "児童福祉",
+        "障害児支援"
+      ],
+      "summary": "障害児や乳幼児などの要援護者について、避難所での把握、児童福祉施設等との広域的な受入れ調整、福祉サービスの確保に関する取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732302.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732310",
+      "title": "令和８年熊本地震に伴う要援護高齢者等への適切な支援及びケアマネジメント等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "ケアマネジメント"
+      ],
+      "summary": "地域包括支援センター等が連携し、要援護高齢者の状況を確認して必要な支援を確保するよう求める。被災時の居宅介護支援等の基準・報酬の取扱いも示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732310.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732311",
+      "title": "令和８年熊本地震による災害に係る介護報酬等の請求等の取扱いについて（７月サービス提供分）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護報酬"
+      ],
+      "summary": "サービス提供記録を失うなど通常請求が困難な介護事業所等について、令和8年7月提供分の概算請求の手続と算出方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732311.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732307",
+      "title": "令和８年熊本地震に係るデータ提出加算及び外来データ提出加算等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "災害によりデータ提出が困難になった保険医療機関について、データ提出加算や外来データ提出加算等の取扱いを示し、関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732307.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732673",
+      "title": "令和８年熊本地震の被災に伴う医療法等の取扱いについて",
+      "docNumber": "医政発0729第9号",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療"
+      ],
+      "summary": "被災地の医療提供体制を確保するため、医療法や関連規則に基づく医療機関の手続等を一時的に弾力運用する場合の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732673.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732280",
+      "title": "令和８年熊本地震による災害に伴う医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）薬務主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医薬品・医療機器"
+      ],
+      "summary": "被災地域で医薬品・医療機器等の供給や薬局業務を続けるため、薬機法に基づく手続や届出に関する臨時の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732280.pdf",
+      "attachments": [
+        {
+          "name": "届出様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/001732281.docx",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732283",
+      "title": "令和８年熊本地震にかかるDHEATの派遣の準備依頼について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市のDHEAT派遣調整担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生"
+      ],
+      "summary": "被災自治体からの依頼に備え、都道府県と指定都市に災害時健康危機管理支援チーム（DHEAT）の派遣準備を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732283.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732284",
+      "title": "令和８年熊本地震にかかるDHEAT先遣隊の派遣について（依頼）（長崎県）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "長崎県DHEAT派遣調整担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生"
+      ],
+      "summary": "長崎県に、熊本県八代保健所で現地の状況を確認し、被災自治体の保健活動を支援するDHEAT先遣隊の派遣を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732284.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732357",
+      "title": "避難所等におけるアレルギー疾患を有する方への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県アレルギー疾患担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生"
+      ],
+      "summary": "避難所で食事や生活環境が制約される中、アレルギー疾患のある被災者に配慮し、関係機関と連携して必要な支援を行うよう都道府県に求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732357.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732358",
+      "title": "令和８年熊本地震による災害に係る避難所等で生活する方への栄養・食生活の支援について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生",
+        "栄養"
+      ],
+      "summary": "避難所等で食事や栄養に課題がある被災者に対し、自治体が地域の栄養士会等と連携して食生活の支援や個別相談を行うよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732358.pdf",
+      "attachments": [
+        {
+          "name": "日本栄養士会への協力依頼",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001732359.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732360",
+      "title": "令和８年熊本地震を受けた食品表示法に基づく食品表示基準の運用について",
+      "docNumber": "消食表第598号・8消安第2745号・健生が発0729第1号",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局（消費者庁・農林水産省と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の食品表示主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "食品"
+      ],
+      "summary": "熊本地震に対応して供給する食品について、食品表示基準の運用上の取扱いを示し、都道府県等に関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732360.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732286",
+      "title": "令和8年熊本地震に伴い設置された避難所での食中毒対策について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "食品衛生"
+      ],
+      "summary": "避難所における食中毒の予防と、発生時の情報共有について自治体に対応を求める。当面の厚労省への報告は電話やメールでも可とする。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732286.pdf",
+      "attachments": [
+        {
+          "name": "別添1 避難所生活を過ごされる方々の健康管理に関するガイドライン",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732287.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 避難所の食中毒予防について",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001732288.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 災害時の避難所における炊き出しに関する取扱いについて",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001732289.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添4 災害時の避難所における炊き出しに関する食品衛生法上の取扱いについて",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001732290.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732291",
+      "title": "令和８年熊本地震による被災者に対する特別児童扶養手当等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市の民生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉",
+        "手当"
+      ],
+      "summary": "被災者に対する特別児童扶養手当等について、自治体が支給事務や申請手続を扱う際の留意事項を示し、市区町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732291.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732759",
+      "title": "令和８年熊本地震による災害に係る介護給付費等及び障害児通所給付費等の請求の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県障害保健福祉主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉",
+        "障害児支援"
+      ],
+      "summary": "被災により障害福祉・障害児支援の給付費を通常どおり請求しにくい場合の取扱いを示す。都道府県に管内市町村と事業者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732759.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732761",
+      "title": "令和８年熊本地震により被災した障害者等に対する支給決定等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉",
+        "障害児支援"
+      ],
+      "summary": "被災した障害者や障害児の保護者について、避難先での障害福祉サービス利用に必要な支給決定等を行う際の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732761.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730316",
+      "title": "令和８年熊本地震におけるオンライン診療を実施するための研修受講の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "オンライン診療"
+      ],
+      "summary": "熊本地震の被災地でオンライン診療を行う医師について、厚生労働省が定める研修の受講の取扱いを示し、自治体に関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730316.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730358",
+      "title": "令和８年熊本地震に係る感染症対策等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "感染症対策"
+      ],
+      "summary": "熊本地震に際し、避難所などで感染症の発生やまん延が懸念される場合に、自治体が地域の実情に応じて予防・対策を行うよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730358.pdf",
+      "attachments": [
+        {
+          "name": "別紙 災害に係る感染症対策等について",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001730359.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730327",
+      "title": "避難所等に関する資料の送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生"
+      ],
+      "summary": "避難所生活を送る被災者の健康管理に役立つ資料を、避難所の管理者や支援に携わる関係者へ届け、活用するよう自治体に求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730327.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730329",
+      "title": "令和８年熊本地震に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "受給者証などを紛失したり持ち出せなかったりした被災者にも、公費負担医療を確保するための取扱いを示す。都道府県に管内関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730329.pdf",
+      "attachments": [
+        {
+          "name": "関係団体向け事務連絡",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001730367.pdf",
+          "inMain": false
+        },
+        {
+          "name": "関係団体向け事務連絡の別記宛先",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001730330.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730326",
+      "title": "災害発生等健康危機に関する連絡体制の確保及び災害時保健医療福祉活動支援システム（D24H）の入力について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公衆衛生"
+      ],
+      "summary": "被災地の保健所の状況を関係機関が把握できるよう、自治体に連絡体制の確保と災害時保健医療福祉活動支援システム（D24H）への状況入力を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730326.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730375",
+      "title": "令和８年熊本地震における精神保健及び精神障害者福祉に関する法律に規定する入院手続について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県精神保健福祉主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "精神保健"
+      ],
+      "summary": "熊本地震による被災で業務に支障がある場合の精神保健福祉法上の入院手続をQ&Aで示し、熊本県に適切な医療の確保を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730375.pdf",
+      "attachments": [
+        {
+          "name": "別添 精神保健福祉法に規定する入院手続に係るQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001730375.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730376",
+      "title": "災害救助法の適用を踏まえた被災した要援護障害者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県障害保健福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "災害救助法が適用された熊本県の被災地域で、要援護障害者等の受入れや支援に関し留意すべき事項を示し、市区町村や関係事業者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730376.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001747012",
+      "title": "令和８年熊本地震による災害に伴い厚生年金保険料等の納付が困難な事業所に対する猶予制度の取扱いについて（日本年金機構宛）",
+      "docNumber": "年管管発0907第1号",
+      "issuedDate": "2026-09-07",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本年金機構事業管理部門担当理事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "年金"
+      ],
+      "summary": "被災により厚生年金保険料等の納付が困難となった事業所に対し、日本年金機構が猶予制度を適用する際の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001747012.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001747013",
+      "title": "令和８年熊本地震による災害に伴い厚生年金保険料等の納付が困難な事業所に対する猶予制度の取扱いについて（地方厚生局宛）",
+      "docNumber": "年管管発0907第2号",
+      "issuedDate": "2026-09-07",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生局年金指導課長、地方厚生（支）局年金管理課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "年金"
+      ],
+      "summary": "被災により厚生年金保険料等の納付が困難となった事業所に対する猶予制度の取扱いを、地方厚生局と地方厚生支局に伝える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001747013.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742794",
+      "title": "令和８年熊本地震の被災に伴う保険診療関係等の特例措置の期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "令和8年熊本地震の被災に伴う保険診療・診療報酬の特例措置を、9月1日以降も当面継続すると伝え、関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742794.pdf",
+      "attachments": [
+        {
+          "name": "関係団体向け周知依頼",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001742793.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742952",
+      "title": "令和８年熊本地震を受けた令和８年度前期技能検定試験の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-26",
+      "ministry": "厚生労働省",
+      "bureau": "人材開発統括官",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県商工労働部商工雇用創生局労働雇用創生課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "職業能力開発"
+      ],
+      "summary": "被災の影響を受けた令和8年度前期技能検定試験について、熊本県に試験実施上の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742952.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001741286",
+      "title": "令和８年熊本地震に伴う災害により被災した被保険者に係る介護保険の第一号保険料の減免に対する財政支援の基準等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険料"
+      ],
+      "summary": "熊本地震で被災した第1号被保険者の介護保険料を減免した場合に、特別調整交付金による財政支援の対象となる基準等を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001741286.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742788",
+      "title": "令和８年熊本地震による災害に係る介護報酬等の請求等の取扱いについて（７月サービス提供分）（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険担当主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護報酬"
+      ],
+      "summary": "令和8年7月提供分の介護報酬等について、熊本地震に伴う概算請求に関する7月30日付け事務連絡の取扱いを更新する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742788.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742769",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る保険医療機関等における一部負担金等の取扱いについて（その４）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-19",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合、全国健康保険協会、健康保険組合",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者の医療機関等での一部負担金等の取扱いを更新し、受診時の確認や医療機関・薬局の請求事務について関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742769.pdf",
+      "attachments": [
+        {
+          "name": "医療機関・薬局向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001742771.pdf",
+          "inMain": false
+        },
+        {
+          "name": "被災者向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001742772.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739888",
+      "title": "「特定非常災害の被害者の権利利益の保全等を図るための特別措置に関する法律第３条第２項の規定に基づき同条第１項の特定権利利益に係る期間の延長に関し当該延長後の満了日を令和９年１月27日とする措置を指定する件」における保険医療機関又は保険薬局の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "熊本地震の特定被災区域にある保険医療機関・保険薬局について、一定の指定の更新期限を令和9年1月27日まで延長する措置の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739888.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739889",
+      "title": "令和８年熊本地震の被災に伴う保険診療関係等及び診療報酬の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "熊本地震に関連する保険診療や診療報酬について、被災に伴う当面の取扱いを示し、関係機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739889.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739890",
+      "title": "令和８年熊本地震による災害に伴う被災者に係る利用者負担額及び支給決定等有効期間の取扱いにおける国保連システムの対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県障害保健福祉主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "障害福祉サービス等の利用者負担額や支給決定の有効期間の特例を適用する場合の、国保連システムでの処理方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739890.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739891",
+      "title": "令和８年熊本地震による災害に伴い一時的に避難をしている利用者に対する継続した障害福祉サービス等の提供について（第２報）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本県・熊本市の障害保健福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "一時避難中の利用者に居宅等で安否確認や相談支援を行った場合の障害福祉サービス等報酬について、8月7日付けの取扱いを補足する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739891.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739897",
+      "title": "令和８年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令等について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "特定被災区域の都道府県・指定都市・中核市の生活保護担当課医療扶助担当係",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療扶助"
+      ],
+      "summary": "熊本地震の特定非常災害指定に伴う行政上の期限延長等について、生活保護の医療扶助を担当する自治体に周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739897.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739902",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る介護サービスの利用料の取扱いに関するＱ＆Ａ及び介護保険の利用料減免の取扱要綱について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "被災者の介護サービス利用料の取扱いに関するQ&Aと、介護保険の利用料減免の取扱要綱を示し、熊本県に市町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739902.pdf",
+      "attachments": [
+        {
+          "name": "介護サービスの利用料の取扱いに関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001739902.pdf",
+          "inMain": true
+        },
+        {
+          "name": "介護保険の利用料減免の取扱要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001739902.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739903",
+      "title": "令和８年熊本地震を受け、福祉避難所として開設された介護保険施設等の使用料等の取扱いに関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区の医務・衛生・介護保険主管課、都道府県・政令市の精神保健福祉主管課、都道府県の災害救助担当主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "福祉避難所となった介護保険施設等の室料や食費について、災害救助法の国庫負担と介護保険の補足給付との関係をQ&Aで示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739903.pdf",
+      "attachments": [
+        {
+          "name": "別添 福祉避難所として開設された介護保険施設等の使用料等に関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001739903.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746119",
+      "title": "「令和８年熊本地震による災害」に係る「社会福祉施設等災害復旧費国庫補助金」及び「令和８年度社会福祉施設等設備災害復旧費国庫補助金」に関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本地震の被災自治体担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金"
+      ],
+      "summary": "被災した社会福祉施設等の復旧費、設備の復旧費に対する国庫補助の取扱いをQ&Aで示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746119.pdf",
+      "attachments": [
+        {
+          "name": "災害復旧費国庫補助金に関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001746119.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001746135",
+      "title": "「令和８年熊本地震による災害」に係る「社会福祉施設等災害復旧費国庫補助金」及び「令和８年度社会福祉施設等設備災害復旧費国庫補助金（介護事業所・施設等復旧支援事業分）」に関するＱ＆Ａ（Vol.２）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本地震の被災自治体担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護"
+      ],
+      "summary": "社会福祉施設等の災害復旧費と介護事業所・施設の設備復旧に係る補助金について、実務上の疑問に答える第2版を送付する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001746135.pdf",
+      "attachments": [
+        {
+          "name": "災害復旧費国庫補助金に関するQ&A（Vol.2）",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001746135.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739423",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る保険医療機関等における一部負担金等の取扱いについて（その３）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合、全国健康保険協会、健康保険組合",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "熊本地震で被災した人が保険医療機関等で支払う一部負担金等の取扱いを更新し、保険者・医療機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739423.pdf",
+      "attachments": [
+        {
+          "name": "医療機関・薬局向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001739424.pdf",
+          "inMain": false
+        },
+        {
+          "name": "被災者向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001739425.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738859",
+      "title": "令和８年熊本地震の発生に伴う社会福祉施設等に対する介護職員等の派遣に係るＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-13",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護",
+        "障害福祉"
+      ],
+      "summary": "被災した社会福祉施設等に介護職員等を派遣する際の運用に関する疑問にQ&Aで答え、都道府県に関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738859.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738296",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る保険医療機関等における一部負担金等の取扱いについて（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-13",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合、全国健康保険協会、健康保険組合",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者の医療費の一部負担金等について、8月7日付けの医療機関等での取扱いを更新する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738296.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742615",
+      "title": "令和８年熊本地震による避難所等における心身機能の低下の予防及び認知症高齢者等に対する適切な支援について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-13",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県介護保険主管部局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護",
+        "認知症"
+      ],
+      "summary": "避難生活の長期化による高齢者等の心身機能の低下を防ぐ取組と、避難所で認知症のある高齢者等を支援する際の留意事項を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742615.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738213",
+      "title": "令和８年熊本地震により被災した者に係る健康増進事業の実施に関する取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・政令指定都市の健康増進事業担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "健康づくり"
+      ],
+      "summary": "被災により居住地で健康増進事業を利用することが難しい人について、避難先などでの実施に関する取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738213.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738247",
+      "title": "令和８年熊本地震による被災に関する診療報酬等の按分方法等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局主管課、都道府県の国民健康保険・後期高齢者医療主管課、後期高齢者医療広域連合、全国健康保険協会、健康保険組合等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "被災により診療報酬等を概算請求した場合に、関係する保険者間で費用を按分する方法等を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738247.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738248",
+      "title": "令和８年熊本地震に伴う災害により被災した被保険者に係る国民健康保険料（税）の減免に対する財政支援の基準等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-12",
+      "ministry": "厚生労働省",
+      "bureau": "保険局（総務省と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県の国民健康保険主管課（部）・国民健康保険税主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "熊本地震の被災者の国民健康保険料・税を減免する場合の財政支援の基準等を示し、都道府県に管内市町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738248.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738250",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る一部負担金等の取扱いに関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-10",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県の国民健康保険・後期高齢者医療主管課、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者に係る医療の一部負担金等の猶予や免除について、保険者が事務を行う際の疑問にQ&Aで答える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738250.pdf",
+      "attachments": [
+        {
+          "name": "一部負担金等の取扱いに関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001738250.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001741290",
+      "title": "「令和８年熊本地震による災害」に係る「社会福祉施設等災害復旧費国庫補助金」及び「令和８年度社会福祉施設等設備災害復旧費国庫補助金（介護事業所・施設等復旧支援事業分）」に関するＱ＆Ａについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-10",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本地震の被災自治体担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護"
+      ],
+      "summary": "社会福祉施設等の災害復旧費や介護事業所・施設の設備復旧費について、国庫補助の取扱いに関するQ&Aを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001741290.pdf",
+      "attachments": [
+        {
+          "name": "災害復旧費国庫補助金に関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/001741290.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001735701",
+      "title": "令和８年熊本地震に伴う予防接種の取扱について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "予防接種"
+      ],
+      "summary": "居住地で定期接種を受けることが難しい被災者が、避難先など居住地外の市町村で接種を希望する場合の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001735701.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001735694",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る一部負担金等の取扱いについて（保険者等向け）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県の国民健康保険・後期高齢者医療主管課、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "医療機関等で一部負担金の支払を猶予された被災者について、国民健康保険や後期高齢者医療の保険者が行う事務の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001735694.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001735696",
+      "title": "令和８年熊本地震に伴う災害の被災者に係る保険医療機関等における一部負担金等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合、全国健康保険協会、健康保険組合",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "熊本地震で窓口負担の支払が困難な被災者について、医療機関等での申立ての確認や支払猶予、診療報酬の請求に関する取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001735696.pdf",
+      "attachments": [
+        {
+          "name": "医療機関・薬局向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001735697.pdf",
+          "inMain": false
+        },
+        {
+          "name": "被災者向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001735698.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001742624",
+      "title": "令和８年熊本地震に伴う災害の被災者が受けたはり師、きゅう師及びあん摩マッサージ指圧師の施術に係る医師の同意書等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者が受けるはり、きゅう、あん摩マッサージ指圧の施術について、療養費の請求に用いる医師の同意書等の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001742624.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001737767",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等災害復旧費国庫補助の協議について",
+      "docNumber": "社援発0807第10号・老発0807第4号",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金"
+      ],
+      "summary": "被害を受けた社会福祉施設等の災害復旧に対する国庫補助について、自治体に被害状況の把握と協議の手続を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001737767.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等災害復旧費事務取扱要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001737767.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001737768",
+      "title": "令和８年熊本地震による被災者に係る利用料等の介護サービス事業所等における取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県介護保険担当主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "支払が難しい被災者への介護サービス利用料の猶予と、事業所等の請求に関する取扱いを示し、都道府県に周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001737768.pdf",
+      "attachments": [
+        {
+          "name": "介護サービス事業所等向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001737769.pdf",
+          "inMain": false
+        },
+        {
+          "name": "関係団体向け周知依頼",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001737772.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001737770",
+      "title": "令和８年熊本地震で被災した被保険者に係る利用料の負担等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "熊本県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "介護サービス事業所等で利用料の支払を猶予された被災者について、熊本県を通じ、市町村が行う利用料の免除等の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001737770.pdf",
+      "attachments": [
+        {
+          "name": "被災した被保険者の利用料に関するリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001737771.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738151",
+      "title": "令和８年熊本地震による災害に伴う特定機械等の検査証等の有効期間の延長措置について",
+      "docNumber": "基安安発0807第3号",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局労働基準部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "労働安全衛生"
+      ],
+      "summary": "特定機械等の検査証等の有効期間を延長する措置について、検査機関等に通知した内容を都道府県労働局に伝える。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738151.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738280",
+      "title": "生活福祉資金貸付（福祉資金〔緊急小口資金〕）の特例に係る留意事項について",
+      "docNumber": "社援地発0807第1号",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県民生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "生活福祉資金"
+      ],
+      "summary": "熊本地震で被災した世帯への緊急小口資金の貸付特例について、貸付を運用する際の留意事項を示し、社会福祉協議会等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738280.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738283",
+      "title": "生活福祉資金貸付（福祉資金",
+      "docNumber": "社援発0807第4号",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "生活福祉資金"
+      ],
+      "summary": "熊本地震で被災した世帯に対する緊急小口資金の貸付けについて、生活福祉資金制度の特例を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738283.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738164",
+      "title": "令和８年熊本地震による被害に対し社会福祉法人が寄付金（義援金）を支出することについての特例について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "社会福祉"
+      ],
+      "summary": "障害福祉・障害児支援事業を運営する社会福祉法人が、被災者支援のため寄付金・義援金を支出する場合の特例を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738164.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738165",
+      "title": "令和８年熊本地震による災害に伴い一時的に避難をしている利用者に対する継続した障害福祉サービス等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本県・熊本市の障害保健福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "一時避難中の利用者に対し、やむを得ず居宅等で安否確認や相談支援を行う場合の障害福祉サービス等報酬の扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738165.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001735703",
+      "title": "被災されたストーマ保有者に対する支援について（情報提供）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-06",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "障害保健福祉主管部（局）、障害児支援主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "被災でストーマ用品の入手が難しくなった人に対する無償提供の取組を紹介し、被災者への情報提供を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001735703.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-000498841",
+      "title": "令和８年熊本地震による被災者の治療用装具に係る療養費の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-21",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災者が治療用装具の購入・修理代を用意する負担を軽くするため、義肢装具製作所が療養費を代理受領できることを示す。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/hokkaido/000498841.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-20260806_policies_others_47",
+      "title": "令和８年熊本地震による被災者に係る障害福祉サービス等に係る利用料等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉",
+        "障害児支援"
+      ],
+      "summary": "被災で障害福祉サービス等の利用料を支払うことが難しい人について、支払猶予と自治体の判断による免除、事業所の請求方法を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5d057b74-547a-42ef-a756-47d622945484/5b482b1a/20260806_policies_others_47.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732356",
+      "title": "令和８年熊本地震による災害に係る介護報酬等の請求等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各介護保険担当主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護報酬"
+      ],
+      "summary": "被災した介護事業所の令和8年7月提供分について、請求期限の相談や、給付管理票を提出できない場合等の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732356.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732293",
+      "title": "令和８年熊本地震に伴う災害により被害を受けた国民年金第１号被保険者に対する保険料免除に係る取扱いについて",
+      "docNumber": "年管管発0729第6号",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "市町村（特別区を含む）の国民年金主管課（部）長、地方厚生（支）局年金調整課長・年金管理課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "年金"
+      ],
+      "summary": "住宅などの財産に一定の被害を受けた国民年金第1号被保険者が申請により保険料免除を受ける際の取扱いを、市区町村等に示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732293.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730394",
+      "title": "令和８年熊本地震に伴う災害の被災者に係るマイナ保険証又は資格確認書等の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災による紛失などでマイナ保険証や資格確認書等を提示できない場合に、氏名や生年月日などを申し立てて受診できる取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730394.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730395",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "熊本地震による災害救助法の適用を受け、被災した国民健康保険の被保険者の保険料・税等に関する従前の取扱いを自治体に再周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730395.pdf",
+      "attachments": [],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001730396",
+      "title": "令和８年熊本地震に係る後期高齢者医療制度の一部負担金及び保険料の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県の後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "後期高齢者医療"
+      ],
+      "summary": "熊本地震による災害救助法の適用を受け、後期高齢者医療の一部負担金と保険料に関する被災時の取扱いを、都道府県・広域連合に再周知する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001730396.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001738206",
+      "title": "令和８年熊本地震に係る保健師等チームの追加応援派遣可否について（照会）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-03",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "保健師"
+      ],
+      "summary": "熊本県からの追加要請に基づき、保健師等チームの応援派遣に対応できる場合は、都道府県に派遣調整システムでの回答を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738206.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-315851",
+      "title": "令和８年熊本地震に係る保険診療関係等及び診療報酬の取扱いについて（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "令和8年熊本地震が、災害時の保険診療や診療報酬に関する特例の対象となることを周知する。当初の適用期間は8月31日までとし、その後の継続は8月26日付け事務連絡で示された。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/315851.pdf",
+      "attachments": [
+        {
+          "name": "関連 8月26日付けの特例措置の期間について",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001742794.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "通知本文は熊本県掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001739881",
+      "title": "障害児者の皆様及び事業者の皆様向けリーフレットの送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "障害福祉"
+      ],
+      "summary": "熊本地震で被災した人の障害福祉サービス等の利用料に関する事業所・利用者向けリーフレットを送付し、管内市町村と事業者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739881.pdf",
+      "attachments": [
+        {
+          "name": "事業所・利用者向けリーフレット",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001739881.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年熊本地震関係。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001684746",
+      "title": "令和８年度（令和７年度からの繰越分）地域診療情報連携推進費補助金（医療費助成のオンライン資格確認の先行実施のための自治体システム改修等事業）の実施について",
+      "docNumber": "情参発0401第1号",
+      "issuedDate": "2026-04-01",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "医療",
+        "デジタル化",
+        "補助金"
+      ],
+      "summary": "自治体の医療費助成でオンライン資格確認を先行実施するため、システム改修等を支援する補助事業の実施要綱を定める。都道府県に一般市区町村等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12600000/001684746.pdf",
+      "attachments": [
+        {
+          "name": "別紙 補助事業実施要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12600000/001684746.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "交付要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12600000/001684745.pdf",
+          "inMain": false
+        },
+        {
+          "name": "交付要綱様式（様式1～8、10の本文）",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/12600000/001684763.docx",
+          "inMain": false
+        },
+        {
+          "name": "交付要綱様式（様式1・2・6・7の別紙、様式9）",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/content/12600000/001684764.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "補助金に関するQ&A（第3版）",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/12600000/001710951.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-14"
     }
   ]
 }
