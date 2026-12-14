@@ -179,7 +179,7 @@
 <header>
   <h1>国の通知文書リンク集（非公式）</h1>
   <p>各省庁が公開している通知文書へのリンクを、宛先・改正の種類・添付資料で探せるようにまとめた個人運営のサイトです。</p>
-  <p>現在は開発・試験中で、令和7年12月以降に発出された文書を対象に検証しています。対象の省庁と掲載している文書の範囲は、順次広げているところです（現在の対象：厚生労働省、総務省、消防庁、文部科学省。消防庁と文部科学省は新着のみ）。</p>
+  <p>現在は開発・試験中で、厚生労働省、総務省、消防庁、文部科学省が令和7年12月以降に発出した文書を掲載しています。収録範囲は省庁や分野によって異なります。</p>
 </header>
 <div class="notice-bar">
   このサイトは国が運営するものではありません。概要はAIによる要約で、省庁が作成したものではなく、誤りを含む場合があります。内容は必ずリンク先の原文で確認してください。
@@ -538,7 +538,11 @@ fetch("data/notices.json", { cache: "no-cache" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(data => {
     notices = data.notices || [];
-    document.getElementById("updated").textContent = `データ更新日：${toWareki(data.updated)}`;
+    const updated = notices.reduce(
+      (latest, notice) => (notice.addedDate || "") > latest ? notice.addedDate : latest,
+      data.updated || ""
+    );
+    document.getElementById("updated").textContent = `データ更新日：${toWareki(updated)}`;
     buildFilters();
     render();
   })
