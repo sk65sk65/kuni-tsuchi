@@ -38400,6 +38400,625 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-302229",
+      "title": "「歯科技工所広告等ネットパトロールサイト」の開設・公開について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-05",
+      "ministry": "厚生労働省",
+      "bureau": "医政局歯科保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長及び特別区長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "広告"
+      ],
+      "summary": "ウェブ上の歯科技工所の広告等に関する情報提供窓口を開設した。自治体に、サイトの趣旨と利用方法を関係者へ周知するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302229.pdf",
+      "attachments": [
+        {
+          "name": "歯科技工広告ガイドラインのリーフレット",
+          "type": "参考資料",
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302232.pdf",
+          "inMain": false
+        },
+        {
+          "name": "歯科技工所広告等ネットパトロールサイト",
+          "type": "参考資料",
+          "url": "https://shikagiko-adv-patrol.mhlw.go.jp/",
+          "inMain": false
+        }
+      ],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-297220",
+      "title": "新規に開設する歯科技工所及び既存の歯科技工所への歯科技工所番号の付与の方針について",
+      "docNumber": "医政歯発0904第1号",
+      "issuedDate": "2026-09-04",
+      "ministry": "厚生労働省",
+      "bureau": "医政局歯科保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長及び特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-10-01",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "都道府県等が開設届のあった歯科技工所に付与する番号を、都道府県番号2桁、保健所符号2桁、通し番号5桁で統一する。既存の番号も付け替えて開設者に通知し、廃止した歯科技工所の番号は使い回さないよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/297220.pdf",
+      "attachments": [
+        {
+          "name": "別添 保健所符号",
+          "type": "参考資料",
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/297221.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-302149",
+      "title": "令和８年度医療機関機能・病床機能報告及び外来機能報告の実施等について",
+      "docNumber": "医政地発0918第1号",
+      "issuedDate": "2026-09-18",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-10-01",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "医療機関機能・病床機能報告と外来機能報告の対象や報告方法を示す。原則としてG-MISで報告することとし、都道府県に対象医療機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302149.pdf",
+      "attachments": [
+        {
+          "name": "医療機関機能・病床機能報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000055891.html",
+          "inMain": false
+        },
+        {
+          "name": "外来機能報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000095525_00013.html",
+          "inMain": false
+        }
+      ],
+      "memo": "報告期間は令和8年10月1日付の事務連絡で変更。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-302150",
+      "title": "令和８年度医療機関機能・病床機能報告及び外来機能報告の実施等に係る取り扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-01",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "報告事項・基準の見直しに伴い、報告様式1の受付開始を10月19日に変更し、様式1・2の締切を12月11日に延長する。報告再開の連絡まで様式の作成・提出を見合わせ、基礎資料を保管するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302150.pdf",
+      "attachments": [
+        {
+          "name": "別添 医療機関宛て事務連絡",
+          "type": "通知本文",
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302150.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "令和8年10月14日付の事務連絡で報告開始を案内。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-302151",
+      "title": "令和８年度医療機関機能・病床機能報告及び外来機能報告の開始について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-14",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-10-19",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "報告事項と報告基準の整理が完了したため、10月19日午前9時からG-MISを再開する。報告様式1は10月19日、様式2は11月2日から受け付け、いずれも12月11日までとし、都道府県に対象医療機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302151.pdf",
+      "attachments": [
+        {
+          "name": "医療機関宛て事務連絡",
+          "type": "通知本文",
+          "url": "https://www.mhlw.go.jp/content/001759298.pdf",
+          "inMain": false
+        },
+        {
+          "name": "医療機関機能・病床機能報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000055891.html",
+          "inMain": false
+        },
+        {
+          "name": "外来機能報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000095525_00013.html",
+          "inMain": false
+        }
+      ],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-297738",
+      "title": "「医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令」の公布について（通知）",
+      "docNumber": "医政発0911第1号・社援発0911第25号・老発0911第1号・保発0911第5号・政情発0911第1号",
+      "issuedDate": "2026-09-11",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・社会・援護局・老健局・保険局・政策統括官（情報政策担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事及び市区町村長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-10-01",
+      "fields": [
+        "医療",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "社会保険診療報酬支払基金の名称を医療情報基盤・診療報酬審査支払機構に改めることに伴い、関係政令を整備する。国の職員の出向などの規定を見直し、移行に伴う経過措置を設ける。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/297738.pdf",
+      "attachments": [],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-298313",
+      "title": "「医療法等の一部を改正する法律の施行に伴う厚生労働省関係告示の整備等に関する告示」の公布について（地域医療構想関係）",
+      "docNumber": "医政発0918第1号・健生発0918第6号・感発0918第5号・老発0918第2号・保発0918第3号",
+      "issuedDate": "2026-09-18",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・健康・生活衛生局・健康・生活衛生局感染症対策部・老健局・保険局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長及び特別区長",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "医療提供体制の基本方針を改め、地域医療構想の作成に関する国の支援と都道府県の役割を整理する。新生児医療の提供体制や、小児救急・災害時の近隣都道府県との連携などを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/298313.pdf",
+      "attachments": [
+        {
+          "name": "厚生労働省告示第355号（官報）",
+          "type": "法令・告示の本文",
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/298314.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-294788",
+      "title": "厚生労働省組織令等の一部改正に伴う医政局の組織再編等について",
+      "docNumber": "医政発0804第4号・医産発0804第1号",
+      "issuedDate": "2026-08-04",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・大臣官房医薬産業振興審議官",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長及び特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-08-04",
+      "fields": [
+        "医療",
+        "デジタル化"
+      ],
+      "summary": "厚生労働分野のデジタル化に関わる業務を政策統括官の下に集約し、医政局に医療経営改革課を新設する。自治体に組織再編の内容を関係団体・関係機関へ周知するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/294788.pdf",
+      "attachments": [],
+      "memo": "福岡県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000504487",
+      "title": "令和８年台風第25号にかかる災害による被災に関する診療報酬等の請求の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-02",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "診療録や請求用機器などが被災した保険医療機関等は、9月診療分を概算請求できる。概算請求を選ぶ場合は原則として10月13日までに審査支払機関へ届け出る。災害救助法適用日の翌日以降の診療分は可能な限り通常の方法で請求する。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000504487.pdf",
+      "attachments": [
+        {
+          "name": "別紙 診療報酬等の概算請求に係る届出書",
+          "type": "様式・記載例",
+          "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000504487.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000508538",
+      "title": "令和８年11月20日からの大雪に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000508538.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000502860",
+      "title": "令和８年台風第18号に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000502860.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000502380",
+      "title": "令和８年台風第25号に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000502380.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000500932",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500932.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-631927",
+      "title": "令和８年台風第25号に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-22",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/631927.pdf",
+      "attachments": [],
+      "memo": "愛知県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-630937",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-05",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/630937.pdf",
+      "attachments": [],
+      "memo": "愛知県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-624883",
+      "title": "令和８年７月滋賀県甲賀市の土砂崩れに係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/624883.pdf",
+      "attachments": [],
+      "memo": "愛知県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-R8ooame_2114_31",
+      "title": "令和８年11月20日からの大雪に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.kokuho.or.jp/disaster/notice/lib/R8ooame_2114_31.pdf#page=3",
+      "attachments": [],
+      "memo": "国民健康保険中央会が公開したPDFの3ページ目に都道府県宛ての原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-R8ooame_2114_25",
+      "title": "令和８年８月27日からの大雨に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.kokuho.or.jp/disaster/notice/lib/R8ooame_2114_25.pdf#page=3",
+      "attachments": [],
+      "memo": "国民健康保険中央会が公開したPDFの3ページ目に都道府県宛ての原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-chiba-jimurenraku1",
+      "title": "令和８年８月13日からの大雨に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.city.chiba.jp/hokenfukushi/koreishogai/seishin/documents/jimurenraku1.pdf",
+      "attachments": [],
+      "memo": "千葉市が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-243691",
+      "title": "令和８年６月24日からの大雨に伴う災害の被災者に係るマイナ保険証又は資格確認書等の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/243691.pdf",
+      "attachments": [],
+      "memo": "山口県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
     }
   ]
 }
