@@ -38277,7 +38277,26 @@
       "summary": "一定の基準を満たす災害では、個別通知の発出を待たずに保険診療や診療報酬の特例を適用する。対象地域や期間と、被災者の受入れ、職員派遣、医療機関の被災などに応じた取扱いを定める。",
       "summaryBy": "ai",
       "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "令和8年6月26日付 一部訂正",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001716159.pdf",
+          "inMain": false
+        },
+        {
+          "name": "令和8年10月7日付 診療報酬改定関連通知の一部訂正",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001757358.pdf",
+          "inMain": false
+        },
+        {
+          "name": "訂正反映後の通知全文（令和8年10月7日訂正後）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001757386.pdf",
+          "inMain": false
+        }
+      ],
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-15"
@@ -39242,6 +39261,170 @@
           "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
           "type": "参考資料",
           "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-248492",
+      "title": "令和８年７月17日から18日にかけての大雨に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "受給者証などを提示できない被災者も、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認すれば公費負担医療を受けられる。緊急の場合は指定医療機関以外での受診も認め、請求の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/248492.pdf",
+      "attachments": [
+        {
+          "name": "同日付 マイナ保険証又は資格確認書の提示等に関する事務連絡",
+          "type": "参考資料",
+          "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000498722.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "山口県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000492883",
+      "title": "令和８年７月滋賀県甲賀市の土砂崩れに伴う災害の被災者に係るマイナ保険証又は資格確認書等の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "被災してマイナ保険証や資格確認書等を提示できない場合も、氏名・生年月日・連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当部局等にこの取扱いの実施と周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000492883.pdf",
+      "attachments": [
+        {
+          "name": "同日付 公費負担医療の取扱いに関する事務連絡",
+          "type": "参考資料",
+          "url": "https://www.pref.aichi.jp/uploaded/attachment/624883.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r80701_kokuho",
+      "title": "「特別なコミュニケーション支援が必要な障害者の入院における支援について」の一部改正について",
+      "docNumber": "保医発0701第1号",
+      "issuedDate": "2026-07-01",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険主管課（部）長及び後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "障害福祉"
+      ],
+      "summary": "入院中にコミュニケーション支援者が付き添う際に用いる確認書を改め、患者用と支援者用の様式を示す。都道府県の担当部局等に、保険医療機関や審査支払機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/23028/r80701_kokuho.pdf",
+      "attachments": [
+        {
+          "name": "別添 障害者の入院に係る支援に関する確認書（患者用・支援者用）",
+          "type": "様式・記載例",
+          "url": "https://www.pref.osaka.lg.jp/documents/23028/r80701_kokuho.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001740772",
+      "title": "ベースアップ評価料等に係る診療報酬請求について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-19",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬"
+      ],
+      "summary": "施設基準の届出と請求内容に食い違いが見られたため、6月・7月診療分は審査支払で特段の対応を行うよう調整した。8月診療分以降は受理された施設基準を再確認し、適切に請求するよう管内の医療機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001740772.pdf",
+      "attachments": [
+        {
+          "name": "ベースアップ評価料等の特設ページ",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00053.html",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001744554",
+      "title": "ベースアップ評価料等に係る賃金改善実績報告書（令和７年度分）及び賃金改善中間報告書（令和８年度分）の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-01",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "診療報酬",
+        "処遇改善"
+      ],
+      "summary": "8月31日の報告期限をやむを得ず過ぎた医療機関等には、速やかに地方厚生（支）局長へ提出するよう求める。今後の提出には厚生労働省の特設ページに掲載した最新の様式を用いる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001744554.pdf",
+      "attachments": [
+        {
+          "name": "ベースアップ評価料等の特設ページ",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00053.html",
           "inMain": false
         }
       ],
