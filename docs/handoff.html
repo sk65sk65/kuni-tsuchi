@@ -42,7 +42,7 @@
     </div>
   </header>
   <main class="wrap">
-    <p class="date">作成日 <time datetime="2026-12-15">2026年12月15日</time>（日本時間）</p>
+    <p class="date">最終更新日 <time datetime="2026-12-15">2026年12月15日</time>（日本時間）</p>
     <nav aria-label="目次">
       <h2>目次</h2>
       <ul>
@@ -52,6 +52,7 @@
         <li><a href="#review">手動更新の手順</a></li>
         <li><a href="#automation">定期収集と公開</a></li>
         <li><a href="#troubleshooting">公開確認と障害時の対応</a></li>
+        <li><a href="#maintenance">この資料の更新</a></li>
       </ul>
     </nav>
     <section id="scope">
@@ -78,8 +79,8 @@
       <h2>構成とデータ</h2>
       <p>GitHub Pagesが <code>docs/</code> を配信する静的サイトです。トップページはHTML・CSS・JavaScriptで構成し、ブラウザーが <code>data/notices.json</code> を取得して検索・絞り込み・並べ替えを行います。サイトの表示にOpenAI APIは不要です。 <a href="https://github.com/sk65sk65/kuni-tsuchi">ソースリポジトリ</a></p>
       <dl>
-        <dt><code>docs/index.html</code> と <code>docs/handoff.html</code></dt>
-        <dd>通知一覧画面とこの資料。分野タグは掲載データから作り、選択した分野をすべて持つ通知を表示する。タグ追加時は既存の表記を優先する。</dd>
+        <dt><code>docs/index.html</code>・<code>docs/handoff.html</code>・<code>docs/excluded.html</code></dt>
+        <dd>通知一覧画面、この資料、掲載対象外文書一覧。分野タグは掲載データから作り、選択した分野をすべて持つ通知を表示する。掲載対象外文書一覧は除外記録を読み込み、件名と確認できた発出日を表示する。発出日が確認できない場合は空欄とする。</dd>
         <dt><code>docs/data/notices.json</code></dt>
         <dd>掲載データの正本。<code>notices</code> の各行にID、件名、文書番号、発出日、発出元、宛先、分野、概要、原文URL、添付資料、登録日を持つ。施行日が確認できない場合は空欄。日付は <code>YYYY-MM-DD</code> を使い、発出日と登録日を区別する。</dd>
         <dt><code>docs/data/excluded.json</code></dt>
@@ -125,6 +126,15 @@ node scripts/collect-notices.mjs --discover</code></pre>
         <li>公開前に <code>main</code> が動いた場合は、最新のデータに変更を適用し直して重複を再確認する。データは反映済みでPagesだけが失敗した場合は、現在のPages設定に対応する公開処理を再実行する。</li>
         <li>誤掲載の修正は対象の行または添付リンクだけに絞り、ほかの通知を巻き戻さずに反映する。</li>
       </ul>
+    </section>
+    <section id="maintenance">
+      <h2>この資料の更新</h2>
+      <p>次の担当者の判断や作業に影響する決定をしたとき、または運用を変えたときは、その作業とあわせてこの資料を更新する。</p>
+      <ol>
+        <li>掲載・除外・保留の基準や、今後も適用する例外を決めた場合は、判断の根拠と適用範囲を記す。収集元、定期実行、公開経路、データ形式や画面の運用が変わった場合は、該当する手順を書き換える。</li>
+        <li>変更日を「最終更新日」に反映する。必要に応じて公式資料、変更を反映したコミット、Actionsの実行履歴など、後から確認できる根拠を添える。</li>
+        <li>通常の通知追加は掲載データに記録する。今後の判断や手順に関係する変更があるときは、この資料と実際の設定・コードを照合し、公開後に記載内容も確認する。</li>
+      </ol>
     </section>
     <p><a href="./">通知文書の一覧に戻る</a></p>
   </main>
