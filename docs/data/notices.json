@@ -38255,6 +38255,151 @@
       "memo": "大阪府が公開した厚生労働省の通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001729889",
+      "title": "災害発生時における保険診療関係等及び診療報酬の取扱いについて",
+      "docNumber": "保医発0331第2号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "一定の基準を満たす災害では、個別通知の発出を待たずに保険診療や診療報酬の特例を適用する。対象地域や期間と、被災者の受入れ、職員派遣、医療機関の被災などに応じた取扱いを定める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001732674",
+      "title": "令和８年熊本地震の被災に関する労災診療費等の請求の取扱いについて",
+      "docNumber": "基補発0803第1号",
+      "issuedDate": "2026-08-03",
+      "ministry": "厚生労働省",
+      "bureau": "労働基準局補償課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県労働局労働基準部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "労災保険"
+      ],
+      "summary": "診療録などを失い通常の請求が難しい労災保険指定医療機関等について、7月診療分の特例請求の方法を定める。災害救助法適用日の翌日以降の診療分は、可能な限り通常の手続きで請求する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10200000/001732674.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001743341",
+      "title": "令和８年８月千葉豪雨に係る保険診療関係等及び診療報酬の取扱いについて（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "千葉豪雨は3月31日付通知が定める対象災害に当たり、9月30日まで保険診療や診療報酬の特例が適用されることを知らせる。都道府県の担当課などに関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10200000/001743341.pdf",
+      "attachments": [
+        {
+          "name": "災害発生時における保険診療関係等及び診療報酬の取扱いについて（令和8年3月31日付通知）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001743342",
+      "title": "令和８年８月千葉豪雨にかかる災害による被災に関する診療報酬等の請求の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "診療報酬"
+      ],
+      "summary": "診療録やレセプト用の機器などが被災した保険医療機関等は、8月診療分を概算請求できる。概算請求を選ぶ場合は原則として9月10日までに審査支払機関へ届け出る。8月14日以降の診療分は可能な限り通常の方法で請求する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10200000/001743342.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001754074",
+      "title": "令和８年８月千葉豪雨の被災に伴う保険診療関係等の特例措置の期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-10-01",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "9月30日までとされていた保険診療や診療報酬の特例を10月1日以降も当面継続する。都道府県の担当課などに関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10200000/001754074.pdf",
+      "attachments": [
+        {
+          "name": "災害発生時における保険診療関係等及び診療報酬の取扱いについて（令和8年3月31日付通知）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
     }
   ]
 }
