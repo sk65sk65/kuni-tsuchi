@@ -37262,6 +37262,604 @@
       "memo": "熊本県が公開した厚生労働省の事務連絡。",
       "addedBy": "manual",
       "addedDate": "2026-12-14"
+    },
+    {
+      "id": "mhlw-001732754",
+      "title": "令和８年熊本地震による被災者の生活保護の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局保護課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・市町村 民生主管部生活保護担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "生活保護",
+        "災害対策"
+      ],
+      "summary": "熊本地震の被災者の生活保護は、避難先での保護の実施責任などを定めた東日本大震災時の２件の通知に準じて扱うよう自治体に求める。一時的に保護費の支給が困難な場合の取扱いについては、改めて示すとしている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732754.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 東北地方太平洋沖地震による被災者の生活保護の取扱いについて（社援保発0317第1号）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732754.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "別添２ 東北地方太平洋沖地震による被災者の生活保護の取扱いについて（その２）（社援保発0329第1号）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001732754.pdf#page=4",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "kaigo-1560",
+      "series": "介護保険最新情報 Vol.1560",
+      "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-15",
+      "ministry": "厚生労働省",
+      "bureau": "老健局老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県介護保険担当課（室）、各市町村介護保険担当課（室）、各介護保険関係団体（本文：各都道府県・市町村介護保険主管部（局））",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "介護保険",
+        "介護報酬"
+      ],
+      "summary": "令和９年度介護報酬改定に先立ち、指定居宅サービス等の基準改正案と、指定登録施設介護支援等の基準案について意見募集を開始したことを伝える。自治体に、条例改正が必要となる場合を踏まえて準備への配慮を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001780334.pdf",
+      "attachments": [
+        {
+          "name": "別紙１ 指定居宅サービス等の基準改正案の概要",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001780334.pdf#page=3",
+          "inMain": true
+        },
+        {
+          "name": "別紙２ 指定登録施設介護支援等の基準案の概要",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/001780334.pdf#page=21",
+          "inMain": true
+        },
+        {
+          "name": "e-Gov 意見募集（指定居宅サービス等）",
+          "type": "参考資料",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260288",
+          "inMain": false
+        },
+        {
+          "name": "e-Gov 意見募集（指定登録施設介護支援等）",
+          "type": "参考資料",
+          "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260299",
+          "inMain": false
+        }
+      ],
+      "memo": "２件の意見募集の締切は令和９年１月10日23時59分。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001732282",
+      "title": "令和８年熊本地震に係る保健師等チームの応援派遣可否について（照会）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局健康課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "福岡県、佐賀県、長崎県、大分県、宮崎県、鹿児島県及び沖縄県の衛生主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "保健師",
+        "公衆衛生",
+        "災害対策"
+      ],
+      "summary": "避難所や在宅の被災者の健康管理に当たる保健師等チームについて、九州・沖縄の７県に派遣の可否を照会する。市町村の保健師なども含めた編成の検討を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001732282.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001227907",
+      "title": "令和８年熊本地震による災害により被害を受けた社会福祉事業施設等に対する災害復旧に係る融資について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局福祉基盤課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・市区町村 民生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "社会福祉",
+        "財政支援",
+        "災害対策"
+      ],
+      "summary": "福祉医療機構の災害復旧資金について、熊本地震で被災した社会福祉事業施設等を対象に融資率の引上げなどを行う。自治体に、関係施設等への周知と災害復旧補助金の内示時の再周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://ssl.city.kitakyushu.lg.jp/files/001227907.pdf",
+      "attachments": [],
+      "memo": "北九州市が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-249345",
+      "title": "令和８年熊本地震による災害により被害を受けた医療関係施設等に対する災害復旧に係る融資について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "ministry": "厚生労働省",
+      "bureau": "医政局医療経営改革課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・市区町村 衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "財政支援",
+        "災害対策"
+      ],
+      "summary": "熊本地震で被災した医療関係施設等を対象に、福祉医療機構の災害復旧資金の融資率を引き上げるなどの特例を示す。自治体に管内施設への周知と、災害復旧補助金の内示時の再周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/249345.pdf",
+      "attachments": [],
+      "memo": "山口県が公開した厚生労働省の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-01_080806_zimurennraku",
+      "title": "令和８年度に発生した災害により被災した医療施設等に係る災害復旧費補助金の活用意向の報告について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-06",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課救急・周産期医療等対策室",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局） 災害医療主管部（課）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "補助金",
+        "災害対策"
+      ],
+      "summary": "熊本地震を含む令和８年度の災害で被災した医療施設等について、復旧に必要な経費と補助金の活用意向を取りまとめるよう都道府県に依頼する。被災案件の協議書の提出期限を９月16日とし、添付資料で制度と実地調査を案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/01_080806_zimurennraku.pdf",
+      "attachments": [
+        {
+          "name": "別紙１ 医療施設等災害復旧費補助金のご案内",
+          "type": "概要資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/02_080806_bessi1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別紙２ 実地調査について",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/03_080806_bessi2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "様式１ 医療施設等災害復旧費協議書",
+          "type": "様式・記載例",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/04_080806_yousiki1.xlsx",
+          "inMain": false
+        },
+        {
+          "name": "別添 活用意向取りまとめ表",
+          "type": "様式・記載例",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/05_080806_yousiki1_betten.xlsx",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r80824_tokuteihizyousaigai",
+      "title": "「令和八年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令」の公布・施行に伴う留意点（厚生労働省医政局所管法令関係）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-24",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市及び特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続",
+        "災害対策"
+      ],
+      "summary": "熊本地震の特定非常災害指定に伴い、医政局所管法令に基づく行政上の義務を期限内に履行できなかった場合の免責などの取扱いを示す。医療法上の届出など対象となり得る手続を例示する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r80824_tokuteihizyousaigai.pdf",
+      "attachments": [],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-01_r80828tokuteikinou",
+      "title": "「特定機能病院に関する事項について」の一部改正について",
+      "docNumber": "医政発0828第13号",
+      "issuedDate": "2026-08-28",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-28",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "医療法施行規則の改正に伴い、特定機能病院の業務報告に用いる様式を変更する。自治体に管内の関係医療機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/01_r80828tokuteikinou.pdf",
+      "attachments": [
+        {
+          "name": "改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/02_r80828tokuteisankou.pdf",
+          "inMain": false
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/03_r80828tokuteibtten.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-01_r80930_gairaikinouhoukoku",
+      "title": "外来機能報告等に関するガイドラインの改正について",
+      "docNumber": "医政地発0930第2号",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-09-30",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "外来機能報告に関する厚生労働省告示第367号の一部が９月30日から適用されることに伴い、ガイドラインを改正する。都道府県に市区町村、関係団体及び関係機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/01_r80930_gairaikinouhoukoku.pdf",
+      "attachments": [
+        {
+          "name": "改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/02_r80930_gairaikinouhoukoku.pdf",
+          "inMain": false
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/03_r80930_gairaikinouhoukoku.pdf",
+          "inMain": false
+        },
+        {
+          "name": "正誤表",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001759514.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r80909_chibagouu",
+      "title": "令和８年８月千葉豪雨の被災に伴う診療録等の文書の保存に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・医薬局・保険局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区の医務・薬務主管課、地方厚生（支）局医療課・医事課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続",
+        "災害対策"
+      ],
+      "summary": "被災により診療録や調剤録などを失った場合に、災害時の医療分野の文書保存に関する取扱いを適用する。滅失の確認や対応は、医療機関等が復旧作業に着手できる段階で行って差し支えないとする。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r80909_chibagouu.pdf",
+      "attachments": [
+        {
+          "name": "別紙 対象文書",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/r80909_chibagouu.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r80929_0827oosameniyoruhisai",
+      "title": "令和８年８月27日からの大雨による被災に伴う診療録等の文書の保存に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-29",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・医薬局・保険局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・保健所設置市・特別区の医務・薬務主管課、地方厚生（支）局医療課・医事課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続",
+        "災害対策"
+      ],
+      "summary": "被災により診療録や調剤録などを失った場合に、災害時の医療分野の文書保存に関する取扱いを適用する。滅失の確認や対応は、医療機関等が復旧作業に着手できる段階で行って差し支えないとする。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r80929_0827oosameniyoruhisai.pdf",
+      "attachments": [
+        {
+          "name": "別紙 対象文書",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/r80929_0827oosameniyoruhisai.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r80909_iryouyakkyokukinouzyouhouteikyouseido",
+      "title": "医療・薬局機能情報提供制度において報告された情報の活用について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・健康・生活衛生局・医薬局・老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県の医療機能情報提供制度担当課及び薬局機能情報提供制度担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "薬局",
+        "デジタル化"
+      ],
+      "summary": "病院等や薬局が報告した最新の機能情報を、がん情報サービスと地域包括ケア「見える化」システムの更新にも活用すると都道府県に伝える。活用対象から個人情報を除く。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r80909_iryouyakkyokukinouzyouhouteikyouseido.pdf",
+      "attachments": [],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r81019_online",
+      "title": "オンライン診療指針等に関するお問い合わせ窓口の周知及び法令違反等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-19",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市及び特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "オンライン診療",
+        "指導監査"
+      ],
+      "summary": "オンライン診療指針等の問い合わせ窓口を、医療機関や関係市区町村などに周知するよう求める。法令違反が疑われる場合の報告徴収や立入検査など、自治体が取り得る対応を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r81019_online.pdf",
+      "attachments": [],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001764773",
+      "title": "オンライン診療システムにおける不正ログイン事案の発生に伴うセキュリティ対策強化のお願い",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-28",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報連携担当参事官室・医政局医事課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "オンライン診療",
+        "情報セキュリティ"
+      ],
+      "summary": "オンライン診療サービスで不正ログインが発生したことを受け、多要素認証の有効化やパスワードの使い回し防止などの対策を求める。都道府県に、管内の医療機関と医療情報システム事業者への周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10808000/001764773.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001760093",
+      "title": "「医療法及び医師法の一部を改正する法律の施行について（通知）」の一部改正について",
+      "docNumber": "医政発1016第1号",
+      "issuedDate": "2026-10-16",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続",
+        "デジタル化"
+      ],
+      "summary": "医師少数区域等で勤務した医師の認定について、マイナポータルによるオンライン申請の手続を追加する。自治体に管内市区町村や関係機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001760093.pdf",
+      "attachments": [
+        {
+          "name": "改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/001760637.pdf",
+          "inMain": false
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/03_r81016_ishisyousuukuiki.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-01_r80909_kentaisokuteisitu",
+      "title": "「検体測定室に関するガイドライン」の一部改正について",
+      "docNumber": "医政発0909第14号",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "検体測定室に関するガイドラインを改正し、開設などに係る届出先を厚生労働省医政局医療経営改革課に改める。自治体に管内の関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/01_r80909_kentaisokuteisitu.pdf",
+      "attachments": [
+        {
+          "name": "改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/02_r80909_kentaisokuteisitu.pdf",
+          "inMain": false
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/03_r80909_kentaisokuteisitu.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-04_r80909_kentaisokuteisituqa",
+      "title": "「検体測定室に関するガイドラインに係る疑義解釈集（Ｑ＆Ａ）」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "医政局医療経営改革課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市及び特別区の衛生検査所業務担当部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "行政手続"
+      ],
+      "summary": "ガイドラインの改正に合わせて疑義解釈集を更新する。変更・休止・廃止・再開の届書に記入する年月日に関する回答で、開設届の提出先の部署名を改める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/04_r80909_kentaisokuteisituqa.pdf",
+      "attachments": [
+        {
+          "name": "改正後の疑義解釈集",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/05_r80909_kentaisokuteisituqa.pdf",
+          "inMain": false
+        },
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/06_r80909_kentaisokuteisituqa.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
     }
   ]
 }
