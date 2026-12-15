@@ -37860,6 +37860,401 @@
       "memo": "大阪府が公開した厚生労働省の通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001739882",
+      "title": "令和８年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部（こども家庭庁支援局と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の障害保健福祉・児童福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "障害福祉",
+        "障害児支援"
+      ],
+      "summary": "熊本地震の被災区域に関し、精神障害者保健福祉手帳や障害福祉サービス事業者の指定など、満了日の延長対象となる権利利益を示す。自治体に、管内市町村や関係事業者への周知と適切な事務処理を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001739882.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001747002",
+      "title": "令和８年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令等について（職業安定行政関係）",
+      "docNumber": "職発0817第5号",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "労働",
+        "行政手続"
+      ],
+      "summary": "特定非常災害の指定と厚生労働省告示第324号を受け、職業安定行政での権利利益の満了日延長や期限内に履行できなかった義務の免責に関する留意点を示す。労働局に関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001747002.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 特定非常災害指定政令",
+          "type": "法令・告示の本文",
+          "url": "https://www.mhlw.go.jp/content/001747003.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添２ 特定非常災害特別措置法",
+          "type": "法令・告示の本文",
+          "url": "https://www.mhlw.go.jp/content/001747004.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添３ 厚生労働省告示第324号",
+          "type": "法令・告示の本文",
+          "url": "https://www.mhlw.go.jp/content/001747005.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添４ 政令の周知依頼",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001747006.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添６ 期限内に履行されなかった義務に関する措置",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001747008.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001747009",
+      "title": "「特定非常災害の被害者の権利利益の保全等を図るための特別措置に関する法律第三条第二項の規定に基づき同条第一項の特定権利利益に係る期間の延長に関し当該延長後の満了日を令和九年一月二十七日とする措置を指定する件」の制定等について",
+      "docNumber": "職発0817第6号",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "独立行政法人高齢・障害・求職者雇用支援機構理事長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-08-17",
+      "fields": [
+        "災害対策",
+        "障害福祉",
+        "労働"
+      ],
+      "summary": "特定被災区域に主たる事業所がある事業主について、対象となる障害者雇用調整金・報奨金等の申請期限を令和９年１月27日まで延長する。実施機関に、対象となる申請と事務処理の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001747009.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001747010",
+      "title": "令和８年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令等の取扱いについて（労働力需給調整事業関係）",
+      "docNumber": "職需発0817第1号",
+      "issuedDate": "2026-08-17",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局需給調整事業課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "労働",
+        "行政手続"
+      ],
+      "summary": "特定被災区域に係る有料・無料職業紹介事業と労働者派遣事業の許可について、対象となる有効期間を令和９年１月27日まで延長する場合の取扱いを示す。期限内に履行できなかった義務に関する実務上の対応も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001747010.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001761998",
+      "title": "雇用保険法施行令等の一部改正について",
+      "docNumber": "開発0930第5号",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "人材開発統括官",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-09-30",
+      "fields": [
+        "災害対策",
+        "職業能力開発",
+        "補助金"
+      ],
+      "summary": "熊本地震で著しい被害を受けた県立の職業能力開発校等の施設・設備について、災害復旧費の国の補助率を２分の１から３分の２に引き上げる。被災区域での認定職業訓練に必要な施設等の復旧についても、補助率の特例を設ける。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001761998.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001738193",
+      "title": "令和８年熊本地震への対応について（人材開発支援助成金関係）",
+      "docNumber": "職発0810第2号・開発0810第2号",
+      "issuedDate": "2026-08-10",
+      "ministry": "厚生労働省",
+      "bureau": "職業安定局・人材開発統括官",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "熊本労働局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対策",
+        "労働",
+        "職業能力開発",
+        "補助金"
+      ],
+      "summary": "災害救助法の適用地域に所在する事業主等について、地震前に開始した職業訓練を被災により修了できない場合でも、既に要した経費と賃金を人材開発支援助成金の対象とする。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001738193.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001756262",
+      "title": "今冬の急性呼吸器感染症（ARI）への総合対策の推進について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・健康・生活衛生局ほか（こども家庭庁・文部科学省等と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生部局、都道府県・指定都市・中核市の介護・福祉・こども園部局、教育委員会、関係団体等（別紙）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "公衆衛生",
+        "学校保健",
+        "介護"
+      ],
+      "summary": "冬の急性呼吸器感染症の流行に備え、自治体に保健・医療提供体制をあらかじめ確認するよう求める。管内市区町村や関係機関への周知に用いる総合対策、Q&A、施設の感染予防の手引を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10900000/001756262.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 今冬の対策",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001756263.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添２ 対策に関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/10900000/001756264.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添３ 保健・医療提供体制の確認等",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001756265.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添４ 施設等内感染予防の手引",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001756266.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001715364",
+      "title": "今夏の急性呼吸器感染症（ARI）等への対策の推進について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-30",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・健康・生活衛生局ほか（こども家庭庁・文部科学省等と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生部局、都道府県・指定都市・中核市の介護・福祉・こども園部局、教育委員会、関係団体等（別紙）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "公衆衛生",
+        "学校保健",
+        "介護"
+      ],
+      "summary": "夏に流行する急性呼吸器感染症や手足口病等に備え、対策と保健・医療提供体制の確認事項をまとめた。都道府県に管内市区町村などへの周知と、衛生・福祉・教育部局の連携を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10900000/001715364.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 今夏の対策",
+          "type": "概要資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001715375.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添２ 対策に関するQ&A",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/10900000/001715376.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添３ 保健・医療提供体制の確認等",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001715377.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添４ 施設等内感染予防の手引",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10900000/001715378.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001763060",
+      "title": "不正アクセスによる漏えい等の事案を踏まえた対応について（内閣官房国家サイバー統括室からの依頼事項）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-09",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報連携担当参事官室",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "情報セキュリティ"
+      ],
+      "summary": "内閣官房国家サイバー統括室が不正アクセスによる情報漏えい等を受けて発出した注意喚起を、都道府県に伝える。管内の医療機関等に既出の防御対策を改めて周知するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10808000/001763060.pdf",
+      "attachments": [
+        {
+          "name": "内閣官房国家サイバー統括室からの依頼事項",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/130024/02_r81009_huseiakusesu_betten01.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001763062",
+      "title": "大規模な漏えい等事案を踏まえた対応について（注意喚起）の周知について（個人情報保護委員会からの依頼事項）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-15",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報連携担当参事官室",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "個人情報保護",
+        "情報セキュリティ"
+      ],
+      "summary": "個人情報保護委員会が個人情報取扱事業者に向けて改訂した、大規模な漏えい等に関する注意喚起を伝える。都道府県に関係団体や関係機関への周知と、対応事項の実施を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10808000/001763062.pdf",
+      "attachments": [
+        {
+          "name": "個人情報保護委員会の注意喚起",
+          "type": "参考資料",
+          "url": "https://www.ppc.go.jp/news/careful_information/261007_alert/",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r81022_keisyoureportno7",
+      "title": "医療事故の再発防止に向けた警鐘レポートNo.7の公表について",
+      "docNumber": "医政改発1022第1号",
+      "issuedDate": "2026-10-22",
+      "ministry": "厚生労働省",
+      "bureau": "医政局医療経営改革課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市及び特別区の衛生主管部（局）長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "安全管理"
+      ],
+      "summary": "小児の急性腹症に関連した死亡を扱う警鐘レポートの公表を伝える。自治体に、管内医療機関の医療安全管理委員会や医療安全管理者等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/130024/r81022_keisyoureportno7.pdf",
+      "attachments": [
+        {
+          "name": "日本医療安全調査機構 警鐘レポート",
+          "type": "参考資料",
+          "url": "https://www.medsafe.or.jp/survey/alarm",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
     }
   ]
 }
