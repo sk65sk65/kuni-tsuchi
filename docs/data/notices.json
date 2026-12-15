@@ -39019,6 +39019,235 @@
       "memo": "山口県が公開した厚生労働省の通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-001756870",
+      "title": "令和８年８月13日からの大雨に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10808000/001756870.pdf#page=1",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "中央社会保険医療協議会の会議資料に収録された、令和8年8月14日付の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-r080625_kourousyoutuuti",
+      "title": "令和８年６月24日からの大雨に伴う災害に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-24",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.saitama.lg.jp/documents/282110/r080625_kourousyoutuuti.pdf",
+      "attachments": [],
+      "memo": "埼玉県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000499156",
+      "title": "令和８年８月27日からの大雨に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000499156.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-20260129-ko",
+      "title": "令和８年１月21日からの大雪に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-29",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://ajhc.or.jp/siryo/20260129-ko.pdf",
+      "attachments": [],
+      "memo": "日本医療法人協会が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-260130_2",
+      "title": "令和８年１月21日からの大雪に伴う災害の被災者に係るマイナ保険証又は資格確認書等の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2026/260130_2.pdf#page=3",
+      "attachments": [],
+      "memo": "全日本病院協会が公開したPDFの3ページ目に都道府県宛ての原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-080423jimurenrakubetten",
+      "title": "令和８年岩手県大槌町の林野火災に伴う災害の被災者に係るマイナ保険証又は資格確認書等の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/098/807/080423jimurenrakubetten.pdf",
+      "attachments": [],
+      "memo": "岩手県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-260424_4",
+      "title": "令和８年岩手県大槌町の林野火災に伴う災害の被災者に係る公費負担医療の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-23",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局・社会・援護局（こども家庭庁と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生・衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療",
+        "公費負担医療"
+      ],
+      "summary": "必要書類を提示できない被災者について、制度の対象者であることを申し出て、氏名・生年月日・住所等を確認することで公費負担医療を受けられるようにする。緊急の場合は指定医療機関以外での受診も認め、請求事務の取扱いを別紙で示す。",
+      "summaryBy": "ai",
+      "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2026/260424_4.pdf#page=3",
+      "attachments": [],
+      "memo": "全日本病院協会が公開したPDFの3ページ目に都道府県宛ての原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
+    },
+    {
+      "id": "mhlw-000498722",
+      "title": "令和８年７月17日から18日にかけての大雨に伴う災害の被災者に係るマイナ保険証又は資格確認書の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）の後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "災害でマイナ保険証や資格確認書を提示できない被災者は、氏名、生年月日、連絡先や加入制度に応じた情報を申し出て保険診療を受けられる。都道府県の担当課などにこの取扱いの実施と関係者への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000498722.pdf",
+      "attachments": [
+        {
+          "name": "保医発0331第2号 災害時の保険診療・診療報酬の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/10200000/001729889.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-15"
     }
   ]
 }
