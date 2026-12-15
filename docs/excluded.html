@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>掲載対象外文書一覧｜国の通知文書リンク集（非公式）</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6f5f1;
+      color: #1f2328;
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      line-height: 1.6;
+    }
+    header { background: #1d5c63; color: #fff; }
+    header a { color: inherit; text-underline-offset: .18em; }
+    .wrap { max-width: 58rem; margin: 0 auto; padding: 1.25rem clamp(1rem, 4vw, 2rem); }
+    h1 { margin: .4rem 0 0; font-size: clamp(1.4rem, 4vw, 1.9rem); }
+    table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid #dcd9d0;
+      font-size: .9rem;
+    }
+    th, td { padding: .65rem .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #dcd9d0; }
+    th { background: #e3efef; }
+    th:last-child { width: 7.75rem; }
+    td:first-child { overflow-wrap: anywhere; }
+    td:last-child { color: #5c636b; white-space: nowrap; }
+    @media (max-width: 440px) {
+      th, td { padding: .5rem; }
+      th:last-child { width: 6.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a href="./">国の通知文書リンク集（非公式）に戻る</a>
+      <h1 id="title">掲載対象外文書一覧</h1>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="status" role="status" hidden>一覧を読み込んでいます。</p>
+    <noscript>文書一覧を表示するにはJavaScriptを有効にしてください。</noscript>
+    <table id="documents" aria-labelledby="title" hidden>
+      <thead>
+        <tr><th scope="col">件名</th><th scope="col">発出日</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+  <script>
+    // 旧データのうち、公式一覧または通知本文で確認した発出日。
+    // 厚労省の新着通知・介護保険最新情報、消防庁の通知一覧と本文を照合。
+    const confirmedDates = {
+      "mhlw-T261204I0010": "2026-12-04",
+      "mhlw-T261204I0020": "2026-12-04",
+      "kaigo-1556": "2026-12-04",
+      "kaigo-1557": "2026-12-04",
+      "mhlw-T261203X0030": "2026-12-01",
+      "mhlw-T261202I0040": "2026-12-01",
+      "fdma-20261201_yobo1": "2026-12-01",
+      "mhlw-T261202I0010": "2026-11-30",
+      "mhlw-T261202I0020": "2026-11-30",
+      "mhlw-T261202I0030": "2026-11-30",
+      "mhlw-T261201I0010": "2026-11-30",
+      "mhlw-T261202S0060": "2026-11-30",
+      "mhlw-T261201S0020": "2026-11-30",
+      "mhlw-T261117I0010": "2026-11-16",
+      "mhlw-T261117I0020": "2026-11-16",
+      "mhlw-T261117I0030": "2026-11-16",
+      "mhlw-T261117I0040": "2026-11-16",
+      "mhlw-T261117I0050": "2026-11-16",
+      "mhlw-T261117I0060": "2026-11-16",
+      "mhlw-T261117I0070": "2026-11-16",
+      "mhlw-T261118S0040": "2026-11-16",
+      "fdma-261116_yobou_494": "2026-11-16",
+      "mhlw-T261113I0010": "2026-11-12",
+      "mhlw-T261113I0020": "2026-11-12",
+      "mhlw-T261113I0030": "2026-11-12",
+      "mhlw-T261112I0010": "2026-11-12",
+      "mhlw-T261112I0020": "2026-11-12",
+      "mhlw-T261112I0030": "2026-11-12",
+      "mhlw-T261112I0040": "2026-11-12",
+      "mhlw-T261116S0010": "2026-11-12",
+      "mhlw-T261116S0020": "2026-11-12",
+      "mhlw-T261116S0030": "2026-11-12",
+      "mhlw-T261116S0040": "2026-11-12",
+      "mhlw-T261116S0050": "2026-11-12",
+      "mhlw-T261111I0010": "2026-11-05",
+      "mhlw-T261109I0010": "2026-11-05",
+      "mhlw-T261105I0010": "2026-11-05",
+      "mhlw-T261106X0010": "2026-11-04",
+      "mhlw-T261106X0020": "2026-11-04",
+      "mhlw-T261106I0030": "2026-11-04",
+      "mhlw-T261102I0010": "2026-10-30",
+      "mhlw-T261102I0020": "2026-10-30",
+      "mhlw-T261102S0030": "2026-10-30",
+      "mhlw-T261102S0050": "2026-10-30",
+      "mhlw-T261027I0010": "2026-10-27",
+      "mhlw-T261026I0060": "2026-10-23",
+      "mhlw-T261023I0030": "2026-10-22",
+      "mhlw-T261023I0020": "2026-10-21",
+      "mhlw-T261022I0010": "2026-10-21",
+      "mhlw-T261023S0010": "2026-10-21",
+      "kaigo-1544": "2026-09-18",
+      "kaigo-1543": "2026-09-11",
+      "fdma-2026_09_09_yobo": "2026-09-09",
+      "fdma-2026_09_07_yobo1": "2026-09-07",
+      "fdma-2026_09_07_yobo2": "2026-09-07",
+      "fdma-kyuuki_260813": "2026-08-13",
+      "kaigo-1531": "2026-07-31",
+      "fdma-57b19b301cc4af1314d7c7a993fbbeb3a11736b0": "2026-07-27",
+      "kaigo-1521": "2026-07-08",
+      "fdma-260702_yobou_jimu1": "2026-07-02",
+      "kaigo-1519": "2026-06-30",
+      "fdma-kikennbutu142": "2026-06-24",
+      "fdma-8dc5570d24a6bfadee06cb532b82f42477624202": "2026-06-24",
+      "kaigo-1514": "2026-06-23",
+      "fdma-zimu-260618": "2026-06-18",
+      "kaigo-1511": "2026-06-15",
+      "kaigo-1510": "2026-06-03",
+      "kaigo-1504": "2026-05-22",
+      "kaigo-1503": "2026-05-11",
+      "kaigo-1498": "2026-04-28",
+      "kaigo-1471": "2026-02-26",
+      "kaigo-1470": "2026-02-20",
+      "kaigo-1468": "2026-02-05",
+      "kaigo-1463": "2026-01-21",
+      "kaigo-1457": "2025-12-26",
+      "fdma-251225_yobou_jimu1": "2025-12-25",
+      "kaigo-1451": "2025-12-24",
+      "fdma-87d10a5e6453dcb455c5e3e7f91f31a89d0abf46": "2025-12-17",
+      "kaigo-1447": "2025-12-12",
+      "kaigo-1446": "2025-12-09"
+    };
+
+    const status = document.getElementById("status");
+    const table = document.getElementById("documents");
+    const titles = new Intl.Collator("ja");
+    const dates = new Intl.DateTimeFormat("ja-JP", { dateStyle: "medium", timeZone: "UTC" });
+
+    function validDate(date) {
+      if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return "";
+      const value = new Date(date);
+      return Number.isFinite(value.getTime()) && value.toISOString().slice(0, 10) === date ? date : "";
+    }
+
+    status.hidden = false;
+    fetch("data/excluded.json", { cache: "no-cache" })
+      .then(response => {
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        return response.json();
+      })
+      .then(data => {
+        const notices = data.excluded.map(entry => ({
+          title: entry.title,
+          date: validDate(entry.issuedDate) || confirmedDates[entry.id] || ""
+        }));
+        if (!notices.length) {
+          status.textContent = "掲載対象外文書はありません。";
+          return;
+        }
+        notices.sort((a, b) => b.date.localeCompare(a.date) || titles.compare(a.title, b.title));
+        const rows = document.createDocumentFragment();
+        for (const notice of notices) {
+          const row = document.createElement("tr");
+          row.insertCell().textContent = notice.title;
+          const dateCell = row.insertCell();
+          if (notice.date) {
+            const time = document.createElement("time");
+            time.dateTime = notice.date;
+            time.textContent = dates.format(new Date(notice.date));
+            dateCell.append(time);
+          }
+          rows.append(row);
+        }
+        table.tBodies[0].append(rows);
+        table.hidden = false;
+        status.hidden = true;
+      })
+      .catch(() => {
+        status.textContent = "一覧を読み込めませんでした。時間をおいて再読み込みしてください。";
+      });
+  </script>
+</body>
+</html>

@@ -122,6 +122,8 @@
     font-size: .85rem;
   }
   .handoff-link a { color: var(--accent); text-underline-offset: .18em; }
+  .handoff-link ul { margin: 0; padding: 0; list-style: none; }
+  .handoff-link li + li { margin-top: 4px; }
   .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
   .count { font-size: .9rem; color: var(--muted); }
   .toolbar select { width: auto; }
@@ -241,7 +243,12 @@
     </details>
 
     <button class="reset" id="reset">条件をクリア</button>
-    <p class="handoff-link"><a href="handoff.html">運用の引き継ぎ資料（AI向け）</a></p>
+    <nav class="handoff-link" aria-label="関連資料">
+      <ul>
+        <li><a href="handoff.html">運用の引き継ぎ資料（AI向け）</a></li>
+        <li><a href="excluded.html">掲載対象外文書一覧</a></li>
+      </ul>
+    </nav>
   </aside>
 
   <main>
