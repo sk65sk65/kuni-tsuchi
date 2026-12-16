@@ -40771,9 +40771,89 @@
           "type": "参考資料",
           "url": "https://www.mhlw.go.jp/content/001773877.pdf#page=2",
           "inMain": true
+        },
+        {
+          "name": "関連 令和８年熊本地震被災医療施設等災害復旧費実地調査要領（会発1104第1号）",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/322556.pdf",
+          "inMain": false
+        },
+        {
+          "name": "関連 令和８年熊本地震被災医療施設等災害復旧費補助金交付要綱",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/322555.pdf",
+          "inMain": false
         }
       ],
       "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-319798",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等設備災害復旧費の国庫補助について",
+      "docNumber": "厚生労働省発社援0925第1号",
+      "issuedDate": "2026-09-25",
+      "ministry": "厚生労働省",
+      "bureau": "事務次官",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-28",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "障害福祉"
+      ],
+      "summary": "障害福祉サービス事業所や保護施設などの設備復旧に係る国庫補助の交付要綱を示した。地震による災害の発生日から適用し、都道府県に市町村や社会福祉法人等への周知を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/319798.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等設備災害復旧費国庫補助金交付要綱",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/319798.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-319799",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等設備災害復旧費事業の実施について",
+      "docNumber": "社援発0925第1号",
+      "issuedDate": "2026-09-25",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-28",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "障害福祉"
+      ],
+      "summary": "被災した障害福祉サービス事業所等の再開に必要な備品購入や初期契約費用のほか、就労継続支援事業所の大規模生産設備の復旧を補助対象とした。被災状況の確認方法と事業再開の考え方も示している。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/319799.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等設備災害復旧費事業実施要綱",
+          "type": "参考資料",
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/319799.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "熊本県が公開した厚生労働省通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
     }
