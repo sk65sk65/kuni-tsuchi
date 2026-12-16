@@ -13136,8 +13136,8 @@
       "title": "降積雪期における防災態勢の強化等について",
       "docNumber": "中防消第10号",
       "issuedDate": "2026-11-27",
-      "ministry": "総務省",
-      "bureau": "消防庁",
+      "ministry": "中央防災会議",
+      "bureau": "会長",
       "recipients": [
         "都道府県"
       ],
@@ -13151,7 +13151,7 @@
       "summaryBy": "ai",
       "url": "https://www.fdma.go.jp/laws/tutatsu/items/261127_bousai_1.pdf",
       "attachments": [],
-      "memo": "都道府県経由で市町村へ周知依頼あり。本文の発出者は中央防災会議会長。",
+      "memo": "消防庁が公開した中央防災会議会長通知。都道府県防災会議を通じて市町村防災会議等に周知を依頼。",
       "addedBy": "manual",
       "addedDate": "2026-11-27"
     },
@@ -41011,6 +41011,69 @@
         }
       ],
       "memo": "文部科学省とこども家庭庁の連名通知。原文はこども家庭庁が公開。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "fdma-8b7c83da3b50d8ccac1a75c9c68cd77adc89c5b1",
+      "title": "NTT固定電話網のIP化に伴う消防機関へ通報する火災報知設備の接続回線に係る対応について",
+      "docNumber": "",
+      "issuedDate": "2025-12-02",
+      "ministry": "総務省",
+      "bureau": "消防庁予防課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管課、東京消防庁、各指定都市消防本部",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "デジタル化"
+      ],
+      "summary": "NTTの固定電話網の段階的な移行に伴い、火災通報装置の新設・更改時にIP電話回線の利用を案内するよう周知を求めた。IP電話回線への接続時に参照する消防庁通知も示している。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/8b7c83da3b50d8ccac1a75c9c68cd77adc89c5b1.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 NTTから日本火災報知機工業会への周知依頼",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/8b7c83da3b50d8ccac1a75c9c68cd77adc89c5b1.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 NTTから消防庁への連絡",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/8b7c83da3b50d8ccac1a75c9c68cd77adc89c5b1.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県には管内市町村等への周知を依頼。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "fdma-251202_bousai_1",
+      "title": "降積雪期における防災態勢の強化等について",
+      "docNumber": "中防消第10号",
+      "issuedDate": "2025-12-02",
+      "ministry": "中央防災会議",
+      "bureau": "会長",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "関係都道府県防災会議会長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "大雪や暴風雪に備え、災害初動体制、道路の除排雪、孤立のおそれがある地域や要配慮者への対応を強化するよう求めた。2025年11月改訂の「市町村のための降雪対応の手引き」も含め、関係機関と市町村防災会議への周知を依頼している。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/251202_bousai_1.pdf",
+      "attachments": [],
+      "memo": "消防庁が公開した中央防災会議会長通知。都道府県防災会議を通じて市町村防災会議等に周知を依頼。",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
     }
