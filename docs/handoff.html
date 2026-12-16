@@ -81,6 +81,7 @@
       <dl>
         <dt><code>docs/index.html</code>・<code>docs/handoff.html</code>・<code>docs/excluded.html</code></dt>
         <dd>通知一覧画面、この資料、掲載対象外文書一覧。分野タグは掲載データから作り、選択した分野をすべて持つ通知を表示する。掲載対象外文書一覧は除外記録を読み込み、件名と確認できた発出日を表示する。発出日が確認できない場合は空欄とする。</dd>
+        <dd>発出年月と施行・適用年月は、それぞれ <code>issuedDate</code> と <code>effectiveDate</code> で絞り込む。年だけなら年単位、月も指定すれば月単位で比較し、「以前」「以降」は境界の年・月を含める。両方を指定したときは両条件を満たす通知を表示し、日付が空欄の通知は該当する日付条件の対象外とする。</dd>
         <dt><code>docs/data/notices.json</code></dt>
         <dd>掲載データの正本。<code>notices</code> の各行にID、件名、文書番号、発出日、発出元、宛先、分野、概要、原文URL、添付資料、登録日を持つ。施行日が確認できない場合は空欄。日付は <code>YYYY-MM-DD</code> を使い、発出日と登録日を区別する。</dd>
         <dt><code>docs/data/excluded.json</code></dt>

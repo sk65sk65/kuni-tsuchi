@@ -77,6 +77,10 @@
     background: #fff;
   }
   label.check { display: flex; align-items: center; gap: 6px; font-size: .9rem; cursor: pointer; padding: 2px 0; }
+  .date-filter { margin: 12px 0 0; padding: 0; border: 0; min-inline-size: 0; }
+  .date-filter legend { padding: 0; margin-bottom: 6px; color: var(--muted); font-size: .8rem; font-weight: bold; }
+  .date-filter-controls { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 4px; }
+  .date-filter select { min-width: 0; padding: 6px 3px; font-size: .8rem; }
   .field-picker { border: 1px solid var(--line); border-radius: 6px; }
   .field-picker summary { padding: 8px 10px; font-size: .85rem; cursor: pointer; }
   .field-count { color: var(--muted); margin-left: 6px; }
@@ -217,6 +221,32 @@
     <h2>キーワード（件名・文書番号・号数・概要）</h2>
     <input type="search" id="q" placeholder="例：保発0930第5号、Vol.1549、補装具">
 
+    <fieldset class="date-filter" data-date-field="issuedDate">
+      <legend>発出年月</legend>
+      <div class="date-filter-controls">
+        <select aria-label="発出年"><option value="">年</option></select>
+        <select aria-label="発出月" disabled><option value="">月</option></select>
+        <select aria-label="発出年月の範囲" disabled>
+          <option value="">一致</option>
+          <option value="before">以前</option>
+          <option value="after">以降</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset class="date-filter" data-date-field="effectiveDate">
+      <legend>施行・適用年月</legend>
+      <div class="date-filter-controls">
+        <select aria-label="施行・適用年"><option value="">年</option></select>
+        <select aria-label="施行・適用月" disabled><option value="">月</option></select>
+        <select aria-label="施行・適用年月の範囲" disabled>
+          <option value="">一致</option>
+          <option value="before">以前</option>
+          <option value="after">以降</option>
+        </select>
+      </div>
+    </fieldset>
+
     <h2>発出元省庁</h2>
     <select id="f-ministry"><option value="">すべて</option></select>
 
@@ -286,7 +316,7 @@ const ATTACH_TYPES = ["通知本文", "新旧対照表", "改正後全文", "概
 const NEW_DAYS = 30;
 
 let notices = [];
-const state = { q: "", recipients: new Set(), type: "", ministry: "", bureau: "", attach: "", fields: new Set(), sort: "issued-desc" };
+const state = { q: "", recipients: new Set(), type: "", ministry: "", bureau: "", attach: "", fields: new Set(), dates: new Map(), sort: "issued-desc" };
 
 // 全角半角・空白の違いを無視して比べるための正規化
 function norm(s) {
@@ -375,7 +405,41 @@ function filterFieldOptions() {
     state.fields.size ? `${state.fields.size}分野選択中` : "";
 }
 
+function buildDateFilters() {
+  document.querySelectorAll(".date-filter").forEach(group => {
+    const field = group.dataset.dateField;
+    const [year, month, range] = group.querySelectorAll("select");
+    const years = new Set(notices.map(n => n[field]?.match(/^\d{4}(?=-)/)?.[0]).filter(Boolean));
+    [...years].sort().reverse().forEach(value => year.add(new Option(`${value}年`, value)));
+    for (let value = 1; value <= 12; value++) {
+      month.add(new Option(`${value}月`, String(value).padStart(2, "0")));
+    }
+
+    group.addEventListener("change", () => {
+      month.disabled = range.disabled = !year.value;
+      if (year.value) {
+        const prefix = month.value ? `${year.value}-${month.value}` : year.value;
+        state.dates.set(field, { prefix, range: range.value });
+      } else {
+        month.value = range.value = "";
+        state.dates.delete(field);
+      }
+      render();
+    });
+  });
+}
+
+function matchesDate(date, { prefix, range }) {
+  if (!date) return false;
+  // 年だけを指定した場合は年単位で比べ、境界の年・月も結果に含める。
+  const value = date.slice(0, prefix.length);
+  if (range === "before") return value <= prefix;
+  if (range === "after") return value >= prefix;
+  return value === prefix;
+}
+
 function buildFilters() {
+  buildDateFilters();
   const rec = document.getElementById("f-recipients");
   rec.innerHTML = RECIPIENTS.map(r =>
     `<label class="check"><input type="checkbox" value="${esc(r)}"> ${esc(r)}向け</label>`).join("");
@@ -428,6 +492,12 @@ function buildFilters() {
 function resetAll() {
   state.q = ""; state.type = ""; state.ministry = ""; state.bureau = ""; state.attach = "";
   state.recipients.clear(); state.fields.clear();
+  state.dates.clear();
+  document.querySelectorAll(".date-filter").forEach(group => {
+    const [year, month, range] = group.querySelectorAll("select");
+    year.value = month.value = range.value = "";
+    month.disabled = range.disabled = true;
+  });
   document.getElementById("q").value = "";
   ["f-type", "f-ministry", "f-attach"].forEach(id => document.getElementById(id).selectedIndex = 0);
   fillBureauOptions();
@@ -439,6 +509,9 @@ function resetAll() {
 }
 
 function matches(n) {
+  for (const [field, condition] of state.dates) {
+    if (!matchesDate(n[field], condition)) return false;
+  }
   if (state.q) {
     const hay = norm([n.title, n.docNumber, n.series, n.summary, n.memo].join(" "));
     const words = state.q.normalize("NFKC").split(/\s+/).filter(Boolean).map(norm);
@@ -539,7 +612,7 @@ function toWarekiShort(iso) {
 // 検索・絞り込みを何もしていないか
 function noConditions() {
   return !state.q.trim() && !state.ministry && !state.bureau && !state.type && !state.attach
-    && state.recipients.size === 0 && state.fields.size === 0;
+    && state.recipients.size === 0 && state.fields.size === 0 && state.dates.size === 0;
 }
 
 // 新着文書一覧：1ページ目で、検索・絞り込みをしていないときだけ出す
