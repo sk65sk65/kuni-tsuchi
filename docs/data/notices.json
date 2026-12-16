@@ -40100,6 +40100,66 @@
       "memo": "千葉県が公開した国の通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-765596",
+      "title": "令和８年台風第25号に伴う災害により被災した要介護高齢者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "千葉県・東京都の一部に加え、神奈川県の一部にも災害救助法が適用された。被災した要介護高齢者等への対応について、関係保険者への周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/765596.pdf",
+      "attachments": [
+        {
+          "name": "別添 神奈川県宛て通知",
+          "type": "通知本文",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/765596.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "福島県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-mhlw_20260831_02_c",
+      "title": "令和８年８月27日からの大雨に伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-30",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "災害救助法の適用が富山県・石川県の一部に加え福井県の一部に広がった。介護保険の被保険者証や負担割合証を提示できない被災者のサービス利用と、要介護認定の申請・更新の特例を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.japanpt.or.jp/info/asset/pdf/mhlw_20260831_02_c.pdf",
+      "attachments": [],
+      "memo": "日本理学療法士協会が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
     }
   ]
 }
