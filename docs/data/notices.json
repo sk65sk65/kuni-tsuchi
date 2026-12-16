@@ -35993,6 +35993,12 @@
           "type": "参考資料",
           "url": "https://www.mhlw.go.jp/content/001737767.pdf#page=2",
           "inMain": true
+        },
+        {
+          "name": "改正後全文（2026年9月9日一部改正）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001748295.pdf",
+          "inMain": false
         }
       ],
       "memo": "",
@@ -40504,6 +40510,270 @@
       "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/509969.pdf",
       "attachments": [],
       "memo": "岐阜県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001750209",
+      "title": "令和８年熊本地震による災害に係る「厚生労働省所管補助施設災害復旧費実地調査要領」の取扱いについて（通知）",
+      "docNumber": "会発0902第1号",
+      "issuedDate": "2026-09-02",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房会計課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・政令指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金"
+      ],
+      "summary": "熊本地震の被災施設について、通常の単価を使いにくい場合に現地の適正単価を使えることを示した。理由書と自治体の了承がある場合の１者見積りや、調査方法に応じた被害写真の添付の取扱いも示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001750209.pdf",
+      "attachments": [
+        {
+          "name": "別紙 単価・歩掛り及び被害写真の取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001750209.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001753824",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等災害復旧費の国庫補助について",
+      "docNumber": "厚生労働省発社援0909第8号",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "事務次官",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "社会福祉"
+      ],
+      "summary": "熊本地震で被災した社会福祉施設等の復旧に適用する国庫補助の交付要綱を示した。対象施設や交付条件を定め、都道府県に市区町村や社会福祉法人等への周知を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001753824.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等災害復旧費国庫補助金交付要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001753824.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001753823",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等災害復旧費の国庫補助に係る特例措置について",
+      "docNumber": "老発0909第2号",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "熊本県知事・熊本市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護保険"
+      ],
+      "summary": "熊本県内で一定の要件を満たす有料老人ホームや、老人デイサービスセンター、訪問看護事業所などについて、交付要綱上の「その他施設」として扱う特例を示した。熊本県に管内市町村や社会福祉法人等への周知を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001753823.pdf",
+      "attachments": [
+        {
+          "name": "別紙 特例措置の対象施設と取扱い",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001753823.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001748298",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等設備災害復旧費（介護事業所・施設等復旧支援事業分）の国庫補助について",
+      "docNumber": "厚生労働省発老0909第1号",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "事務次官",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-28",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護保険"
+      ],
+      "summary": "被災した介護事業所・施設等の事業再開を支援する国庫補助について、対象施設や交付条件を定めた。交付要綱は地震による災害の発生日から適用する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001748298.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等設備災害復旧費国庫補助金交付要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001748298.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001748299",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等設備災害復旧費補助金（介護事業所・施設等復旧支援事業分）の国庫補助に係る申請手続について",
+      "docNumber": "",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "老健局高齢者支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の介護保険所管課（室）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護保険"
+      ],
+      "summary": "介護事業所・施設等の事業再開支援に係る国庫補助について、自治体の提出期日を第１回は2026年10月30日、第２回は2027年１月29日とした。申請書に加え、見積書や被災状況を確認できる資料などの提出を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001748299.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001748300",
+      "title": "令和八年熊本地震による災害に係る社会福祉施設等設備災害復旧事業（介護事業所・施設等復旧支援事業分）の実施について",
+      "docNumber": "老発0909第1号",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-28",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "介護保険"
+      ],
+      "summary": "被災した介護事業所が事業を再開するための備品購入費や新たな活動場所の賃借に伴う初期費用などを対象とした。現地調査を行わない場合は、罹災証明書などで被災状況を確認するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001748300.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等設備災害復旧事業実施要綱",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001748300.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001762484",
+      "title": "令和８年梅雨前線豪雨から台風第25号までの一連の気象現象による災害に係る社会福祉施設等災害復旧費国庫補助の協議について",
+      "docNumber": "社援発1022第2号・老発1022第4号",
+      "issuedDate": "2026-10-22",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "社会福祉"
+      ],
+      "summary": "豪雨や台風で被災した社会福祉施設等の国庫補助について、協議の対象となる事業や書類の提出方法を示した。施設整備の協議額は原則１件80万円以上とし、複合施設は施設全体で判定する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001762484.pdf",
+      "attachments": [
+        {
+          "name": "別紙 社会福祉施設等災害復旧費事務取扱要領",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001762484.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001773877",
+      "title": "令和８年熊本地震による災害に係る「厚生労働省所管補助施設災害復旧費実地調査要領」及び「令和８年熊本地震被災医療施設等災害復旧費実地調査要領」の取扱いについて（追加措置分）（通知）",
+      "docNumber": "会発1127第5号",
+      "issuedDate": "2026-11-27",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房会計課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・政令指定都市市長・中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "補助金",
+        "医療"
+      ],
+      "summary": "熊本地震の復旧補助で机上調査の対象となる申請額を、医療施設等は7,100万円未満、保健衛生施設等は１億4,000万円未満、社会福祉施設等は2,900万円未満に引き上げた。採択を保留する調査額の基準も施設種別ごとに引き上げた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001773877.pdf",
+      "attachments": [
+        {
+          "name": "別紙 机上調査と採択保留の追加措置",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001773877.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
     }
