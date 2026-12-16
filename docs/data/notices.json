@@ -40160,6 +40160,352 @@
       "memo": "日本理学療法士協会が公開した厚生労働省の通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-761648",
+      "title": "令和８年８月27日からの大雨に伴う災害により被災した要介護高齢者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "富山県・石川県の一部に災害救助法が適用されたことを受け、被災した要介護高齢者等の避難支援や介護サービスの継続について関係保険者への周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/761648.pdf",
+      "attachments": [
+        {
+          "name": "別添 富山県・石川県宛て通知",
+          "type": "通知本文",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/761648.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "福島県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-r80827hihokennsyasyo",
+      "title": "令和８年８月27日からの大雨に伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "富山県・石川県の一部で、被保険者証や負担割合証を提示できない被災者は、氏名・住所・生年月日・負担割合を申し出て介護サービスを利用できる。要介護認定の申請や更新が難しい場合の特例も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r80827hihokennsyasyo.pdf",
+      "attachments": [],
+      "memo": "石川県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-r81001hihokennsyasyou",
+      "title": "令和８年台風第25号に伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "千葉県・東京都の一部に加え神奈川県の一部で、被保険者証や負担割合証を提示できない被災者は、氏名・住所・生年月日・負担割合を申し出て介護サービスを利用できる。要介護認定の申請や更新が難しい場合の特例も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r81001hihokennsyasyou.pdf",
+      "attachments": [],
+      "memo": "石川県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-514034",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害により被災した要介護高齢者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "鹿児島県の一部に加え愛知県の一部に災害救助法が適用されたことを受け、被災した要介護高齢者等の避難支援や介護サービスの継続について関係保険者への周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/514034.pdf",
+      "attachments": [
+        {
+          "name": "別添 愛知県宛て通知",
+          "type": "通知本文",
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/514034.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "岐阜県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-r80909hihokensyasyou",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "鹿児島県の一部に加え愛知県の一部で、被保険者証や負担割合証を提示できない被災者は、氏名・住所・生年月日・負担割合を申し出て介護サービスを利用できる。要介護認定の申請や更新が難しい場合の特例も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r80909hihokensyasyou.pdf",
+      "attachments": [],
+      "memo": "石川県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-20260714-1",
+      "title": "令和８年７月滋賀県甲賀市の土砂崩れに伴う災害に係る介護報酬等の柔軟な取扱い（基準緩和等）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "老健局高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・市町村介護保険担当主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護報酬",
+        "要介護認定"
+      ],
+      "summary": "避難先の市町村による要介護認定等の代行を認め、入所者が一時避難したときの請求を示す。被災により施設基準や算定要件を一時的に満たせない場合の柔軟な取扱いも示す。",
+      "summaryBy": "ai",
+      "url": "https://www.city.kawaguchi.lg.jp/material/files/group/42/20260714-1.pdf",
+      "attachments": [],
+      "memo": "川口市が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-file_20267142135852_1",
+      "title": "令和８年７月滋賀県甲賀市の土砂崩れに伴う災害により被災した要介護高齢者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "滋賀県の一部に災害救助法が適用されたことを受け、被災した要介護高齢者等の避難支援や介護サービスの継続について関係保険者への周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.kaigo-wel.city.nagoya.jp/view/kaigo/company/docs/2026071400035/file_contents/file_20267142135852_1.pdf",
+      "attachments": [
+        {
+          "name": "別添 滋賀県宛て通知",
+          "type": "通知本文",
+          "url": "https://www.kaigo-wel.city.nagoya.jp/view/kaigo/company/docs/2026071400035/file_contents/file_20267142135852_1.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "名古屋市が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-file_20267142135920_1",
+      "title": "令和８年７月滋賀県甲賀市の土砂崩れに伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-13",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "滋賀県の一部で、被保険者証や負担割合証を提示できない被災者は、氏名・住所・生年月日・負担割合を申し出て介護サービスを利用できる。要介護認定の申請や更新が難しい場合の特例も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.kaigo-wel.city.nagoya.jp/view/kaigo/company/docs/2026071400035/file_contents/file_20267142135920_1.pdf",
+      "attachments": [],
+      "memo": "名古屋市が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-0717ame",
+      "title": "令和８年７月17日から18日にかけての大雨に伴う災害に係る介護報酬等の柔軟な取扱い（基準緩和等）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・市町村介護保険担当主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護報酬",
+        "要介護認定"
+      ],
+      "summary": "避難先の市町村による要介護認定等の代行を認め、入所者が一時避難したときの請求を示す。被災により施設基準や算定要件を一時的に満たせない場合の柔軟な取扱いも示す。",
+      "summaryBy": "ai",
+      "url": "https://www.city.saitama.lg.jp/005/001/018/010/p133055_d/fil/0717ame.pdf",
+      "attachments": [],
+      "memo": "さいたま市が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-r080821taiou",
+      "title": "令和８年７月17日から18日にかけての大雨に伴う災害により被災した要介護高齢者等への対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "栃木県の一部に災害救助法が適用されたことを受け、被災した要介護高齢者等の避難支援や介護サービスの継続について関係保険者への周知・指導を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r080821taiou.pdf",
+      "attachments": [
+        {
+          "name": "別添 栃木県宛て通知",
+          "type": "通知本文",
+          "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r080821taiou.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "石川県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-r080821teizi",
+      "title": "令和８年７月17日から18日にかけての大雨に伴う災害による被災者に係る被保険者証の提示等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・高齢者支援課・認知症施策・地域介護推進課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・各市区町村介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険",
+        "要介護認定"
+      ],
+      "summary": "栃木県の一部で、被保険者証や負担割合証を提示できない被災者は、氏名・住所・生年月日・負担割合を申し出て介護サービスを利用できる。要介護認定の申請や更新が難しい場合の特例も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.ishikawa.lg.jp/ansin/saigaibousai/documents/documents/r080821teizi.pdf",
+      "attachments": [],
+      "memo": "石川県が公開した厚生労働省の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-509969",
+      "title": "災害時における介護保険サービスの利用と災害救助法による支援との関係について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-24",
+      "ministry": "厚生労働省",
+      "bureau": "老健局（内閣府政策統括官（防災担当）と連名）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県防災担当主管部（局）、各都道府県介護保険主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "介護保険"
+      ],
+      "summary": "災害時も介護保険による支援を基本とし、サービスの提供が急迫した事情で難しい場合の災害救助法上の支援を整理する。施設から避難した入所者に対する介護保険給付や、必要な輸送費の取扱いも示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/509969.pdf",
+      "attachments": [],
+      "memo": "岐阜県が公開した国の通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
     }
   ]
 }
