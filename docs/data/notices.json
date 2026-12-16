@@ -40856,6 +40856,163 @@
       "memo": "熊本県が公開した厚生労働省通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-16"
+    },
+    {
+      "id": "fdma-hyoukagaidorain1216",
+      "title": "「林野火災用消火薬剤の評価ガイドラインについて（通知）」の一部改正等について",
+      "docNumber": "消防災第182号・消防広第732号・消防予第541号・消防特第222号",
+      "issuedDate": "2026-12-16",
+      "ministry": "総務省",
+      "bureau": "消防庁防災課・広域応援室・予防課・特殊災害室",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "林野火災"
+      ],
+      "summary": "林野火災用消火薬剤の評価ガイドラインにリスクアセスメントの項目を追加した。消火薬剤の健康・環境への影響を評価する試験手順書の掲載先も案内している。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/hyoukagaidorain1216.pdf",
+      "attachments": [
+        {
+          "name": "別添 改正後の通知・評価ガイドライン",
+          "type": "改正後全文",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/hyoukagaidorain1216.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "試験方法等と試験結果報告書の新旧対照表（抜粋）",
+          "type": "新旧対照表",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/hyoukagaidorain1216.pdf#page=18",
+          "inMain": true
+        },
+        {
+          "name": "消防庁 林野火災用消火薬剤の試験手順書掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/mission/prevention/rinyashoukayakuzai",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "fdma-261202_yobou_jimu1",
+      "title": "食品工場及び業務用厨房施設等における一酸化炭素中毒事故の防止について",
+      "docNumber": "",
+      "issuedDate": "2026-12-01",
+      "ministry": "総務省",
+      "bureau": "消防庁予防課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管課、各消防本部、非常備町村消防防災主管課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "事故防止"
+      ],
+      "summary": "立入検査などの機会に、食品工場や業務用厨房のある事業所へ、ガス設備の使用中の換気や使用前後の点検について注意喚起するよう依頼している。経済産業省の要請文書を添付している。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261202_yobou_jimu1.pdf",
+      "attachments": [
+        {
+          "name": "別添 経済産業省の要請文書",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/261202_yobou_jimu1.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mhlw-001781689",
+      "title": "臨床研究法、再生医療等の安全性の確保等に関する法律等に関連する各種申請及び公開に関するオンライン手続サイトの一時的停止に伴う取扱いについて",
+      "docNumber": "",
+      "issuedDate": "2026-12-16",
+      "ministry": "厚生労働省",
+      "bureau": "医政局研究開発政策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・保健所設置市・特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "デジタル化"
+      ],
+      "summary": "オンライン手続の一時停止中は、臨床研究や再生医療等の所定の申請・届出などを電子メールで受け付ける。自治体に関係者への周知を求め、登録・公表に必要な情報の事前保存と、再開後の手続も示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10800000/001781689.pdf",
+      "attachments": [
+        {
+          "name": "厚生労働省の案内と臨床研究法に係る様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78019.html",
+          "inMain": false
+        },
+        {
+          "name": "再生医療等の安全性の確保等に関する法律に関する様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/saisei_iryou/forms.html",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
+    },
+    {
+      "id": "mext-8shou293-hoiku",
+      "title": "保育所や幼稚園等における虐待の防止及び発生時の対応等に関するガイドラインの一部改訂等について（通知）",
+      "docNumber": "こ成保第347号・8文科初第293号",
+      "issuedDate": "2026-04-24",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局（こども家庭庁成育局と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事・教育委員会教育長、各指定都市・中核市・児童相談所設置市市長、各指定都市・中核市教育委員会教育長、各国立大学法人の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "幼児教育",
+        "児童福祉"
+      ],
+      "summary": "保育所や幼稚園等での虐待の重大事案は担当省庁へ速やかに報告し、事実確認を行った事案は虐待と判断したかどうかにかかわらず毎年度の調査で報告する扱いを示した。都道府県の公表用ひな形や、自治体の事実確認に使う調査票も案内している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ee30f1d8-3d23-437e-b44d-7807f9afb66c/4f503267/20260424_policies_hoiku_hoiku-gyakutaiboushi_18.pdf",
+      "attachments": [
+        {
+          "name": "別紙 ガイドライン新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ee30f1d8-3d23-437e-b44d-7807f9afb66c/4f503267/20260424_policies_hoiku_hoiku-gyakutaiboushi_18.pdf#page=4",
+          "inMain": true
+        },
+        {
+          "name": "ガイドライン改訂後全文",
+          "type": "改正後全文",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ee30f1d8-3d23-437e-b44d-7807f9afb66c/b2c3eea8/20260422_hoiku_hoiku-gyakutaiboushi_17.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "文部科学省とこども家庭庁の連名通知。原文はこども家庭庁が公開。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-16"
     }
   ]
 }
