@@ -41350,6 +41350,303 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-fukuoka-306292",
+      "title": "医療機関におけるＧＬＰ-１受容体作動薬及びＧＩＰ/ＧＬＰ-１受容体作動薬の処方等に関する対応について",
+      "docNumber": "医政発1215第1号・医薬発1215第8号",
+      "issuedDate": "2026-12-15",
+      "ministry": "厚生労働省",
+      "bureau": "医政局・医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "医薬品",
+        "指導監督"
+      ],
+      "summary": "厚生労働省は医療機関への聞き取りで、診察・診療録・処方時の体制やオンライン診療の規制遵守を確認するとした。都道府県等に、医療機関への指導の参考にし、管内で不適切な事案を把握した場合は対応するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306292.pdf",
+      "attachments": [],
+      "memo": "福岡県が公開した厚生労働省通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-kanagawa-01_tuuchi-r080609",
+      "title": "「自立支援医療費の支給認定について」の一部改正について",
+      "docNumber": "障発0609第1号・こ支障第159号",
+      "issuedDate": "2026-06-09",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部（こども家庭庁支援局と連名）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、指定都市市長、中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-01",
+      "fields": [
+        "障害福祉",
+        "公費負担医療",
+        "自立支援医療"
+      ],
+      "summary": "市町村民税非課税世帯の自立支援医療で「低所得１」を判定する際の収入基準を、80万9,000円以下から82万6,500円以下に改めた。自治体に管内市町村や関係団体への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kanagawa.jp/documents/12005/01_tuuchi.pdf",
+      "attachments": [
+        {
+          "name": "別添1 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pref.kanagawa.jp/documents/12005/02_sinkyu.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.pref.kanagawa.jp/documents/12005/03_zenbun.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "厚生労働省・こども家庭庁連名通知。神奈川県が公開。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-kanagawa-251226jimurenraku",
+      "title": "自立支援医療の経過的特例に係る支給認定の取扱いについて",
+      "docNumber": "",
+      "issuedDate": "2025-12-26",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部精神・障害保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、指定都市、中核市、市町村の障害保健福祉主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "公費負担医療",
+        "自立支援医療"
+      ],
+      "summary": "負担上限額に関する経過的特例について、改正政令の施行前に支給認定するときは当時の期限である2027年3月31日までの適用を原則とした。特例が延長された場合の扱いを受給者証にあらかじめ記載するなどの対応も、自治体の判断で可能とした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kanagawa.jp/documents/12005/251226jimurenraku.pdf",
+      "attachments": [],
+      "memo": "神奈川県が公開した厚生労働省の文書。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-kanagawa-260122tuti",
+      "title": "自立支援医療制度と医療保険の特定疾病制度の併用者に係る更生医療における自立支援医療費の審査及び支給等に関する会計検査院の是正及び是正改善の処置要求等への対応について",
+      "docNumber": "障精発0122第1号",
+      "issuedDate": "2026-01-22",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部精神・障害保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、指定都市、中核市の障害保健福祉主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "公費負担医療",
+        "自立支援医療"
+      ],
+      "summary": "更生医療費の過大支給に関する会計検査院の指摘を受け、対象の実施主体に国庫負担金の実績額の精査と、過大支給分の返還等を求めた。必要に応じた自主点検や、都道府県による継続的な周知と適正審査の徹底も示している。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kanagawa.jp/documents/12005/260122tuti.pdf",
+      "attachments": [
+        {
+          "name": "別添1〜4の掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.pref.kanagawa.jp/docs/yv4/cnt/f5082/p1211344.html",
+          "inMain": false
+        }
+      ],
+      "memo": "神奈川県が公開した厚生労働省の文書。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-kanagawa-r080522",
+      "title": "医療費助成のオンライン資格確認ができなかった時の代替措置について",
+      "docNumber": "",
+      "issuedDate": "2026-05-22",
+      "ministry": "厚生労働省",
+      "bureau": "大臣官房情報化担当参事官室",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、政令指定都市、中核市の医療費助成オンライン資格確認連絡調整担当部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-05-25",
+      "fields": [
+        "公費負担医療",
+        "医療費助成",
+        "デジタル化"
+      ],
+      "summary": "機器の不具合などで医療費助成のオンライン資格確認ができない場合に、マイナポータルの医療受給者証画面を使った代替確認を可能とした。自治体に管内医療機関などへの周知と必要な対応を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kanagawa.jp/documents/12005/r080522.pdf",
+      "attachments": [
+        {
+          "name": "別紙 代替措置の説明",
+          "type": "参考資料",
+          "url": "https://www.pref.kanagawa.jp/documents/12005/r080522.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "神奈川県が公開した厚生労働省の文書。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001725627",
+      "title": "「災害派遣精神医療チーム（DPAT）活動要領について」の一部改正について",
+      "docNumber": "医政地発0331第4号",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県の衛生主管部（局）長、精神保健福祉主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "災害対応",
+        "精神保健",
+        "DPAT"
+      ],
+      "summary": "2025年度末で経過措置が終了したことに伴い、DPAT統括者の取扱いを見直した。都道府県に改正後の活動要領を確認し、管内のDPAT登録機関等へ周知するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001725627.pdf",
+      "attachments": [
+        {
+          "name": "別紙 改正後のDPAT活動要領",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/001725627.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "別添 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/001725628.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001681330-r080327",
+      "title": "精神保健及び精神障害者福祉に関する法律施行令第十二条第三号に規定する講習会の指定基準等について",
+      "docNumber": "障発0327第5号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、指定都市市長、中核市市長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "精神保健",
+        "相談支援"
+      ],
+      "summary": "自治体が行う精神保健福祉相談員向け講習会の指定基準を改めた。講習の実施主体、科目や到達目標、指定申請手続を示し、相談支援に携わる保健師以外の職員も受講できる取扱いを記載している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12200000/001681330.pdf",
+      "attachments": [],
+      "memo": "2023年11月27日付通知の2026年3月27日一部改正後の全文。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-tohoku-09gigi1_08",
+      "title": "疑義解釈資料の送付について（その１）",
+      "docNumber": "",
+      "issuedDate": "2026-06-23",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部精神・障害保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各地方厚生局健康福祉部、各都道府県・指定都市の精神保健福祉主管部（局）",
+      "revisionType": "Q&A",
+      "effectiveDate": "",
+      "fields": [
+        "精神保健",
+        "診療報酬",
+        "医療観察法"
+      ],
+      "summary": "医療観察法の診療報酬改定に関し、医療観察法病棟の入院料で看護師の勤務時間や病床数をどう数えるかを示した。外部評価会議の体制を後から整備した場合の再届出や、加算の取扱いも整理している。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/09gigi1_08.pdf",
+      "attachments": [
+        {
+          "name": "別添 医療観察法の診療報酬に係る疑義解釈",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/09gigi1_08.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "東北厚生局の令和8年度医療観察法診療報酬改定資料。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-tohoku-09gigi2_08",
+      "title": "疑義解釈資料の送付について（その２）",
+      "docNumber": "",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局障害保健福祉部精神・障害保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各地方厚生局健康福祉部、各都道府県・指定都市の精神保健福祉主管部（局）",
+      "revisionType": "Q&A",
+      "effectiveDate": "",
+      "fields": [
+        "精神保健",
+        "診療報酬",
+        "医療観察法"
+      ],
+      "summary": "医療観察法病棟入院料には、医科診療報酬の入院基本料にある看護師の夜勤時間上限による減算が適用されないと示した。入院医学管理料を算定しない場合の診療費の扱いと、退院許可申立てに関する加算や外泊加算も整理している。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/09gigi2_08.pdf",
+      "attachments": [
+        {
+          "name": "別添 医療観察法の診療報酬に係る疑義解釈",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/09gigi2_08.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "東北厚生局の令和8年度医療観察法診療報酬改定資料。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
     }
   ]
 }
