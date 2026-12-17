@@ -41681,6 +41681,414 @@
       "memo": "原則2027年5月20日施行。薬機法施行規則第284条第1項の引用条文を改める一部規定は公布日施行。管下市町村等への周知依頼あり。",
       "addedBy": "manual",
       "addedDate": "2026-12-17"
+    },
+    {
+      "id": "soumu-16ikkatsu-02",
+      "title": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律」による地方公営企業法の改正について（通知）",
+      "docNumber": "総財公第38号",
+      "issuedDate": "2026-06-03",
+      "ministry": "総務省",
+      "bureau": "自治財政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・指定都市・市区町村の長および企業管理者、関係一部事務組合の組合長・企業団の企業長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "地方自治制度",
+        "公営企業"
+      ],
+      "summary": "地方公営企業の業務状況を説明する書類の提出・公表を、毎事業年度2回以上から1回以上に改める。条例改正が必要となる場合の対応や、自治体ウェブサイトへの掲載、自治体の財政状況と同時に公表する際の留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.cao.go.jp/bunken-suishin/ikkatsu/doc/16ikkatsu/16ikkatsu_tsuchi_02.pdf",
+      "attachments": [
+        {
+          "name": "第16次地方分権一括法 施行日一覧表",
+          "type": "参考資料",
+          "url": "https://www.cao.go.jp/bunken-suishin/ikkatsu/doc/16ikkatsu/shikoukijitsu.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "第16次地方分権一括法に係る技術的助言。内閣府掲載の総務省通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "soumu-16ikkatsu-03",
+      "title": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律」による地方独立行政法人法の改正について（通知）",
+      "docNumber": "総行経第33号",
+      "issuedDate": "2026-06-03",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-09-03",
+      "fields": [
+        "地方自治制度",
+        "地方独立行政法人"
+      ],
+      "summary": "地方独立行政法人の解散時に、清算人が債権者へ債権の申出を求める公告の回数を3回以上から1回以上に改める。設立団体から各法人へ、都道府県から管内市区町村へ周知するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cao.go.jp/bunken-suishin/ikkatsu/doc/16ikkatsu/16ikkatsu_tsuchi_03.pdf",
+      "attachments": [
+        {
+          "name": "第16次地方分権一括法 施行日一覧表",
+          "type": "参考資料",
+          "url": "https://www.cao.go.jp/bunken-suishin/ikkatsu/doc/16ikkatsu/shikoukijitsu.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "第16次地方分権一括法に係る技術的助言。内閣府掲載の総務省通知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001703359",
+      "title": "「人獣共通感染症病原体監視システム（ZAS）」の活用について",
+      "docNumber": "感感発0316第4号",
+      "issuedDate": "2026-03-16",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "保健所"
+      ],
+      "summary": "自治体に人獣共通感染症の監視システムの活用を求める。従来の死亡動物の報告機能に愛玩動物等の検査結果を登録する機能を加え、関係機関で連携して記録する際の留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10900000/001703359.pdf",
+      "attachments": [],
+      "memo": "令和8年5月1日一部改正後の通知。利用開始は令和8年3月。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001755345",
+      "title": "A型肝炎発生届受理時の検体の確保等について",
+      "docNumber": "健生食監発1001第2号・感感発1001第1号",
+      "issuedDate": "2026-10-01",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局食品監視安全課・健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "食品衛生",
+        "保健所"
+      ],
+      "summary": "A型肝炎の発生届を受けた自治体に、検体確保や疫学調査、国立感染症研究所との情報共有を求める。旧通知を廃止し、組織統合後の連絡先を案内した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001755345.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001755290",
+      "title": "E型肝炎発生届受理時の検体の確保等について",
+      "docNumber": "健生食監発1001第3号・感感発1001第2号",
+      "issuedDate": "2026-10-01",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局食品監視安全課・健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "食品衛生",
+        "保健所"
+      ],
+      "summary": "E型肝炎の発生届を受けた際に、感染症対策と食品衛生の担当部局が連携して調査し、国立感染症研究所へ必要な情報を共有するよう求める。平成28年の旧通知を廃止した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001755290.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001757345",
+      "title": "「重症熱性血小板減少症候群（SFTS）に関するQ＆A」の更新について",
+      "docNumber": "",
+      "issuedDate": "2026-10-07",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "Q&A",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "保健所"
+      ],
+      "summary": "SFTSへの曝露後の健康管理に関する設問を一般、医療・検査機関、獣医療関係者向けに追加した。自治体に医療機関等への周知と監視システムの活用を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10900000/001757345.pdf",
+      "attachments": [
+        {
+          "name": "別添 重症熱性血小板減少症候群（SFTS）に関するQ＆A 第9版",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/content/10900000/001757359.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001759837",
+      "title": "乾燥ヘモフィルスｂ型ワクチン（販売名：アクトヒブ）販売停止に係る対応について",
+      "docNumber": "",
+      "issuedDate": "2026-10-15",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部予防接種課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、市町村、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "予防接種"
+      ],
+      "summary": "単独のHibワクチンの販売停止に伴い、従来の製剤で定期接種を完了できないと見込まれる場合の五種混合ワクチンの取扱いを示した。自治体に管内医療機関への周知を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001759837.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001761350",
+      "title": "ノロウイルスによる食中毒の予防について",
+      "docNumber": "",
+      "issuedDate": "2026-10-20",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局食品監視安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "食品衛生",
+        "食中毒"
+      ],
+      "summary": "冬の食中毒予防に向けて、大量調理施設や集団給食施設などの事業者へ衛生管理の徹底を指導するよう自治体に依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001761350.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-fukuoka-302053",
+      "title": "「予防接種法第５条第１項の規定による予防接種の実施について」の一部改正について（予告）",
+      "docNumber": "",
+      "issuedDate": "2026-10-30",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部予防接種課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、市町村、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "予防接種",
+        "様式"
+      ],
+      "summary": "令和9年度以降に予定する定期接種の予診票等の文言変更案を示した。自治体は紙の予診票を適用予定時期より前に改めることができると案内している。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/302053.pdf",
+      "attachments": [],
+      "memo": "改正の予告。適用日は確定していない。福岡県掲載の厚労省事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001769203",
+      "title": "令和８年度食品、添加物等の年末一斉取締りの実施について",
+      "docNumber": "健生発1112第1号",
+      "issuedDate": "2026-11-12",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "食品衛生",
+        "食中毒"
+      ],
+      "summary": "12月1日から28日を標準期間とする年末一斉取締りについて、自治体が重点的に監視指導する施設と実施時の留意事項を示した。結果報告の期限は2027年2月26日。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001769203.pdf",
+      "attachments": [
+        {
+          "name": "別添 年末一斉取締りに関する留意事項",
+          "type": "ガイドライン・手引き",
+          "url": "https://www.mhlw.go.jp/content/001769203.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001769775",
+      "title": "麻しん患者発生時の疫学調査や検査結果の共有等についての協力依頼",
+      "docNumber": "",
+      "issuedDate": "2026-11-13",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課・予防接種課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "予防接種",
+        "保健所"
+      ],
+      "summary": "麻しん発生時の疫学調査と検査結果の共有、広域事例での自治体間連携、医療機関や渡航者への注意喚起を求める。2月13日付事務連絡に基づく発生届受理時の個別メール連絡を終了した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001769775.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001769401",
+      "title": "予防接種法施行規則の一部を改正する省令の施行について（施行通知）",
+      "docNumber": "感発1113第6号",
+      "issuedDate": "2026-11-13",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、市町村長、特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-11-13",
+      "fields": [
+        "予防接種",
+        "副反応疑い報告"
+      ],
+      "summary": "RSウイルス感染症の定期接種に係る副反応疑い報告の対象症状に、接種後28日以内に確認されたギラン・バレ症候群を追加する省令の施行を案内した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/10900000/001769401.pdf",
+      "attachments": [],
+      "memo": "令和8年厚生労働省令第155号。報告様式の改正通知（感発1113第2号・医薬発1113第1号）も参照。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-pmda-000283517",
+      "title": "「定期の予防接種等による副反応疑いの報告等の取扱いについて」の一部改正について",
+      "docNumber": "感発1113第2号・医薬発1113第1号",
+      "issuedDate": "2026-11-13",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部・医薬局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-11-13",
+      "fields": [
+        "予防接種",
+        "副反応疑い報告"
+      ],
+      "summary": "RSウイルス母子免疫ワクチンの副反応疑い報告の基準にギラン・バレー症候群を追加し、報告書様式を改める。都道府県に管内市町村と関係機関への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pmda.go.jp/files/000283517.pdf",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.pmda.go.jp/files/000283517.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "PMDA掲載の厚労省連名通知。PDFに改正後全文も収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001771934",
+      "title": "ノロウイルスの感染症・食中毒予防対策について",
+      "docNumber": "",
+      "issuedDate": "2026-11-19",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局食品監視安全課・健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "食品衛生",
+        "食中毒"
+      ],
+      "summary": "ノロウイルスによる感染性胃腸炎が増える時期を前に、自治体に感染予防と食中毒予防の周知・啓発を求めた。事業者や住民への案内に使える資料を示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001771934.pdf",
+      "attachments": [
+        {
+          "name": "ノロウイルス食中毒予防対策リーフレット",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/11130500/001589536.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
     }
   ]
 }
