@@ -43883,6 +43883,39 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-osaka-20260630-vending",
+      "title": "「高度な機能」の条件を満たす自動販売機の機種のリストについて（リストの更新）",
+      "docNumber": "健生食監発0630第1号",
+      "issuedDate": "2026-06-30",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局食品監視安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "食品衛生",
+        "営業許可・届出"
+      ],
+      "summary": "厚生労働省が、食品衛生法上の「高度な機能」の条件を満たす自動販売機の機種一覧の更新を、都道府県、保健所設置市、特別区に周知した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/700/tuuchi20260630.pdf",
+      "attachments": [
+        {
+          "name": "別紙 自動販売機の機種リスト（Excel）",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/700/besshi20260630.xls",
+          "inMain": false
+        }
+      ],
+      "memo": "大阪府掲載の厚生労働省通知と同日分の別紙。厚生労働省の年度別一覧では、6月30日の掲載欄から9月2日付通知のPDFにリンクしている。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
