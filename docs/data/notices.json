@@ -43591,6 +43591,298 @@
       "memo": "埼玉県掲載の厚労省通知。",
       "addedBy": "manual",
       "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001624372",
+      "title": "医師法第17条、歯科医師法第17条及び保健師助産師看護師法第31条の解釈について（その３）",
+      "docNumber": "医政発1226第12号",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "介護保険",
+        "障害福祉",
+        "医療的ケア"
+      ],
+      "summary": "介護現場等で原則として医行為に当たらないと考えられる行為を整理し、本人・家族との合意や医療職との連携に関する留意事項を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001624372.pdf",
+      "attachments": [
+        {
+          "name": "別紙 対象となる行為と留意事項",
+          "url": "https://www.mhlw.go.jp/content/001624372.pdf#page=2",
+          "type": "参考資料",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-1417343_00051",
+      "title": "仮免許及び運転免許試験の受験資格に係る年齢要件引下げについて（周知）",
+      "docNumber": "",
+      "issuedDate": "2026-03-10",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課・総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県私立学校主管課、附属学校を置く国公立大学法人、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "学校安全",
+        "交通安全"
+      ],
+      "summary": "普通・準中型の仮免許と運転免許試験に係る年齢要件の変更について、教育委員会等に高等学校や特別支援学校高等部への周知を求めた。学校での運転免許取得に関する留意事項も案内している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00051.htm",
+      "attachments": [
+        {
+          "name": "別添１ 警察庁からの周知依頼",
+          "url": "https://www.mext.go.jp/content/20260218-mxt_kyousei02-000047503_001.pdf",
+          "type": "通知本文",
+          "inMain": false
+        },
+        {
+          "name": "別添２ 高等学校等における生徒の運転免許取得に係る留意事項",
+          "url": "https://www.mext.go.jp/content/20260218-mxt_kyousei02-000047503_02.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "3月10日に更新された文科省掲載本文を採用。掲載ページの添付一式には2月13日付版を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-20260604-000007449-4",
+      "title": "医師法第17条、歯科医師法第17条及び保健師助産師看護師法第31条の解釈について（その３）（周知）",
+      "docNumber": "",
+      "issuedDate": "2026-03-11",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局特別支援教育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県私立学校主管課、附属学校を置く国公立大学法人、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "特別支援教育",
+        "医療的ケア"
+      ],
+      "summary": "医療職の免許を持たない者が行うことが適切かを判断する際の参考として、厚労省の解釈通知を教育委員会等に周知した。医療的ケア児の在籍校・在籍予定校など、実情に応じて周知先を決めるよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260604-mxt_tokubetu02-000007449_4.pdf",
+      "attachments": [
+        {
+          "name": "別添 厚生労働省医政局長通知（医政発1226第12号）",
+          "url": "https://www.mhlw.go.jp/content/001624372.pdf",
+          "type": "通知本文",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-1416686_00043",
+      "title": "通学路における合同点検結果を踏まえた交通安全の確保の徹底について",
+      "docNumber": "",
+      "issuedDate": "2026-06-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県私立学校主管課、附属学校を置く国公立大学法人、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全",
+        "交通安全"
+      ],
+      "summary": "通学路の合同点検で対策が必要とされた箇所の対応状況を示した。教育委員会・学校に、警察や道路管理者との連携を続け、暫定対策が残る箇所の安全確保を進めるよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1416686_00043.htm",
+      "attachments": [
+        {
+          "name": "別紙 通学路における交通安全確保の取組状況",
+          "url": "https://www.mext.go.jp/content/20260626-mxt_kyousei01-000050701-02.pdf",
+          "type": "参考資料",
+          "inMain": false
+        },
+        {
+          "name": "別表 都道府県別内訳",
+          "url": "https://www.mext.go.jp/content/20260626-mxt_kyousei01-000050701-03.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-20260630-000050664-6",
+      "title": "総務省における「地方自治法施行規則の一部を改正する省令の公布等について（通知）」について",
+      "docNumber": "",
+      "issuedDate": "2026-06-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局参事官（デジタル学習基盤担当）付",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-07-01",
+      "fields": [
+        "学校教育",
+        "情報セキュリティ",
+        "行政デジタル化"
+      ],
+      "summary": "地方自治法施行規則の改正を受け、教育委員会に施行日までの準備を求めた。教育情報セキュリティポリシーの策定・準備と、自治体の担当課と連携した事案報告を案内している。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260630-mxt_shuukyo01-000050664_6.pdf",
+      "attachments": [
+        {
+          "name": "別紙１ 総務省の公布通知",
+          "url": "https://www.mext.go.jp/content/20260630-mxt_shuukyo01-000050664_6.pdf#page=3",
+          "type": "通知本文",
+          "inMain": true
+        }
+      ],
+      "memo": "文部科学省の審議会資料に事務連絡の一部加工版を収録。施行日は同資料が引用する総務省令の施行日。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-20260731-000007449-1",
+      "title": "医療的ケア児及びその家族に対する支援に関する法律の一部を改正する法律の公布について",
+      "docNumber": "こ支障第213号・こ成保第535号・府政防第1406号・8文科教第814号・8文科初第1097号・8文科高第702号・医政発0731第2号・職発0731第1号・社援発0731第1号・障発0731第1号",
+      "issuedDate": "2026-07-31",
+      "ministry": "こども家庭庁・内閣府・文部科学省・厚生労働省",
+      "bureau": "支援局・成育局・政策統括官（防災担当）・総合教育政策局・初等中等教育局・高等教育局・医政局・職業安定局・社会・援護局（障害保健福祉部を含む）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事、指定都市・中核市・児童相談所設置市の市長、都道府県・指定都市教育委員会教育長、大学を設置する地方公共団体の長、関係学校設置者等",
+      "revisionType": "法律改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "医療的ケア",
+        "障害福祉",
+        "特別支援教育"
+      ],
+      "summary": "支援対象を成人後も医療的ケアが必要な人や重症心身障害者とその家族に広げ、大学等の設置者にも支援の責務を定めた。通学時の移動を含む日常生活の支援や、18歳以降も切れ目なく医療を受けられる体制整備を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260731-mxt_tokubetu02-000007449_1.pdf",
+      "attachments": [
+        {
+          "name": "改正後の法律（令和9年4月1日施行）",
+          "url": "https://laws.e-gov.go.jp/law/503AC0000000081/20270401_508AC1000000077",
+          "type": "法令・告示の本文",
+          "inMain": false
+        },
+        {
+          "name": "法律の新旧対照表",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5218c3a3-610e-4925-8596-a9116889756f/36367297/20260812_policies_shougaijishien_care-ji-shien_38.pdf",
+          "type": "新旧対照表",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-cfa-20261023-care-center",
+      "title": "医療的ケア児等及び重症心身障害者並びにそれらの家族に対する支援に関する法律第十四条第一項の政令で定める市を定める政令の公布について",
+      "docNumber": "障発1023第1号・こ支障第285号",
+      "issuedDate": "2026-10-23",
+      "ministry": "厚生労働省・こども家庭庁",
+      "bureau": "社会・援護局障害保健福祉部・支援局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、指定都市市長、中核市市長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "医療的ケア",
+        "障害福祉"
+      ],
+      "summary": "都道府県に加え、指定都市・中核市・特別区の長が医療的ケア児等支援センターを指定できる制度改正に伴い、政令で定める市を地方自治法上の中核市とした。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5218c3a3-610e-4925-8596-a9116889756f/0696c72f/20261023_policies_shougaijishien_care-ji-shien_43.pdf",
+      "attachments": [
+        {
+          "name": "令和8年政令第332号",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5218c3a3-610e-4925-8596-a9116889756f/4496b336/20261023_policies_shougaijishien_care-ji-shien_42.pdf",
+          "type": "法令・告示の本文",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mext-1422178_00007",
+      "title": "令和７年度児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査結果及びこれを踏まえた対応の充実について（通知）",
+      "docNumber": "8初児生第17号",
+      "issuedDate": "2026-12-04",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会、各都道府県私立学校主管課、附属学校を置く国公立大学法人、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "不登校",
+        "生徒指導"
+      ],
+      "summary": "不登校やいじめ等の調査結果を踏まえ、教育委員会に学校内外の支援体制の充実と福祉等の関係機関との連携を求めた。首長や関係部局への調査結果の共有、総合教育会議での対策の検討も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1422178_00007.htm",
+      "attachments": [
+        {
+          "name": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査",
+          "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1302902.htm",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
     }
   ]
 }
