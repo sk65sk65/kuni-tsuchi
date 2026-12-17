@@ -42089,6 +42089,186 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001655886",
+      "title": "麻しん発生報告数の増加に伴う注意喚起について（協力依頼）",
+      "docNumber": "",
+      "issuedDate": "2026-02-13",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課・予防接種課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "予防接種",
+        "保健所"
+      ],
+      "summary": "自治体に、保健所・医療機関や海外渡航者への注意喚起、発生時の疫学調査、予防接種の勧奨を求めた。発生届を受理した際の国への個別のメール連絡は、11月13日付の事務連絡で終了した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001655886.pdf",
+      "attachments": [
+        {
+          "name": "関連 11月13日付 麻しん患者発生時の疫学調査や検査結果の共有等についての協力依頼",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001769775.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "当時の対応を確認するための資料。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001684748",
+      "title": "麻しん及び風しんの定期接種対象者に対する積極的な接種勧奨並びに麻しん及び風しんの任意接種に関する案内等について（依頼）",
+      "docNumber": "",
+      "issuedDate": "2026-03-31",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課・予防接種課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、市町村、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "予防接種"
+      ],
+      "summary": "麻しん・風しんの定期接種率を確認し、未接種児と保護者への個別通知や教育部局との連携による勧奨を進めるよう自治体に依頼した。任意接種を案内できる体制の整備も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001684748.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 第2期の定期接種の接種勧奨に係る協力依頼",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001684755.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添２ MRワクチンの出荷再開見込み",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001684756.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-001696011",
+      "title": "麻しん対策に関する各種資料の周知・活用について（「保健所における麻しん対策・対応ガイドライン（第三版）」等）",
+      "docNumber": "",
+      "issuedDate": "2026-04-24",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課・予防接種課・健康課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "予防接種",
+        "保健所"
+      ],
+      "summary": "保健所向け麻しん対策ガイドライン第三版を周知し、発生に備えた受診・検査・予防接種体制や住民広報に活用するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001696011.pdf",
+      "attachments": [
+        {
+          "name": "別添１ 保健所における麻しん対策・対応ガイドライン第三版",
+          "type": "ガイドライン・手引き",
+          "url": "https://www.mhlw.go.jp/content/001695907.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添２ 地方公共団体向けメッセージ",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001695853.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添３ 住民向けメッセージ",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001695854.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-kagawa-20260916-surveillance",
+      "title": "感染症サーベイランスシステムを活用した電磁的な方法による届出の促進について（ご依頼）",
+      "docNumber": "",
+      "issuedDate": "2026-09-16",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "電子申請",
+        "保健所"
+      ],
+      "summary": "感染症の発生届を電子提出する制度について医療機関へ再周知し、未利用の医療機関への利用勧奨やアカウント取得手続の案内を進めるよう自治体に依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kagawa.lg.jp/documents/7142/system.pdf",
+      "attachments": [],
+      "memo": "香川県掲載の厚労省事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "mhlw-fukuoka-299173",
+      "title": "「入国前結核スクリーニングの実施について」の改正について",
+      "docNumber": "",
+      "issuedDate": "2026-09-25",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部感染症対策課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県、保健所設置市、特別区の衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症対策",
+        "結核",
+        "保健所"
+      ],
+      "summary": "入国前結核スクリーニングのガイドラインを更新し、インドネシアでの開始時期と、当面の対象外となる事業の範囲を見直した。改正後全文を都道府県・保健所設置市・特別区に送付した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/299173.pdf",
+      "attachments": [
+        {
+          "name": "入国前結核スクリーニングの実施に関するガイドライン 改正後全文",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/001469285.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "福岡県掲載の厚労省事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-17"
     }
   ]
 }
