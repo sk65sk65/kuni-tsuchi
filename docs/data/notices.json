@@ -45573,6 +45573,91 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-nyuin-shokuji-ryui",
+      "title": "入院時食事療養費に係る食事療養及び入院時生活療養費に係る生活療養の実施上の留意事項について",
+      "docNumber": "保医発0305第16号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "病状に応じた入院時の食事提供や、嚥下調整食などの加算の条件、実際に提供した食数に基づく算定の取扱いを示した。都道府県等に管内の保険医療機関と審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001667180.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-nyuin-shokuji-todokede",
+      "title": "入院時食事療養及び入院時生活療養の食事の提供たる療養の基準等に係る届出に関する手続きの取扱いについて",
+      "docNumber": "保医発0305第17号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "入院時食事療養（Ⅰ）・入院時生活療養（Ⅰ）の届出基準と、保険医療機関ごとの届出、審査、受理後の変更等の取扱いを示した。都道府県等に管内の保険医療機関と審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001697772.pdf",
+      "attachments": [
+        {
+          "name": "別紙様式 入院時食事療養・入院時生活療養等届出書",
+          "type": "様式",
+          "url": "https://www.mhlw.go.jp/content/12400000/001697772.pdf#page=8",
+          "inMain": true
+        }
+      ],
+      "memo": "2026年5月1日付訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260428-nyuin-hyojun-futandaku",
+      "title": "「健康保険及び国民健康保険の食事療養標準負担額及び生活療養標準負担額及び後期高齢者医療の食事療養標準負担額及び生活療養標準負担額の一部を改正する告示」について（通知）",
+      "docNumber": "保発0428第1号",
+      "issuedDate": "2026-04-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、地方厚生（支）局長、都道府県後期高齢者医療広域連合長、全国健康保険協会理事長、健康保険組合理事長、健康保険組合連合会長、社会保険診療報酬支払基金理事長",
+      "revisionType": "告示改正",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "後期高齢者医療"
+      ],
+      "summary": "健康保険・国民健康保険・後期高齢者医療で、入院時の食事や生活療養にかかる患者の標準負担額の改定を通知した。所得区分、入院期間、療養の区分等に応じた改定後の額を示している。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000483765.pdf",
+      "attachments": [],
+      "memo": "東海北陸厚生局掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
