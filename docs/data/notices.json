@@ -43916,6 +43916,499 @@
       "memo": "大阪府掲載の厚生労働省通知と同日分の別紙。厚生労働省の年度別一覧では、6月30日の掲載欄から9月2日付通知のPDFにリンクしている。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-1408866_00006",
+      "title": "高等学校等就学支援金の支給に関する法律施行規則の一部を改正する省令の施行について（通知）",
+      "docNumber": "8文科初第1769号",
+      "issuedDate": "2026-12-10",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会教育長、各都道府県知事、構造改革特別区域法に基づく認定地方公共団体の長、附属学校を置く各国公立大学法人の長、各公私立高等専門学校長、国立高等専門学校機構・海技教育機構の理事長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-12-10",
+      "fields": [
+        "学校教育",
+        "就学支援"
+      ],
+      "summary": "単位数に応じて授業料を定める高等学校等で、就学支援金が旧制度での支給額を下回らないよう支給限度額等を見直した。併せて新制度の事務処理要領の第2版を周知した。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/career/05010502/1408866_00006.htm",
+      "attachments": [
+        {
+          "name": "添付1 改正省令の条文",
+          "type": "法令・告示の本文",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_shuukyo03-000053937_1.pdf",
+          "inMain": false
+        },
+        {
+          "name": "添付2 新制度の事務処理要領（第2版）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_shuukyo03-000053937_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "改正後の規定は令和8年4月1日に遡って適用。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-20260717-000029040-2",
+      "title": "性的指向及びジェンダーアイデンティティの多様性に関する国民の理解の増進に関する基本的な計画について（通知）",
+      "docNumber": "8文科教第748号",
+      "issuedDate": "2026-07-17",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、認定地方公共団体の長、大学等を設置する自治体の長、国公立大学法人、国立高等専門学校機構、所管の学校法人・学校設置会社、厚生労働省関係局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "人権教育"
+      ],
+      "summary": "6月16日閣議決定の基本計画を教育委員会等に通知した。自治体や学校設置者に、計画や教職員向け資料を活用した取組と所管の学校等への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260717-mxt_kyousei02-000029040_2.pdf",
+      "attachments": [
+        {
+          "name": "基本計画と関連資料（文部科学省）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/jinken/sankosiryo/1415166_00004.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-miyagi-20260527-abuse-guide",
+      "title": "「学校・教育委員会等向け虐待対応の手引き」の改訂について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-27",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の指導事務主管課、各都道府県私立学校主管課、附属学校を置く各国公立大学法人担当課、構造改革特別区域法に基づく認定地方公共団体の担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "児童虐待"
+      ],
+      "summary": "こども家庭センターの制度化やこどもの権利擁護に関する制度改正を踏まえ、学校と教育委員会向けの虐待対応の手引きを改訂した。教育委員会等に、域内の市区町村教育委員会や学校などへの周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260527_4.zip",
+      "attachments": [
+        {
+          "name": "学校・教育委員会等向け虐待対応の手引き（第2次改訂版）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260601-mxt_jidou01-100002838-002.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "原文は宮城県掲載のZIP内の「01_【事務連絡】」PDF。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-miyagi-20260514-remote-education",
+      "title": "「病気療養中の児童生徒に対するICTを活用した遠隔教育ハンドブック」の活用について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-14",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局特別支援教育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会の特別支援教育担当課、各都道府県私立学校主管課、附属学校を置く各国公立大学法人担当課、構造改革特別区域法に基づく認定地方公共団体の担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育",
+        "教育ICT"
+      ],
+      "summary": "病院や自宅で療養する児童生徒の遠隔教育について、出席扱いや成績評価の制度、実施手順や事例をまとめた手引きを周知した。教育委員会等に、学校への周知と遠隔教育を実施できる体制の整備を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260514_1.zip",
+      "attachments": [
+        {
+          "name": "病気療養児への支援と遠隔教育ハンドブック",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/tokubetu/hattatu_00001.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "原文は宮城県掲載のZIP内のPDF。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260330-accident-report",
+      "title": "教育・保育施設等における事故の報告等について",
+      "docNumber": "こ成安第45号・7教参学第52号",
+      "issuedDate": "2026-03-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "自動車へのこどもの置き去り事故を報告対象に加え、重大事故の報告様式と報告経路を見直した。自治体に、管内市町村や関係施設等への周知と新しい様式による運用を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/bd663d9a/20260327_policies_child-safety_effort_tsuchi_46.pdf",
+      "attachments": [
+        {
+          "name": "事故報告様式・報告ルート（通知一覧の別添1〜3）",
+          "type": "様式・記載例",
+          "url": "https://www.cfa.go.jp/policies/child-safety/effort/tsuchi",
+          "inMain": false
+        },
+        {
+          "name": "別添3 報告ルート",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/9ed01f30/20260327_policies_child-safety_effort_tsuchi_49.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260330-accident-review",
+      "title": "教育・保育施設等における重大事故の再発防止のための事後的な検証について",
+      "docNumber": "こ成安第46号・7教参学第53号",
+      "issuedDate": "2026-03-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "教育・保育施設等の重大事故について、自治体が行う事後検証の考え方と進め方を示した。こども誰でも通園制度の給付化後も、特定乳児等通園支援事業所で発生した重大事故を検証対象とするよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/f6b0394a/20260327_policies_child-safety_effort_tsuchi_54.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260902-bus-safety",
+      "title": "送迎用バスの置き去り防止を支援する安全装置の適切な運用及び点検整備について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-02",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "自治体に対し、送迎用バスの車内確認の徹底と、安全装置の仕様に応じた点検整備を施設・事業所へ周知するよう求めた。安全装置を備える小中学校や放課後児童クラブ等にも同様の対応を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/409801c5/20260902_policies_child-safety_effort_tsuchi_64.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20261016-choking-risk",
+      "title": "教育・保育施設等における誤嚥事故防止の再徹底について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-16",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "食品の誤嚥による重大事故を受け、自治体に事故防止ガイドラインの再周知を求めた。施設・事業所には、提供する食材の形状や大きさを確認し、安全管理を徹底するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/061b4ec0/20261019_policies_child-safety_effort_tsuchi_66.pdf",
+      "attachments": [
+        {
+          "name": "主な誤嚥事故と食材の特徴",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/a9f36377/20261124_policies_child-safety_effort_tsuchi_69.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260729-accident-totals",
+      "title": "「令和７年教育・保育施設等における事故報告集計」の公表について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-29",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市こども政策主管部局、各都道府県・指定都市教育委員会学校安全担当課、各都道府県私立学校主管課、附属学校を置く各国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "令和7年の重大事故報告の集計を受け、自治体に管内市区町村や施設への周知を求めた。事故報告の徹底と、骨折等の事故防止に向けた啓発資料の活用を依頼している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/d96a98ff/20260806_policies_child-safety_effort_tsuchi_59.pdf",
+      "attachments": [
+        {
+          "name": "公表資料 事故報告集計",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/2b2b32a6/20260806_policies_child-safety_effort_tsuchi_60.pdf",
+          "inMain": false
+        },
+        {
+          "name": "啓発資料 骨折事故に関する危険な場面と対策",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/53c96308/20260806_policies_child-safety_effort_tsuchi_61.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260528-water-safety",
+      "title": "教育・保育施設等におけるプール活動・水遊びの事故防止及び熱中症事故の防止について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-28",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "自治体に、プール活動や水遊びの監視体制と熱中症対策について施設に周知し、実施状況を指導するよう求めた。監視担当と指導担当の役割分担など、施設側の確認事項を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/c9a7e181/20260528_policies_child-safety_effort_tsuchi_57.pdf",
+      "attachments": [
+        {
+          "name": "別添 こどもの重大な事故を防ぐためのポイント（みずあそび、応急手当）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/8097ed21/20260528_policies_child-safety_effort_tsuchi_58.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260330-start-of-care",
+      "title": "預かり始めの時期における教育・保育施設等の事故防止に向けた取組の徹底について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "入園など預かり始めの時期に向け、睡眠中や食事中の重大事故を防ぐ取組を施設と自治体に求めた。新たに教育・保育に携わる職員を含め、事故防止ガイドラインを周知するよう依頼している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/725d4064/20260327_policies_child-safety_effort_tsuchi_51.pdf",
+      "attachments": [
+        {
+          "name": "教育・保育施設等における事故防止・事故発生時の対応のためのガイドライン",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/policies/child-safety/effort/guideline/",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260213-sleep-safety",
+      "title": "教育・保育施設等における睡眠中の事故防止対策の徹底について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-02-13",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "保育施設で起きた事故を踏まえ、自治体に睡眠中の事故防止対策を再周知するよう求めた。施設が睡眠時の環境やこどもの状態を定期的に確認するための留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/318b29e4/20260216_policies_child-safety_effort_tsuchi_45.pdf",
+      "attachments": [
+        {
+          "name": "教育・保育施設等における事故防止・事故発生時の対応のためのガイドライン",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/policies/child-safety/effort/guideline/",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20260126-choking-prevention",
+      "title": "教育・保育施設等における食品等の誤嚥による窒息事故の防止について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "節分など行事での食事も含め、誤嚥による窒息事故の防止と事故時の対応を徹底するよう自治体に求めた。保育・給食に関わる全職員と事業者に情報を共有するよう依頼している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/18c538be/20260126_policies_child-safety_effort_tsuchi_41.pdf",
+      "attachments": [
+        {
+          "name": "誤嚥事故防止のための食材整理表",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/7b13cf0d/20260126_policies_child-safety_effort_tsuchi_42.pdf",
+          "inMain": false
+        },
+        {
+          "name": "行事やイベント食の注意点",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/311083f3/20260126_policies_child-safety_effort_tsuchi_43.pdf",
+          "inMain": false
+        },
+        {
+          "name": "窒息事故発生時の対応フロー",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/3fda36b7/20260126_policies_child-safety_effort_tsuchi_44.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-cfa-20261029-sids",
+      "title": "令和８年度乳幼児突然死症候群（SIDS）対策強化月間の実施について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-29",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市等の保育・児童福祉等の担当部局、都道府県等教育委員会の学校安全担当課、都道府県私立学校主管課、附属学校を置く国立大学法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童生徒の安全"
+      ],
+      "summary": "11月の対策強化月間に合わせ、自治体に関係機関や教育・保育施設への周知を求めた。施設での安全な睡眠環境の整備と睡眠状態の確認を徹底するよう依頼している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/98c35a03/20261030_policies_child-safety_effort_tsuchi_67.pdf",
+      "attachments": [
+        {
+          "name": "別添 こども家庭庁・厚生労働省の10月21日付局長通知と実施要綱",
+          "type": "通知本文",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/2ad19ee9/20261030_policies_child-safety_effort_tsuchi_68.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁・文部科学省の連名。こども家庭庁の通知一覧に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
