@@ -44956,6 +44956,12 @@
       "url": "https://www.mhlw.go.jp/content/12400000/001757373.pdf",
       "attachments": [
         {
+          "name": "発出時の通知（東北厚生局掲載）",
+          "type": "参考資料",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000477988.pdf",
+          "inMain": false
+        },
+        {
           "name": "別添2 厚生労働大臣が定める病院の請求書等の記載要領",
           "type": "改正後全文",
           "url": "https://www.mhlw.go.jp/content/12400000/001707269.pdf",
@@ -45226,16 +45232,16 @@
       ],
       "summary": "光ディスク等で請求を続ける医療機関・薬局等の届出とオンライン請求への移行計画書の様式を改正した。2026年10月以降も光ディスク等を用いる場合の提出期限を同年8月31日とし、都道府県等に周知を求めた。",
       "summaryBy": "ai",
-      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000488517.pdf",
+      "url": "https://www.mhlw.go.jp/content/12400000/001717619.pdf",
       "attachments": [
         {
           "name": "別添2 様式第1号（届出・オンライン請求への移行計画書）",
           "type": "様式",
-          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000488518.pdf",
+          "url": "https://www.mhlw.go.jp/content/12400000/001717624.pdf",
           "inMain": false
         }
       ],
-      "memo": "東北厚生局掲載。",
+      "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
     }
