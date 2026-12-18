@@ -44820,6 +44820,84 @@
       "memo": "厚生労働省・こども家庭庁・農林水産省・消費者庁・環境省・内閣府との連名。こども家庭庁掲載。関連文書は2026年5月15日付の事務連絡。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260820-chiiki-shien-jigyo",
+      "title": "「地域支援事業の実施について」の一部改正について",
+      "docNumber": "老発0820第1号",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "介護",
+        "地域支援事業",
+        "介護情報基盤"
+      ],
+      "summary": "地域支援事業実施要綱を改正し、介護情報利活用事業を新設した。生活支援体制整備事業の家族介護者への支援を拡充し、任意事業における家族介護支援の内容を見直した。都道府県に管内市町村への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12300000/001741385.pdf",
+      "attachments": [
+        {
+          "name": "別添 地域支援事業実施要綱 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741385.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "地域支援事業実施要綱（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741386.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "改正の概要は介護保険最新情報Vol.1537に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260820-kaigo-yobo-sogo-guideline",
+      "title": "「介護予防・日常生活支援総合事業のガイドラインについて」の一部改正について",
+      "docNumber": "老発0820第2号",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "介護",
+        "地域支援事業",
+        "介護情報基盤"
+      ],
+      "summary": "介護予防・日常生活支援総合事業のガイドラインに、生活支援コーディネーターによる家族介護者への支援の拡充を反映した。介護情報利活用事業の創設に伴う地域支援事業の上限設定に関する記載も更新し、都道府県に管内市町村への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12300000/001741381.pdf",
+      "attachments": [
+        {
+          "name": "別添 ガイドライン 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741381.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "介護予防・日常生活支援総合事業のガイドライン（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741382.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "改正の概要は介護保険最新情報Vol.1537に掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
