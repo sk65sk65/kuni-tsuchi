@@ -45123,24 +45123,24 @@
         "医療保険",
         "診療報酬"
       ],
-      "summary": "保険診療と直接関係しないサービスの費用徴収の例に、Wi-Fi利用料や予約・オンライン診療のシステム利用料などを加えた。患者都合で診察直前にキャンセルした場合の費用については、事前の説明と同意が必要とした。",
+      "summary": "保険診療と直接関係しないサービスの費用徴収の例に、Wi-Fi利用料や予約・オンライン診療のシステム利用料などを加えた。選定療養の予約診察で、患者都合による直前のキャンセル料を徴収するには、事前の説明と同意が必要とした。",
       "summaryBy": "ai",
-      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf",
+      "url": "https://www.mhlw.go.jp/content/12400000/001707281.pdf",
       "attachments": [
         {
           "name": "新旧対照表",
           "type": "新旧対照表",
-          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf#page=2",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707281.pdf#page=2",
           "inMain": true
         },
         {
           "name": "療養の給付と直接関係ないサービス等の取扱い（改正後全文）",
           "type": "改正後全文",
-          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf#page=4",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707281.pdf#page=4",
           "inMain": true
         }
       ],
-      "memo": "東北厚生局掲載。関連する疑義解釈は2026年5月29日付事務連絡。",
+      "memo": "2026年5月29日付の訂正を反映した版。同日付で関連する疑義解釈が出ている。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
     },
@@ -45239,6 +45239,335 @@
           "type": "様式",
           "url": "https://www.mhlw.go.jp/content/12400000/001717624.pdf",
           "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-ryotan-kisoku",
+      "title": "保険医療機関及び保険医療養担当規則等の一部改正に伴う実施上の留意事項について",
+      "docNumber": "保医発0305第5号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "介護",
+        "診療報酬"
+      ],
+      "summary": "保険医療機関が患者を特定の介護・訪問看護等の事業者へ紹介する対価として金品などを受け取ることを禁じる規定の運用を示した。残薬がある場合の処方箋の記載や、薬局の調剤・情報提供についても示し、都道府県等に周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001666989.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-shinryo-santei-ryui",
+      "title": "診療報酬の算定方法の一部改正に伴う実施上の留意事項について",
+      "docNumber": "保医発0305第6号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "2026年度診療報酬改定を適用する際の算定要件や取扱いを、医科・歯科・調剤の点数表ごとに示した。都道府県等に保険医療機関等と審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001666951.pdf",
+      "attachments": [
+        {
+          "name": "別添1 医科診療報酬点数表の留意事項",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001776038.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 歯科診療報酬点数表の留意事項",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707252.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 調剤報酬点数表の留意事項",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001713883.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "別添は厚生労働省の診療報酬改定ページに掲載された訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-kihon-shisetsu-todokede",
+      "title": "基本診療料の施設基準等及びその届出に関する手続きの取扱いについて",
+      "docNumber": "保医発0305第7号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "入院基本料や特定入院料などの施設基準と、医療機関からの届出の審査・受理、受理後の変更等の手続を示した。都道府県等に管内の保険医療機関と審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001776040.pdf#page=1",
+      "attachments": [
+        {
+          "name": "診療報酬改定資料（別表・様式の掲載先）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+          "inMain": false
+        }
+      ],
+      "memo": "2026年12月2日付訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-tokkei-shisetsu-todokede",
+      "title": "特掲診療料の施設基準等及びその届出に関する手続きの取扱いについて",
+      "docNumber": "保医発0305第8号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "医学管理、在宅医療、調剤などの特掲診療料に関する施設基準と、保険医療機関・保険薬局からの届出に係る受理手続を示した。都道府県等に管内の保険医療機関、薬局、審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001776041.pdf#page=1",
+      "attachments": [
+        {
+          "name": "診療報酬改定資料（届出様式等の掲載先）",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+          "inMain": false
+        }
+      ],
+      "memo": "2026年12月2日付訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-homon-kango-todokede",
+      "title": "訪問看護ステーションの基準に係る届出に関する手続きの取扱いについて",
+      "docNumber": "保医発0305第9号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "包括型訪問看護療養費や訪問看護遠隔診療補助料などの届出基準と、ステーション単位での届出、受理、経過措置を示した。都道府県と地方厚生（支）局に、受理した届出情報の交換などで協力するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001732114.pdf",
+      "attachments": [
+        {
+          "name": "別添 届出基準",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12400000/001732114.pdf#page=5",
+          "inMain": true
+        },
+        {
+          "name": "別紙様式11（Excel）",
+          "type": "様式",
+          "url": "https://www.mhlw.go.jp/content/12400000/001731376.xlsx",
+          "inMain": false
+        }
+      ],
+      "memo": "2026年7月30日付訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-homon-kango-ryoyohi",
+      "title": "訪問看護療養費に係る指定訪問看護の費用の額の算定方法の一部改正に伴う実施上の留意事項について",
+      "docNumber": "保発0305第19号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長、都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "2026年度改定に伴い、包括型訪問看護療養費、訪問看護遠隔診療補助料、訪問看護物価対応料などの算定上の取扱いを示した。都道府県等に関係者への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001686845.pdf",
+      "attachments": [],
+      "memo": "2026年4月2日付訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-homon-kango-jinin-unei",
+      "title": "指定訪問看護の事業の人員及び運営に関する基準について",
+      "docNumber": "保発0305第20号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県知事、地方厚生（支）局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "介護",
+        "診療報酬"
+      ],
+      "summary": "指定訪問看護の人員配置と運営に関する基準の解釈を示した。訪問看護ステーションが特定の主治医や事業者に利用者を誘導する対価として金品などを受け取ることを禁じる規定の取扱いを含む。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001666806.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-choki-shusaihin-shoho",
+      "title": "「長期収載品の処方等又は調剤について」の一部改正について",
+      "docNumber": "保医発0327第9号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "患者の希望で長期収載品を選ぶ場合の選定療養を見直し、先発品と後発品の価格差の2分の1に相当する額を特別の料金とした。医療上の必要がある場合や後発品の提供が困難な場合は、引き続き保険給付とする。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001681984.pdf",
+      "attachments": [
+        {
+          "name": "別添 長期収載品の処方等又は調剤の留意事項（改正後）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001681984.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-choki-shusaihin-keisan",
+      "title": "「長期収載品の処方等又は調剤に係る選定療養における費用の計算方法について」の一部改正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）国民健康保険主管課（部）、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "長期収載品を選定療養として使用する場合について、改定後の価格差を用いた特別の料金、保険外併用療養費、患者自己負担の計算方法を示した。都道府県等に医療機関、薬局、審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001681850.pdf",
+      "attachments": [
+        {
+          "name": "別添 選定療養における費用の計算方法",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001681850.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-homon-kango-keikakusho",
+      "title": "訪問看護計画書等の記載要領等について",
+      "docNumber": "保医発0327第10号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "訪問看護計画書、報告書、記録書の記載方法と、一般・精神科の訪問看護に用いる標準様式を示した。事業所の管理者に、指示書や記録等の内容を確認し、担当者を指導するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001681763.pdf",
+      "attachments": [
+        {
+          "name": "別紙様式1以降 訪問看護計画書・報告書等",
+          "type": "様式",
+          "url": "https://www.mhlw.go.jp/content/12400000/001681763.pdf#page=5",
+          "inMain": true
         }
       ],
       "memo": "",
