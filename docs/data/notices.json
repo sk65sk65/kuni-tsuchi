@@ -45658,6 +45658,398 @@
       "memo": "東海北陸厚生局掲載。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260623-yakkyoku-yuin-point",
+      "title": "保険薬局及び保険薬剤師療養担当規則第2条の3の2第1項に規定する経済上の利益の提供による誘引の禁止について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険"
+      ],
+      "summary": "保険調剤の自己負担に対するポイント付与による患者誘引の禁止について、決済ポイントに薬局独自のポイントなどを上乗せする場合や、自己負担額をポイントで減額する場合の指導上の取扱いを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001714749.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260623-yakkyoku-yuin-shokai",
+      "title": "保険薬局及び保険薬剤師療養担当規則第2条の3の2第2項に規定する経済上の利益の提供による誘引の禁止について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "介護"
+      ],
+      "summary": "保険薬局が高齢者施設等に提供する金品やサービスについて、患者を紹介する対価に当たる場合の取扱いを明確にした。第三者経由の提供も含め、薬局が費用を負担して提供する利益を確認するよう示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001714747.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261123-oyuki-shikaku-kaishi",
+      "title": "令和８年11月20日からの大雪に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-23",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医療情報基盤・診療報酬審査支払機構、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "大雪で被災した福島県の北塩原村・猪苗代町の医療機関と薬局で、オンライン資格確認の緊急時機能を11月29日まで有効にするよう依頼した。被災者の医療情報を確認するときの利用目的や取扱いも示した。",
+      "summaryBy": "ai",
+      "url": "https://www.hpdx.or.jp/saigai/saigai_r081125/saigai_r081125_1.files/saigai_r081123_1.pdf",
+      "attachments": [
+        {
+          "name": "別添2 医療情報を特例的に閲覧する場合の留意点",
+          "type": "参考資料",
+          "url": "https://www.hpdx.or.jp/saigai/saigai_r081125/saigai_r081125_1.files/saigai_r081123_1.pdf#page=4",
+          "inMain": true
+        }
+      ],
+      "memo": "医療情報基盤・診療報酬審査支払機構掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261124-oyuki-kior-rece",
+      "title": "令和８年11月20日からの大雪に係る災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課、政策統括官付医療情報基盤担当参事官室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県民生主管部（局）の国民健康保険主管課（部）・後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "被災によりオンライン資格確認等システムを使えない場合に、国保連等が医療機関や保険者の照会に応じて既往歴などを提供する取扱いを示した。都道府県等に関係者への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://nahashi.okinawa.med.or.jp/userfiles/files/Kaiin-Shuchi/2026/261210_No576_Kaiinshuchi.pdf#page=4",
+      "attachments": [],
+      "memo": "那覇市医師会の公開資料に収録された厚生労働省の原文。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261124-oyuki-kokuho-futankin",
+      "title": "令和８年11月20日からの大雪に係る災害により被災した国民健康保険制度及び後期高齢者医療制度の被保険者に係る一部負担金及び保険料（税）の取扱いについて（再周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険・後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "福島県の1町1村に災害救助法が適用されたことを受け、被災者の一部負担金や保険料（税）の減免・徴収猶予などに関する既存の事務連絡を再周知した。都道府県等に管内保険者や市町村への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://nahashi.okinawa.med.or.jp/userfiles/files/Kaiin-Shuchi/2026/261210_No576_Kaiinshuchi.pdf#page=10",
+      "attachments": [
+        {
+          "name": "別添1以降 被災した被保険者に係る一部負担金・保険料等の取扱い",
+          "type": "参考資料",
+          "url": "https://nahashi.okinawa.med.or.jp/userfiles/files/Kaiin-Shuchi/2026/261210_No576_Kaiinshuchi.pdf#page=11",
+          "inMain": true
+        }
+      ],
+      "memo": "那覇市医師会の公開資料に収録された厚生労働省の原文。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261127-oyuki-shikaku-shuryo",
+      "title": "令和８年11月20日からの大雪に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-27",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医療情報基盤・診療報酬審査支払機構、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "福島県の北塩原村・猪苗代町での緊急時医療情報・資格確認機能の有効化を2026年11月29日で終了し、対象地域の医療機関・薬局に周知するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.hospital.or.jp/site/news/file/1796280912.pdf#page=2",
+      "attachments": [],
+      "memo": "日本病院会掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260408-byosho-jisshi",
+      "title": "令和８年度（令和７年度からの繰越分）病床数適正化緊急支援事業の実施について",
+      "docNumber": "医政発0408第4号",
+      "issuedDate": "2026-04-08",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療"
+      ],
+      "summary": "医療需要に応じて病床を減らす医療機関を支援する事業の実施要綱を定めた。対象となる医療機関や病床、支援額の考え方を示し、都道府県に管内の関係者への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/632757.pdf",
+      "attachments": [
+        {
+          "name": "別紙 病床数適正化緊急支援事業実施要綱",
+          "type": "実施要綱",
+          "url": "https://www.pref.aichi.jp/uploaded/attachment/632757.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "厚生労働省の事業案内・申請様式",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_72383.html",
+          "inMain": false
+        }
+      ],
+      "memo": "愛知県掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260622-byosho-tetsuzuki",
+      "title": "病床数適正化緊急支援事業に係る手続き及びスケジュールについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-22",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療"
+      ],
+      "summary": "医療機関による第1回申請の受付期間、提出書類、オンラインでの申請方法を示した。都道府県が申請内容を確認し、厚生労働省に報告する手順も示している。",
+      "summaryBy": "ai",
+      "url": "https://ajhc.or.jp/siryo/20260622.pdf",
+      "attachments": [
+        {
+          "name": "厚生労働省の事業案内・申請様式",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_72383.html",
+          "inMain": false
+        }
+      ],
+      "memo": "日本医療法人協会掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260901-byosho-nittei",
+      "title": "病床数適正化緊急支援事業の今後のスケジュールについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-01",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療"
+      ],
+      "summary": "第2回・第3回の医療機関から都道府県への申請期限と、都道府県から国への提出期限を示した。都道府県に、病床削減が地域の医療提供に支障を来さないか精査し、管内の医療機関に周知するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.chiba.lg.jp/iryou/hojokin/documents/tekiseikasukejuuru.pdf",
+      "attachments": [],
+      "memo": "千葉県掲載。第3回の精神病床分の期限は、2026年11月27日付事務連絡により延長。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261127-seishin-byosho-encho",
+      "title": "病床数適正化緊急支援事業における精神病床に関する申請期限の延長について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-27",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療"
+      ],
+      "summary": "第3回の精神病床分について、医療機関から都道府県への申請期限を2027年1月15日、都道府県から厚生労働省への提出期限を2月15日に延長した。都道府県には準備が整った申請から順次提出するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kanagawa.jp/documents/138756/20261127tuuti.pdf",
+      "attachments": [
+        {
+          "name": "2026年9月1日付事務連絡（第2回・第3回の日程）",
+          "type": "参考資料",
+          "url": "https://www.pref.chiba.lg.jp/iryou/hojokin/documents/tekiseikasukejuuru.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "神奈川県掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261119-kanen-jisshi-yoko",
+      "title": "「感染症対策特別促進事業の実施について」の一部改正について",
+      "docNumber": "健生発1119第6号",
+      "issuedDate": "2026-11-19",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・保健所設置市長・特別区長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-10-14",
+      "fields": [
+        "感染症",
+        "公費負担医療"
+      ],
+      "summary": "肝炎治療特別促進事業の実施要綱を改め、核酸医薬品治療やB型肝炎の再活性化対策として行う核酸アナログ製剤治療を医療費助成の対象に加えた。都道府県等に関係機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.hospital.or.jp/site/news/file/1796279042.pdf#page=2",
+      "attachments": [
+        {
+          "name": "別紙 実施要綱の新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.hospital.or.jp/site/news/file/1796279042.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "日本病院会掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261119-kanen-jitsumu",
+      "title": "「肝炎治療特別促進事業の実務上の取扱いについて」の一部改正について",
+      "docNumber": "健生肝発1119第1号",
+      "issuedDate": "2026-11-19",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局がん・疾病対策課肝炎対策推進室",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県衛生主管部（局）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "感染症",
+        "公費負担医療"
+      ],
+      "summary": "肝炎治療の医療費助成の対象拡大に伴い、申請・認定の扱いを改めた。今回追加した治療については、2027年3月31日までに申請した場合、2026年10月14日まで遡って助成できるとした。",
+      "summaryBy": "ai",
+      "url": "https://www.hospital.or.jp/site/news/file/1796279622.pdf",
+      "attachments": [
+        {
+          "name": "別添 実務上の取扱いの新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.hospital.or.jp/site/news/file/1796279622.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "日本病院会掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261120-bkanen-kyufukin",
+      "title": "特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法の一部を改正する法律の公布について",
+      "docNumber": "健生発1120第1号",
+      "issuedDate": "2026-11-20",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事・政令市長・中核市長・保健所設置市長・特別区長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-11-20",
+      "fields": [
+        "感染症",
+        "公費負担医療"
+      ],
+      "summary": "B型肝炎給付金の請求期限を原則として2032年3月31日まで延長した改正法の公布・施行を通知した。都道府県等に、関係医療機関への周知や検査結果の通知・医療費助成の手続時の案内を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/life/1067744_10348460_misc.pdf",
+      "attachments": [
+        {
+          "name": "令和8年法律第88号（官報）",
+          "type": "参考資料",
+          "url": "https://www.hospital.or.jp/site/news/file/1796270924.pdf#page=4",
+          "inMain": false
+        }
+      ],
+      "memo": "岡山県掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
