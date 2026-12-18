@@ -46050,6 +46050,422 @@
       "memo": "岡山県掲載。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260814-rain0813-shikaku",
+      "title": "令和８年８月13日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町で、医療機関・薬局の緊急時機能を8月19日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000497930.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260819-rain0813-shikaku",
+      "title": "令和８年８月13日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-19",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町で、医療機関・薬局の緊急時機能の利用期間を8月26日まで延長した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000498678.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260826-rain0813-shikaku-end",
+      "title": "令和８年８月13日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-26",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町で、医療機関・薬局の緊急時機能を8月26日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000499155.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260827-rain0827-shikaku",
+      "title": "令和８年８月27日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "富山県・石川県の対象市町で、医療機関・薬局の緊急時機能を9月2日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://ajhc.or.jp/siryo/20260827online.pdf#page=2",
+      "attachments": [],
+      "memo": "原文は添付PDFの2ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260830-rain0827-shikaku",
+      "title": "令和８年８月27日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-30",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "既に対象だった富山県・石川県に福井県の対象市町を加え、緊急時機能の利用期間を9月2日までとした。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000499201.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260902-rain0827-shikaku",
+      "title": "令和８年８月27日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その３）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-02",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "富山県・石川県・福井県の対象市町で、医療機関・薬局の緊急時機能の利用期間を9月7日まで延長した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500112.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260907-rain0827-shikaku-end",
+      "title": "令和８年８月27日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-07",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "富山県・石川県・福井県の対象市町で、医療機関・薬局の緊急時機能を9月7日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500934.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260905-typhoon24-shikaku",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-05",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "鹿児島県屋久島町で、医療機関・薬局の緊急時機能を9月10日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500933.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260909-typhoon24-shikaku",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-09",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "鹿児島県屋久島町に愛知県名古屋市を加え、両地域で緊急時機能を9月10日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500936.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260910-typhoon24-shikaku",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その３）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-10",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "愛知県名古屋市では緊急時機能の利用期間を9月17日まで延長し、鹿児島県屋久島町では9月10日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000500937.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260917-typhoon24-shikaku-end",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-17",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "愛知県名古屋市で、医療機関・薬局の緊急時機能を9月17日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000501827.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260922-typhoon25-shikaku",
+      "title": "令和８年台風第25号に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-22",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町村と東京都大島町で、医療機関・薬局の緊急時機能を9月27日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2026/260924_5.pdf#page=2",
+      "attachments": [],
+      "memo": "原文は添付PDFの2ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260925-typhoon25-shikaku",
+      "title": "令和８年台風第25号に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その２）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-25",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町村と東京都大島町で、緊急時機能の利用期間を10月4日まで延長した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000502385.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260930-typhoon25-shikaku",
+      "title": "令和８年台風第25号に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その３）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-30",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "既に対象だった千葉県内の市町村・東京都大島町に神奈川県の三浦市・横須賀市を加え、緊急時機能の利用期間を10月4日までとした。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000502862.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261002-typhoon25-shikaku",
+      "title": "令和８年台風第25号に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その４）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-02",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医療情報基盤・診療報酬審査支払機構",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町村、東京都大島町、神奈川県三浦市・横須賀市で、緊急時機能の利用期間を10月11日まで延長した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000504484.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261009-typhoon25-shikaku-end",
+      "title": "令和８年台風第25号に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-09",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官付医療情報基盤担当参事官室・医療情報連携担当参事官室、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "医療情報基盤・診療報酬審査支払機構、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "千葉県内の対象市町村、東京都大島町、神奈川県三浦市・横須賀市で、緊急時機能を10月11日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/081013_001.pdf#page=2",
+      "attachments": [],
+      "memo": "原文は添付PDFの2ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
