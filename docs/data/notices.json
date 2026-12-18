@@ -46794,6 +46794,310 @@
       "memo": "厚生労働省の原文は医師会掲載PDFの10ページ目から。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260423-otsuchi-shikaku",
+      "title": "令和８年岩手県大槌町の林野火災に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課、医薬局総務課、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "岩手県大槌町の医療機関・薬局で、オンライン資格確認の緊急時機能を4月29日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000481470.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260428-otsuchi-shikaku-end",
+      "title": "令和８年岩手県大槌町の林野火災に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課、医薬局総務課、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "岩手県大槌町の医療機関・薬局で、オンライン資格確認の緊急時機能を4月29日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2026/260430_5.pdf#page=2",
+      "attachments": [],
+      "memo": "厚生労働省の原文はPDFの2ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260624-rain0624-shikaku",
+      "title": "令和８年６月24日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課、医薬局総務課、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "鹿児島県薩摩川内市の医療機関・薬局で、オンライン資格確認の緊急時機能を6月30日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2026/260625_4.pdf#page=2",
+      "attachments": [],
+      "memo": "厚生労働省の原文はPDFの2ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260626-rain0624-shikaku",
+      "title": "令和８年６月24日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」をアクティブ化する医療機関・薬局の範囲・期間について（その２ 対象地域追加）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課、医薬局総務課、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "鹿児島県薩摩川内市に福岡県柳川市・うきは市・みやま市・広川町を加え、オンライン資格確認の緊急時機能を6月30日まで有効にするよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000491378.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260630-rain0624-shikaku-end",
+      "title": "令和８年６月24日からの大雨に伴う災害に係るオンライン資格確認等システムにおける「緊急時医療情報・資格確認機能」のアクティブ化終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-30",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課、医薬局総務課、社会・援護局保護課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金、国民健康保険中央会",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "デジタル化"
+      ],
+      "summary": "福岡県柳川市・うきは市・みやま市・広川町と鹿児島県薩摩川内市で、オンライン資格確認の緊急時機能を6月30日で終了するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000491379.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20251209-aomori-earthquake-kioreki",
+      "title": "令和７年青森県東方沖を震源とする地震の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-09",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課・医療介護連携政策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "青森県東方沖を震源とする地震でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者から照会を受け、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録についても留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000423553.pdf#page=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260129-jan-snow-kioreki",
+      "title": "令和８年１月21日からの大雪の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-29",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課・医療介護連携政策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "1月21日からの大雪でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者から照会を受け、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録についても留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000427934.pdf#page=1",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260624-rain0624-kioreki",
+      "title": "令和８年６月24日からの大雨に伴う災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課・医療介護連携政策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、都道府県後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "6月24日からの大雨でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者から照会を受け、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録についても留意点を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/7/0/2/2/_/20260624%20%E4%BB%A4%E5%92%8C8%E5%B9%B46%E6%9C%8824%E6%97%A5%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%A7%E9%9B%A8%E3%81%AB%E4%BC%B4%E3%81%86%E7%81%BD%E5%AE%B3%E3%81%AE%E8%A2%AB%E7%81%BD%E8%80%85%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%97%A2%E5%BE%80%E6%AD%B4%E7%AD%89%E3%81%AE%E6%8F%90%E4%BE%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260521-noto-shinryo-tokurei-end",
+      "title": "令和６年能登半島地震による被災に伴う保険診療の特例措置の終了について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-21",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "仮設の建物での保険診療や病床数・看護配置などの施設基準に関する特例を、5月31日限りで終了すると通知した。2025年9月25日付の延長通知も同日限りで廃止する。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/kyushu/000486239.pdf",
+      "attachments": [
+        {
+          "name": "別添 終了する特例措置の概要",
+          "type": "参考資料",
+          "url": "https://kouseikyoku.mhlw.go.jp/kyushu/000486239.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260626-saigai-shinryo-teisei",
+      "title": "「災害発生時における保険診療関係等及び診療報酬の取扱いについて」の一部訂正について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-26",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険"
+      ],
+      "summary": "3月31日付通知の、被災地での保険診療と保険調剤の取扱いを訂正した。避難所等で行う応急医療と保険診療の区分、災害救助法に基づく調剤費の請求先などを記載した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000490126.pdf",
+      "attachments": [
+        {
+          "name": "別添 訂正箇所",
+          "type": "参考資料",
+          "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000490126.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260624-rain0624-hbv-kensa",
+      "title": "令和８年６月24日からの大雨に伴う災害の被災者に係る定期検査等の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-24",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局がん・疾病対策課",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "社会保険診療報酬支払基金",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "公費負担医療"
+      ],
+      "summary": "大雨で受給者証を提示できない給付対象者について、医療機関で本人を確認できれば定期検査等を自己負担なしで受けられる取扱いを示した。審査支払機関への請求方法も示した。",
+      "summaryBy": "ai",
+      "url": "https://ajhc.or.jp/siryo/20260624-kikin.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
