@@ -44898,6 +44898,346 @@
       "memo": "改正の概要は介護保険最新情報Vol.1537に掲載。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260305-ryoshusho",
+      "title": "医療費の内容の分かる領収証及び個別の診療報酬の算定項目の分かる明細書の交付について",
+      "docNumber": "保発0305第18号",
+      "issuedDate": "2026-03-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長、都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "調剤報酬と訪問看護療養費の新しい項目に対応し、領収証の費用内訳や明細書の交付方法を更新した。都道府県等に保険医療機関、薬局、指定訪問看護事業者への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001666801.pdf",
+      "attachments": [
+        {
+          "name": "別紙様式1以降 領収証・明細書の様式例",
+          "type": "様式",
+          "url": "https://www.mhlw.go.jp/content/12400000/001666801.pdf#page=5",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-rece-kisai-yoryo",
+      "title": "「診療報酬請求書等の記載要領等について」等の一部改正について",
+      "docNumber": "保医発0327第2号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "公費負担医療",
+        "診療報酬"
+      ],
+      "summary": "診療・調剤報酬や訪問看護療養費の請求書・明細書の記載要領を改めた。改正された様式は2026年7月の請求（6月診療分）から使用する。都道府県等に保険医療機関等への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001757373.pdf",
+      "attachments": [
+        {
+          "name": "別添2 厚生労働大臣が定める病院の請求書等の記載要領",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001707269.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 訪問看護療養費請求書等の記載要領",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001682023.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "厚生労働省の診療報酬改定ページに掲載された2026年10月7日訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-shika-ryakusho",
+      "title": "歯科の診療録及び診療報酬明細書に使用できる略称について",
+      "docNumber": "保医発0327第3号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "歯科の診療録・診療報酬明細書で使用できる略称を示し、都道府県等に関係者への周知を求めた。2026年5月診療分以前の返戻などによる遅れ請求には従前の略称を使用できる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001697769.pdf",
+      "attachments": [],
+      "memo": "2026年5月1日付の訂正を反映した版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-iryo-kaigo-kyufu-chosei",
+      "title": "「医療保険と介護保険の給付調整に関する留意事項及び医療保険と介護保険の相互に関連する事項等について」の一部改正について",
+      "docNumber": "老老発0327第2号・保医発0327第4号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "老健局老人保健課・保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "介護",
+        "診療報酬"
+      ],
+      "summary": "要介護被保険者等に算定できる診療報酬の告示改正に伴い、短期入所療養介護や介護医療院等の利用時における医療保険と介護保険の給付調整の留意事項を改めた。都道府県等に保険医療機関・審査支払機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001697767.pdf",
+      "attachments": [
+        {
+          "name": "別添 給付調整の留意事項（改正後）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001697767.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "2026年5月1日付の訂正を反映した版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-tokuyo-ryoyo-kyufu",
+      "title": "「特別養護老人ホーム等における療養の給付の取扱いについて」の一部改正について",
+      "docNumber": "保医発0327第5号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "介護",
+        "診療報酬"
+      ],
+      "summary": "特別養護老人ホームや障害者支援施設等の入所者を診療した際に、配置医師などが算定できる診療報酬の取扱いを改めた。都道府県による配置医師情報の把握と、必要に応じた市町村等への周知についても示している。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12400000/001681750.pdf",
+      "attachments": [
+        {
+          "name": "別添 特別養護老人ホーム等における療養の給付の取扱い（改正後）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12400000/001681750.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-hoken-gai-heiyo-keiji",
+      "title": "「「療担規則及び薬担規則並びに療担基準に基づき厚生労働大臣が定める掲示事項等」及び「保険外併用療養費に係る厚生労働大臣が定める医薬品等」の実施上の留意事項について」の一部改正について",
+      "docNumber": "保医発0327第6号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "保険医療機関等が院内やウェブサイトで知らせるサービス・費用等の情報や、保険外併用療養費に関する留意事項を改めた。都道府県等に関係者への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000497774.pdf",
+      "attachments": [
+        {
+          "name": "別添 掲示事項等・保険外併用療養費の実施上の留意事項（改正後）",
+          "type": "改正後全文",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000497774.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "東北厚生局掲載の2026年7月30日訂正反映版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260327-ryoyo-gai-service",
+      "title": "「療養の給付と直接関係ないサービス等の取扱いについて」の一部改正について",
+      "docNumber": "保医発0327第7号",
+      "issuedDate": "2026-03-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課・歯科医療管理官",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県後期高齢者医療主管部（局）後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-06-01",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "保険診療と直接関係しないサービスの費用徴収の例に、Wi-Fi利用料や予約・オンライン診療のシステム利用料などを加えた。患者都合で診察直前にキャンセルした場合の費用については、事前の説明と同意が必要とした。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf",
+      "attachments": [
+        {
+          "name": "新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "療養の給付と直接関係ないサービス等の取扱い（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000478076.pdf#page=4",
+          "inMain": true
+        }
+      ],
+      "memo": "東北厚生局掲載。関連する疑義解釈は2026年5月29日付事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260427-rece-seikyu-kikaku",
+      "title": "電子情報処理組織の使用による費用の請求に関してこども家庭庁長官及び厚生労働大臣が定める事項及び方式並びに光ディスク等を用いた費用の請求に関してこども家庭庁長官及び厚生労働大臣が定める事項、方式及び規格について（通知）",
+      "docNumber": "保発0427第3号・こ成母408号・こ支障124号",
+      "issuedDate": "2026-04-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、地方厚生（支）局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-07-01",
+      "fields": [
+        "医療保険",
+        "公費負担医療",
+        "診療報酬"
+      ],
+      "summary": "療養の給付・公費負担医療や訪問看護療養費等をオンラインまたは光ディスク等で請求する際の方式、記録条件、規格を定めた。別紙に医科・歯科・調剤・訪問看護等の標準仕様やコードの一覧を示している。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000481670.pdf",
+      "attachments": [
+        {
+          "name": "別紙 費用請求の事項・方式・規格",
+          "type": "参考資料",
+          "url": "https://kouseikyoku.mhlw.go.jp/kyushu/000483943.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁成育局・支援局との連名。本文は東北厚生局、別紙は九州厚生局掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260427-hokensha-rece-saishinsa",
+      "title": "保険者へ請求する診療（調剤）報酬明細書情報等の仕様について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療介護連携政策課保険データ企画室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県民生主管部（局）国民健康保険主管課（部）長、都道府県老人医療主管部（局）老人医療主管課（部）長、地方厚生（支）局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "保険者がオンラインで再審査を申し出る運用に対応し、診療・調剤報酬明細書等の記録条件仕様と、再審査等請求用ファイルの記録条件仕様を策定・改定した。都道府県等に関係機関への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/kyushu/000483944.pdf",
+      "attachments": [
+        {
+          "name": "診療報酬情報提供サービス（別添1～9の掲載先）",
+          "type": "参考資料",
+          "url": "https://shinryohoshu.mhlw.go.jp/shinryohoshu/receMenu/doReceInfo",
+          "inMain": false
+        }
+      ],
+      "memo": "九州厚生局掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260610-rece-ikou-yoshiki",
+      "title": "「療養の給付及び公費負担医療に関する費用の請求に関する命令の一部改正に伴う実施上の留意事項について」の一部改正について",
+      "docNumber": "保発0610第2号",
+      "issuedDate": "2026-06-10",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、地方厚生（支）局長、社会保険診療報酬支払基金理事長、国民健康保険中央会理事長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "公費負担医療",
+        "診療報酬"
+      ],
+      "summary": "光ディスク等で請求を続ける医療機関・薬局等の届出とオンライン請求への移行計画書の様式を改正した。2026年10月以降も光ディスク等を用いる場合の提出期限を同年8月31日とし、都道府県等に周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000488517.pdf",
+      "attachments": [
+        {
+          "name": "別添2 様式第1号（届出・オンライン請求への移行計画書）",
+          "type": "様式",
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/000488518.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "東北厚生局掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
