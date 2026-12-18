@@ -44686,6 +44686,140 @@
       "memo": "栃木県掲載。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260820-chiiki-shien-jigyo-kofukin",
+      "title": "地域支援事業交付金の交付について",
+      "docNumber": "厚生労働省発老0820第1号",
+      "issuedDate": "2026-08-20",
+      "ministry": "厚生労働省",
+      "bureau": "厚生労働事務次官",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "介護",
+        "地域支援事業",
+        "介護情報基盤"
+      ],
+      "summary": "地域支援事業交付金の交付要綱を改正し、市町村が行う介護情報利活用事業を交付対象に加え、その交付額の算定方法を定めた。都道府県に管内市町村への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12300000/001741383.pdf",
+      "attachments": [
+        {
+          "name": "別添 地域支援事業交付金交付要綱 新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741383.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "地域支援事業交付金交付要綱（改正後全文）",
+          "type": "改正後全文",
+          "url": "https://www.mhlw.go.jp/content/12300000/001741384.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "2026年4月1日から適用。関連通知は介護保険最新情報の地域支援事業実施要綱・総合事業ガイドラインの改正。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20261124-kodomo-tsukisoi",
+      "title": "入院中のこどもの家族の付添い等に関する支援について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "医政局地域医療計画課・保険局医療課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県母子保健主管部（局）、衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健",
+        "医療"
+      ],
+      "summary": "都道府県に対し、入院中のこどもに付き添う家族の休息スペースの整備や簡易ベッドの購入などを補助する事業の活用を検討し、管内の医療機関に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/d884a1be/20261201_policies_boshihoken_tsuuchi_2026_107.pdf",
+      "attachments": [
+        {
+          "name": "母子保健医療対策総合支援事業実施要綱 別添21（環境改善事業）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/e7692da2/20260605_policies_boshihoken_tsuuchi_2026_49.pdf#page=49",
+          "inMain": false
+        }
+      ],
+      "memo": "こども家庭庁成育局母子保健課との連名。こども家庭庁掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-20260515-kokusho-shokushien",
+      "title": "夏季休業期間中の酷暑対策及び食支援に係る各施策の活用について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局地域学習推進課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の子ども・福祉関係担当、各都道府県・指定都市教育委員会の社会教育・生涯学習及び地域学校協働活動担当、都道府県等の食品アクセス・食品ロス・熱中症対策担当、各都道府県・市区町村の生活困窮者自立支援及び重層的支援体制整備事業担当",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "子どもの居場所",
+        "学校教育",
+        "社会教育",
+        "子ども"
+      ],
+      "summary": "自治体に、学校施設や児童館などの既存施設を活用して涼しい居場所と食支援を組み合わせ、拠点に来られないこどもへの訪問・配食等も検討するよう依頼した。冬休みや春休みでも、取組を積極的に行うよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/f12e4ec2-4172-40ce-92bd-18cebd0e7216/89ee3ee1/20260514_policies_kodomonohinkon_natsu-ibasyo-syoku_01.pdf",
+      "attachments": [
+        {
+          "name": "別紙2 取組状況の記入様式",
+          "type": "様式",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/f12e4ec2-4172-40ce-92bd-18cebd0e7216/89ee3ee1/20260514_policies_kodomonohinkon_natsu-ibasyo-syoku_01.pdf#page=29",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省・こども家庭庁・農林水産省・消費者庁・環境省との連名。こども家庭庁掲載。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mext-20261207-kokusho-shokushien",
+      "title": "夏季休業期間中の酷暑対策及び食支援に係る取組の推進について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-07",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局地域学習推進課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市の子ども・福祉関係担当、各都道府県・指定都市教育委員会の社会教育・生涯学習及び地域学校協働活動担当、都道府県等の食品アクセス・食品ロス・熱中症対策担当、各都道府県・市区町村の孤独・孤立対策、生活困窮者自立支援及び重層的支援体制整備事業担当",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "子どもの居場所",
+        "学校教育",
+        "社会教育",
+        "子ども"
+      ],
+      "summary": "夏休みに涼しく過ごせる居場所と食支援を一体で提供できるよう、自治体に早期の検討を依頼した。学校や社会教育施設等の活用、フードバンク等との連携、拠点に来られないこどもへの支援、中高生を含む対象の検討を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/f12e4ec2-4172-40ce-92bd-18cebd0e7216/d1c388e0/20261207_policies_kodomonohinkon_natsu-ibasyo-syoku_15.pdf",
+      "attachments": [],
+      "memo": "厚生労働省・こども家庭庁・農林水産省・消費者庁・環境省・内閣府との連名。こども家庭庁掲載。関連文書は2026年5月15日付の事務連絡。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
