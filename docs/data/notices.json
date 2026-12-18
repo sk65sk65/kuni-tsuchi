@@ -46466,6 +46466,334 @@
       "memo": "原文は添付PDFの2ページ目から。",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260423-otsuchi-kioreki",
+      "title": "令和８年岩手県大槌町の林野火災の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課・医療介護連携政策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "岩手県大槌町の林野火災でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/4924/126430105358.pdf#page=3",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの3ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260423-otsuchi-kokuho-gengaku",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-23",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "岩手県大槌町の林野火災で災害救助法が適用されたことを受け、被災した国民健康保険加入者の保険料（税）や一部負担金の減免等の取扱いを保険者に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/4924/126430105358.pdf#page=10",
+      "attachments": [
+        {
+          "name": "別添 平成25年5月2日付け事務連絡",
+          "type": "参考資料",
+          "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/4924/126430105358.pdf#page=11",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省の原文は医師会掲載PDFの10ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260728-kumamoto-kioreki",
+      "title": "令和８年熊本地震の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-28",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課・医療介護連携政策課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "熊本地震でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/4984/R8-fki1249.pdf#page=4",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの4ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260814-rain0813-kioreki",
+      "title": "令和８年８月13日からの大雨に伴う災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課、政策統括官付医療情報基盤担当参事官室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "8月13日からの大雨でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5011/126819145123.pdf#page=3",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの3ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260814-rain0813-kokuho-gengaku",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-14",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "8月13日からの大雨で災害救助法が適用されたことを受け、被災した国民健康保険加入者の保険料（税）や一部負担金の減免等の取扱いを保険者に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5011/126819145123.pdf#page=12",
+      "attachments": [
+        {
+          "name": "別添 平成25年5月2日付け事務連絡",
+          "type": "参考資料",
+          "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5011/126819145123.pdf#page=13",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省の原文は医師会掲載PDFの12ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260827-rain0827-kioreki",
+      "title": "令和８年８月27日からの大雨に伴う災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課、政策統括官付医療情報基盤担当参事官室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "8月27日からの大雨でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5032/12693165629.pdf#page=3",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの3ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260827-rain0827-kokuho-gengaku",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "8月27日からの大雨で災害救助法が適用されたことを受け、被災した国民健康保険加入者の保険料（税）や一部負担金の減免等の取扱いを保険者に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5032/12693165629.pdf#page=10",
+      "attachments": [
+        {
+          "name": "別添 平成25年5月2日付け事務連絡",
+          "type": "参考資料",
+          "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5032/12693165629.pdf#page=11",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省の原文は医師会掲載PDFの10ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260905-typhoon24-kioreki",
+      "title": "令和８年台風第24号及び前線による大雨に伴う災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課、政策統括官付医療情報基盤担当参事官室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "台風第24号と前線による大雨でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5053/126992090.pdf#page=3",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの3ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260905-typhoon24-kokuho-gengaku",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-05",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "台風第24号と前線による大雨で災害救助法が適用されたことを受け、被災した国民健康保険加入者の保険料（税）や一部負担金の減免等の取扱いを保険者に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5053/126992090.pdf#page=10",
+      "attachments": [
+        {
+          "name": "別添 平成25年5月2日付け事務連絡",
+          "type": "参考資料",
+          "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5053/126992090.pdf#page=11",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省の原文は医師会掲載PDFの10ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260922-typhoon25-kioreki",
+      "title": "令和８年台風第25号に伴う災害の被災者に関する既往歴等の提供について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課・高齢者医療課、政策統括官付医療情報基盤担当参事官室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課、都道府県の国民健康保険・後期高齢者医療主管課（部）、後期高齢者医療広域連合事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "台風第25号でオンライン資格確認が使えない場合に備え、国保連等が医療機関や保険者からの照会に応じ、被災者の既往歴等を提供する取扱いを示した。本人の同意確認や提供記録の留意点も示した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5077/126102111810.pdf#page=3",
+      "attachments": [],
+      "memo": "厚生労働省の原文は医師会掲載PDFの3ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-20260922-typhoon25-kokuho-gengaku",
+      "title": "「災害により被災した国民健康保険被保険者に係る国民健康保険料（税）等の取扱いについて」の再周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局国民健康保険課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県民生主管部（局）の国民健康保険主管課（部）",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "災害対応",
+        "国民健康保険"
+      ],
+      "summary": "台風第25号で災害救助法が適用されたことを受け、被災した国民健康保険加入者の保険料（税）や一部負担金の減免等の取扱いを保険者に周知するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5077/126102111810.pdf#page=10",
+      "attachments": [
+        {
+          "name": "別添 平成25年5月2日付け事務連絡",
+          "type": "参考資料",
+          "url": "https://www.fukuoka.med.or.jp/var/rev0/0066/5077/126102111810.pdf#page=11",
+          "inMain": true
+        }
+      ],
+      "memo": "厚生労働省の原文は医師会掲載PDFの10ページ目から。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-18"
     }
   ]
 }
