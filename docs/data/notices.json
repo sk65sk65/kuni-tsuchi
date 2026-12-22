@@ -47337,6 +47337,38 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222U0130",
+      "title": "令和９年における毎月勤労統計調査の調査票の提出期限について（通知）",
+      "docNumber": "政総発1218第1号",
+      "issuedDate": "2026-12-18",
+      "ministry": "厚生労働省",
+      "bureau": "政策統括官（総合政策、労使関係担当）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "告示改正",
+      "effectiveDate": "",
+      "fields": [
+        "統計調査",
+        "労働"
+      ],
+      "summary": "令和9年の毎月勤労統計調査について、都道府県が全国調査の調査票を審査し厚労省に提出する月別の期限を示した。速報・確報の提出期限と、オンラインで送信した場合の紙の調査票の提出期限を別表にまとめている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222U0130.pdf",
+      "attachments": [
+        {
+          "name": "別表 月別の審査・提出期限",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222U0130.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
     }
   ]
 }
