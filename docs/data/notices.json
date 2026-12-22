@@ -47546,6 +47546,130 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-7koshijo21",
+      "title": "令和８年度私立学校施設整備費補助金（私立学校教育研究装置等施設整備費（私立高等学校等施設高機能化整備費））の事業募集等について（通知）",
+      "docNumber": "7高私助第21号",
+      "issuedDate": "2026-01-19",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立学校の施設整備補助について、校内LAN、バリアフリー化、防災・耐震、空調などの募集対象を示した。都道府県の私立学校主管課に、応募要件に沿って計画調書を作成し、提出するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8koukinou_kuni_irai_2921.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-7koshijo23",
+      "title": "令和８年度私立学校施設整備費補助金（私立学校教育研究装置等施設整備費（私立高等学校等施設高機能化整備費））の追加事業募集について（通知）",
+      "docNumber": "7高私助第23号",
+      "issuedDate": "2026-02-27",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立学校施設整備費補助金の追加募集として、照明設備のLED化工事を対象とした。学校法人の耐震化等に関する応募要件と、都道府県を通じた計画調書の提出手続を示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8koukinou_kuni_tuiika_irai_3218.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-20260220-mxt_syogai01-000047578_1",
+      "title": "令和８年度私立大学等研究設備整備費等補助金及び私立学校施設整備費補助金に係る事業募集について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-02-13",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立専修学校主管部課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立専修学校の防災・耐震、バリアフリー化や教育・通信設備等の整備事業を募集する。申請様式や採択方法、補助額の算定方法の変更を示し、都道府県に計画調書の取りまとめと提出を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260220-mxt_syogai01-000047578_1.pdf",
+      "attachments": [
+        {
+          "name": "事務処理要領（専修学校関係）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260220-mxt_syogai01-000047578_2.pdf",
+          "inMain": false
+        },
+        {
+          "name": "令和8年度の申請下限額及び補助対象経費上限額",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260220-mxt_syogai01-000047578_3.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-20260224-mxt_syogai01-000047652_1",
+      "title": "令和８年度人材育成推進事業費補助金（高等専修学校におけるDX人材育成事業）事業募集について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-27",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県の私立専修学校・公立専修学校主管部課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化",
+        "補助金"
+      ],
+      "summary": "高等専修学校のDX人材育成事業について、応募要件、経費区分、添付書類などを示した。都道府県の担当部課には、管内の対象校から申請書類を取りまとめて提出するよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260224-mxt_syogai01-000047652_1.pdf",
+      "attachments": [
+        {
+          "name": "実施要領・採択基準・事務処理要領の掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shougai/senshuu/1413758_00014.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
     }
   ]
 }
