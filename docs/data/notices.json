@@ -47279,6 +47279,64 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "fdma-261221_kiho",
+      "title": "危険物の規制に関する規則の一部を改正する省令の公布について",
+      "docNumber": "消防危第266号",
+      "issuedDate": "2026-12-21",
+      "ministry": "総務省",
+      "bureau": "消防庁危険物保安室",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "省令改正",
+      "effectiveDate": "2026-12-21",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "高圧ガス保安法等の一部改正法の施行に伴い、危険物の規制に関する規則の圧力タンクの水圧試験に係る規定を整理した。省令は2026年12月21日に公布・施行された。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261221_kiho.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222G0060",
+      "title": "「医師国家試験等の受験資格認定の取扱い等について」の一部改正について",
+      "docNumber": "医政発1221第3号",
+      "issuedDate": "2026-12-21",
+      "ministry": "厚生労働省",
+      "bureau": "医政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "資格",
+        "デジタル化"
+      ],
+      "summary": "医師・歯科医師の国家試験受験資格認定の申請受付を、医療国家試験オンライン手続システム（Me-LeX）へ移行する。令和9年度の認定申請から適用し、都道府県に保健所設置市・特別区や関係団体への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222G0060.pdf",
+      "attachments": [
+        {
+          "name": "別紙 新旧対照表",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222G0060.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
     }
   ]
 }
