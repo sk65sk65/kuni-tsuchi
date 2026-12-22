@@ -47369,6 +47369,80 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-20261120-mxt_tokubetu01-000007449_1",
+      "title": "「医療的ケア看護職員を配置する際の考え方」等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-05",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・政令指定都市教育委員会の特別支援教育主管課、国公立大学法人の附属学校主管課、都道府県私立学校主管課、認定を受けた地方公共団体の学校設置会社主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育"
+      ],
+      "summary": "医療的ケア児を受け入れる学校の設置者に向け、看護職員の配置人数や配置方法の考え方を示した。主治医と学校医等の連携に関する資料や特別支援学校の普通交付税措置を併せて示し、学校の実施体制の整備を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261120-mxt_tokubetu01-000007449_1.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 医療的ケア看護職員を配置する際の考え方",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20261120-mxt_tokubetu01-000007449_1.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "別紙3 特別支援学校における医療的ケア実施体制の整備",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20261120-mxt_tokubetu01-000007449_1.pdf#page=15",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-20261214-mxt_daigakuc02-000005144_2",
+      "title": "大学入学者選抜における不正行為防止に係る周知について（依頼）",
+      "docNumber": "8文科高第1448号",
+      "issuedDate": "2026-12-11",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会教育長、各都道府県知事、認定を受けた地方公共団体の長、各国公立附属学校の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "入学者選抜"
+      ],
+      "summary": "大学入学共通テストで通信機能のある電子機器類の取扱いが厳格化されることを踏まえ、募集要項の確認や不正行為の防止について受験生に注意喚起するよう求めた。都道府県・指定都市教育委員会には、所管の高校と域内の市区町村教育委員会への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261214-mxt_daigakuc02-000005144_2.pdf",
+      "attachments": [
+        {
+          "name": "注意喚起用資料 不正行為防止について",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20261217-mxt_daigakuc02-000005144.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
     }
   ]
 }
