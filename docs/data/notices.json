@@ -47670,6 +47670,32 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-7koshijo25",
+      "title": "令和８年度私立大学等研究設備整備費等補助金（私立高等学校等ICT教育設備整備推進事業費）の計画調書の提出について（依頼）",
+      "docNumber": "7高私助第25号",
+      "issuedDate": "2026-03-13",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化",
+        "補助金"
+      ],
+      "summary": "私立高等学校等のICT教育設備の整備補助について募集要件を示す。都道府県に学校法人への周知、計画調書の取りまとめ、事業計画一覧の作成と提出を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8_ict_keikakubosyuu_kuni.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
     }
   ]
 }
