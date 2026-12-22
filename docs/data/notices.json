@@ -47098,6 +47098,212 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-18"
+    },
+    {
+      "id": "mhlw-T261221S0020",
+      "title": "健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令等の公布について",
+      "docNumber": "保発1218第2号",
+      "issuedDate": "2026-12-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課（部）長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2027-03-01",
+      "fields": [
+        "医療保険",
+        "国民健康保険",
+        "後期高齢者医療"
+      ],
+      "summary": "一部保険外療養の導入に伴い、高額療養費や国民健康保険の国庫負担金・調整交付金等の算定方法を整備した。政令・省令は原則2027年3月1日施行。省令第2条は公布日から施行する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261221S0020.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-20261218-mxt_zaimu-000051099_01",
+      "title": "学校における補助教材及び学用品等に係る保護者等の負担軽減策の事例（高等学校及び特別支援学校）周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局 学校教育に係る保護者の負担軽減プロジェクトチーム",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育長、各指定都市教育長、各都道府県知事、附属学校を置く各国公立大学法人の長、構造改革特別区域法第12条第1項の認定を受けた各地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援",
+        "特別支援教育"
+      ],
+      "summary": "高等学校と特別支援学校で教材・学用品費を抑えた事例を共有し、教育委員会や学校に教材等の必要性を見直すよう依頼した。教材管理の負担を分担し、保護者との協議や共同学校事務室の活用を検討するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261218-mxt_zaimu-000051099_01.pdf",
+      "attachments": [
+        {
+          "name": "別添1 教材・学用品費の負担軽減事例",
+          "url": "https://www.mext.go.jp/content/20261218-mxt_zaimu-000051099_02.pdf",
+          "type": "参考資料",
+          "inMain": false
+        },
+        {
+          "name": "別添2 PTA関係団体宛ての周知依頼",
+          "url": "https://www.mext.go.jp/content/20261218-mxt_zaimu-000051099_03.pdf",
+          "type": "参考資料",
+          "inMain": false
+        },
+        {
+          "name": "別添3 共同学校事務室取組事例集",
+          "url": "https://www.mext.go.jp/content/20260930-mxt_zaimu-000052230_01.pdf",
+          "type": "参考資料",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222S0070",
+      "title": "データ提出の実績が認められた保険医療機関における外来データ提出加算等の取扱いについて",
+      "docNumber": "保医発1218第7号",
+      "issuedDate": "2026-12-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "医療保険"
+      ],
+      "summary": "データ提出の実績を認められた医療機関は、所定の届出を行うことで、該当する外来・在宅・リハビリテーションのデータ提出加算や充実管理加算を算定できる。対象施設と対象区分を別添に示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0070.pdf",
+      "attachments": [
+        {
+          "name": "別添 対象保険医療機関一覧",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0070.pdf#page=2",
+          "type": "参考資料",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222S0080",
+      "title": "データ提出の実績が認められた保険医療機関におけるデータ提出加算（Ａ２４５）の取扱いについて",
+      "docNumber": "保医発1218第6号",
+      "issuedDate": "2026-12-18",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療",
+        "医療保険"
+      ],
+      "summary": "データ提出の実績を認められた医療機関は、様式40の7を届け出ることで、入院基本料等のデータ提出加算（A245）を算定できる。対象施設を別添に示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0080.pdf",
+      "attachments": [
+        {
+          "name": "別添 対象保険医療機関一覧",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0080.pdf#page=2",
+          "type": "参考資料",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222S0090",
+      "title": "データの提出に遅延等が認められた保険医療機関における外来データ提出加算等の取扱いについて",
+      "docNumber": "保医発1124第3号",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-01",
+      "fields": [
+        "医療",
+        "医療保険"
+      ],
+      "summary": "10月提出分に遅延等があった医療機関は、12月以降の外来データ提出加算等を算定できない。調査年度中に3回の遅延等が認められた医療機関についても、適用日以降の算定停止を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0090.pdf",
+      "attachments": [
+        {
+          "name": "別添 対象保険医療機関一覧",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0090.pdf#page=3",
+          "type": "参考資料",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mhlw-T261222S0100",
+      "title": "データの提出に遅延等が認められた保険医療機関におけるデータ提出加算（Ａ２４５）の取扱いについて",
+      "docNumber": "保医発1124第1号",
+      "issuedDate": "2026-11-24",
+      "ministry": "厚生労働省",
+      "bureau": "保険局医療課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局医療課長、都道府県の国民健康保険・後期高齢者医療主管課（部）長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-01",
+      "fields": [
+        "医療",
+        "医療保険"
+      ],
+      "summary": "10月に提出すべきデータに遅延等があった保険医療機関について、12月分の入院基本料等のデータ提出加算（A245）を算定できないと通知した。対象施設と適用期間を別添に示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0100.pdf",
+      "attachments": [
+        {
+          "name": "別添 対象保険医療機関一覧",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222S0100.pdf#page=2",
+          "type": "参考資料",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
     }
   ]
 }
