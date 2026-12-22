@@ -47443,6 +47443,82 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-20260330-mxt_kyoikujinzai01-000044735",
+      "title": "文部科学省が行う学校宛ての定期的な調査に係る年間調査計画等の送付と教育委員会等が実施する調査の精選等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-27",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校担当課、附属学校を置く国公立大学法人担当課、認定を受けた地方公共団体の担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "統計調査",
+        "教職員",
+        "デジタル化"
+      ],
+      "summary": "令和8年度の学校向け年間調査計画を送付し、一部調査のオンライン移行や余裕教室活用状況実態調査の定期実施の見直しを示した。教育委員会等に、国の調査との重複排除や調査頻度・項目の精査を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260330-mxt_kyoikujinzai01-000044735.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 文部科学省 年間調査（学校宛て）計画",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260330-mxt_kyoikujinzai01-000044735.pdf#page=2",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 令和8年度実施予定調査名",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260330-mxt_kyoikujinzai01-000044735.pdf#page=4",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mext-20260407-mxt_koukou02-000046737_0008",
+      "title": "令和８年度高等学校DX加速化推進事業（DXハイスクール）の採択校と大学等との連携について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-01",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会学校教育主管課担当者、各都道府県私立学校主管課担当者、高等学校を置く公立大学法人担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化",
+        "補助金"
+      ],
+      "summary": "DXハイスクール採択校に向け、大学・高専機能強化支援事業の選定大学の情報を活用し、具体的な連携内容を検討するよう依頼した。都道府県教育委員会等には域内の採択校への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260407-mxt_koukou02-000046737_0008.pdf",
+      "attachments": [
+        {
+          "name": "別添 令和8年度DXハイスクールの採択校について",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260407-mxt_koukou02-000046737_0009.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-22"
     }
   ]
 }
