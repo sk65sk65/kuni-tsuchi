@@ -47929,6 +47929,65 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-rika-setubi",
+      "title": "理科教育設備整備費等補助金（設備整備）の交付申請予定に関する書類提出（令和８年度事業計画、令和９年度事業計画見込み）及び理科教育等設備台帳等の整備について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会の都道府県立学校担当課・市区町村立学校担当課、各都道府県知事部局学校法人担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "補助金"
+      ],
+      "summary": "公立・私立学校の理科、算数・数学の設備整備補助について、都道府県に令和8年度の事業計画と令和9年度の事業計画見込みの提出を依頼した。各学校への設備台帳の整備の周知も求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8_kuni_jimurenraku_rika_setubi.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-dxhigh-keikaku",
+      "title": "令和８年度高等学校等デジタル人材育成支援事業費補助金（高等学校DX加速化推進事業）の事業計画書等の提出について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-21",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県教育委員会学校教育主管課、各都道府県私立学校主管課、高等学校を置く公立大学法人附属学校事務担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "デジタル化",
+        "補助金"
+      ],
+      "summary": "令和8年度のDXハイスクール事業について、都道府県に所管校や管内の市町村立・私立高校等への周知と、事業計画書の取りまとめ・提出を求めた。提出期限は2月27日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_kuni_dx_r8iraibun.pdf",
+      "attachments": [
+        {
+          "name": "文部科学省 令和8年度の交付要綱・実施要領・採択基準",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/shinkou/shinko/mext_00024.html",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
     }
   ]
 }
