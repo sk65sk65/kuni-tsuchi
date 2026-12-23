@@ -47696,6 +47696,239 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-paseo",
+      "title": "令和８年度理科観察実験支援事業の事業実施計画の募集について（照会）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県教育委員会の都道府県立学校担当課・市区町村立学校担当課、各都道府県知事部局学校法人担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "補助金"
+      ],
+      "summary": "公立・私立学校の理科観察実験支援事業について、令和8年度の補助を希望する学校の事業実施計画を募集した。都道府県に、管内への周知と事業実施計画の提出を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8_monka_jimuren_rika_paseo.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-kokusai-koryu",
+      "title": "「国際交流・留学プログラム構築推進事業」の公募について（通知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-02-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "補助金"
+      ],
+      "summary": "私立高校等での留学生受入れプログラムの開発や受入れ体制整備を、都道府県を通じて支援する事業を公募した。関連の補助金交付要綱と取扱要領の変更も周知した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_r8_zimurenraku_3251.pdf",
+      "attachments": [
+        {
+          "name": "国際交流・留学プログラム構築推進事業 公募要領",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/9412/02_r8_youryou_3251.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-kokusai-koryu-tuika",
+      "title": "「国際交流・留学プログラム構築推進事業」に係る追加公募について（通知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-03",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "補助金"
+      ],
+      "summary": "私立高校等が行う外国人留学生の受入れプログラムや体制整備の支援について、6月3日から7月15日まで追加公募を実施した。都道府県に関係私立学校等への周知と活用の検討を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_tuika_jimurennraku_080603.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-7bunkasho2587",
+      "title": "令和８年度学校教育設備整備費等補助金（特別支援教育設備整備費等）に係る交付申請書等の提出について（依頼）",
+      "docNumber": "7文科初第2587号",
+      "issuedDate": "2026-03-25",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県知事",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "特別支援教育",
+        "補助金"
+      ],
+      "summary": "特別支援教育設備、情報機器、学校安全設備の整備に係る補助について、都道府県に管内の学校法人への周知、交付申請書の取りまとめ、令和9～11年度の事業見込調査票の提出を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01-1_r8_tokubetushien_monkairai_3476.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 令和8年度配分要領",
+          "type": "参考資料",
+          "url": "https://www.pref.osaka.lg.jp/documents/9412/01-2_r8_tokubetushien_monkairai-bessi1_3476.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-sangyo-1039",
+      "title": "令和８年度及び令和９年度から令和１１年度における産業教育関係国庫補助金に係る施設・設備の整備計画について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-31",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校産業教育関係国庫補助金担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立高等学校の産業教育に関する施設・設備の国庫補助について、都道府県に管内学校法人の令和8年度の整備計画と令和9～11年度の計画の取りまとめ及び提出を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_jimurenraku_1039.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mext-r8-sangyo-2091",
+      "title": "令和８年度における産業教育関係国庫補助金に係る設備の整備計画（追加募集）について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-13",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校産業教育関係国庫補助金担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "高等学校産業教育設備整備費の残予算で追加募集を行った。都道府県に、管内学校法人の設備整備計画を取りまとめ、9月14日までに提出するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/01_jimurenraku_2091.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mhlw-T261223S0060",
+      "title": "「薬価算定の基準について」の一部改正について",
+      "docNumber": "保発1222第1号",
+      "issuedDate": "2026-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長、都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-22",
+      "fields": [
+        "医療保険",
+        "薬価"
+      ],
+      "summary": "費用対効果評価に基づく薬価の調整方法を改め、比較対象と効果が同等で費用が増加するため費用対効果の指標を算出できない場合の扱いを定めた。一部の評価済み品目は改めて価格調整を行う。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001783813.pdf",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12404000/001783813.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "mhlw-T261223S0050",
+      "title": "「特定保険医療材料の保険償還価格算定の基準について」の一部改正について",
+      "docNumber": "保発1222第2号",
+      "issuedDate": "2026-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "地方厚生（支）局長、都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-12-22",
+      "fields": [
+        "医療保険",
+        "診療報酬"
+      ],
+      "summary": "特定保険医療材料の費用対効果評価に基づく価格調整方法を改めた。比較対象と効果が同等で費用が増加するため指標を算出できない場合の扱いを示し、一部の評価済み品目を再調整する。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/12404000/001783814.pdf",
+      "attachments": [
+        {
+          "name": "別添 改正内容",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/12404000/001783814.pdf#page=2",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-23"
     }
   ]
 }
