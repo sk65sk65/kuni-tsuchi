@@ -48198,6 +48198,33 @@
       "memo": "岩手県が公開したZIPに文部科学省の原文と関係資料を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8shojisei18",
+      "title": "児童生徒の自殺予防に係る取組について（通知）",
+      "docNumber": "8初児生第18号",
+      "issuedDate": "2026-12-09",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課長、都道府県私立学校主管課長、国公立大学法人担当課長、認定を受けた地方公共団体担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "冬季休業前から休業明けにかけて、学校の相談・見守り体制を整え、進路指導を充実させるよう求めた。保護者や地域、関係機関との連携を含む予防の取組を教育委員会等に依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1211-03.zip",
+      "attachments": [],
+      "memo": "岩手県が公開したZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
