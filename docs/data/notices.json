@@ -48225,6 +48225,184 @@
       "memo": "岩手県が公開したZIPに文部科学省の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261126-tobitate-high-school",
+      "title": "官民協働海外留学支援制度 トビタテ！留学JAPAN新・日本代表プログラム【高校生等対象】2027年度（第12期）新高校１年生向けプログラムの中学生への周知等について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局国際教育課・日本学生支援機構グローバル人材育成部",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校担当課、附属学校を置く大学法人担当課、学校設置会社を所管する認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "高校教育",
+        "修学支援"
+      ],
+      "summary": "新高校１年生の留学支援への応募に向け、教育委員会等に中学生への事前周知を求めた。都道府県教育委員会には市区町村教育委員会への情報共有も依頼し、周知方法は学校の事務負担に配慮して判断できるとした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1204-01.zip",
+      "attachments": [
+        {
+          "name": "募集要項等の掲載ページ",
+          "type": "参考資料",
+          "url": "https://tobitate-mext.jasso.go.jp/newprogram/hs/",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県が公開したZIPに国の原文を収録。文部科学省と日本学生支援機構の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261204-cultural-property-conservation-careers",
+      "title": "文化財保存技術分野における若年者入職促進に関する取組の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-04",
+      "ministry": "文部科学省",
+      "bureau": "文化庁美術学芸課・総合教育政策局生涯学習推進課・初等中等教育局高等学校振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校主管課、国立大学法人附属学校事務主管課、都道府県・都道府県教育委員会の専修学校各種学校主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "専修学校"
+      ],
+      "summary": "文化財保存技術分野で見学やインターンシップを受け入れる企業の情報を、工業高校や専門学校等に周知し、参加に配慮するよう依頼した。都道府県教育委員会には、高校を設置する域内市町村教育委員会への周知も求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1208-09.zip",
+      "attachments": [],
+      "memo": "岩手県が公開したZIPに国の原文を収録。文化庁と文部科学省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8sucho1700",
+      "title": "スポーツ基本計画の策定について（通知）",
+      "docNumber": "8ス庁第1700号",
+      "issuedDate": "2026-12-04",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、指定都市市長、大学・高等専門学校の長、国立高等専門学校機構理事長、認定を受けた地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "スポーツ",
+        "地域スポーツ"
+      ],
+      "summary": "第４期スポーツ基本計画の策定を通知した。地方スポーツ推進計画について国の計画を参酌し、地域の実情に応じた策定手続を検討するよう求めた。他自治体との共同策定や、総合計画等との一体策定も可能としている。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1208-08.zip",
+      "attachments": [
+        {
+          "name": "第４期スポーツ基本計画",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/b_menu/sports/mcatetop01/list/jsa_00036.html",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県が公開したZIPに国の原文を収録。発出者はスポーツ庁長官。国の計画期間は令和９年度から令和13年度まで。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261211-autism-awareness",
+      "title": "令和９年度「世界自閉症啓発デー」及び「発達障害啓発週間」に係る普及啓発の推進について（協力依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-11",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局特別支援教育課・総合教育政策局生涯学習推進課・高等教育局高等教育企画課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会特別支援教育主管課、都道府県の私立学校・専修学校等主管課、大学を設置する地方公共団体担当課、大学法人等の担当課、認定を受けた地方公共団体担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "特別支援教育",
+        "障害福祉"
+      ],
+      "summary": "教育委員会等に、世界自閉症啓発デーと発達障害啓発週間に合わせた広報・啓発の実施を依頼した。学校や発達障害者支援センター、保健センター等との連携や、必要に応じた特別支援学校等への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1215-07.zip",
+      "attachments": [],
+      "memo": "岩手県が公開したZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261214-obstetric-compensation",
+      "title": "産科医療特別給付事業について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-14",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局特別支援教育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会特別支援教育主管課、都道府県私立学校主管課、附属学校を置く国公立大学法人事務担当課、学校設置会社を所管する認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "特別支援教育",
+        "母子保健"
+      ],
+      "summary": "産科医療特別給付事業について、対象となり得る児童生徒の保護者へ申請情報が届くよう、教育委員会等に学校への周知を依頼した。都道府県教育委員会には域内市区町村教育委員会への周知も求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1218-01.zip",
+      "attachments": [],
+      "memo": "岩手県が公開したZIPに国の原文を収録。同日付の厚生労働省から文部科学省への周知依頼と広報資料も収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261215-carbon-monoxide-prevention",
+      "title": "食品工場及び業務用厨房施設等における一酸化炭素中毒事故の防止に関する注意喚起について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課・初等中等教育局教育課程課・高等学校振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会の指導事務・学校給食主管課、都道府県私立学校事務担当課、附属学校を置く国公立大学法人学校事務主管課、学校設置会社を所管する認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校安全",
+        "学校給食",
+        "事故防止"
+      ],
+      "summary": "学校給食施設や調理実習室での一酸化炭素中毒事故を防ぐため、教育委員会等に換気・点検等の重要性を学校へ周知するよう依頼した。消費者事故等が発生した場合の文部科学省への情報通知も改めて求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/930/1218-03.zip",
+      "attachments": [],
+      "memo": "岩手県が公開したZIPに国の原文を収録。関連する消防庁予防課の連絡は令和８年12月１日付、文部科学省の学校向け連絡は同月15日付。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
