@@ -47988,6 +47988,71 @@
       "memo": "",
       "addedBy": "manual",
       "addedDate": "2026-12-23"
+    },
+    {
+      "id": "fdma-rinyakasai-keikaitsuuchi",
+      "title": "林野火災に対する警戒の強化について",
+      "docNumber": "消防災第247号・消防特第223号",
+      "issuedDate": "2026-12-18",
+      "ministry": "総務省",
+      "bureau": "消防庁",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県消防防災主管部長、各消防本部消防長、非常備町村消防防災主管部局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災"
+      ],
+      "summary": "林野火災が増える時期に向け、自治体と消防本部に警戒の強化を求めた。条例に基づく林野火災注意報・警報の発令と住民への広報、発令・解除状況の報告、管内市町村への周知を依頼する。",
+      "summaryBy": "ai",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/rinyakasai-keikaitsuuchi.pdf",
+      "attachments": [
+        {
+          "name": "別紙2 林野火災警報・注意報の発令状況の報告",
+          "type": "参考資料",
+          "url": "https://www.fdma.go.jp/laws/tutatsu/items/rinyakasai-keikaitsuuchi.pdf#page=6",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "kaigo-1562",
+      "series": "介護保険最新情報 Vol.1562",
+      "title": "介護保険の国庫負担金の算定等に関する政令の一部を改正する政令の公布について（通知）",
+      "docNumber": "老発1223第1号",
+      "issuedDate": "2026-12-23",
+      "ministry": "厚生労働省",
+      "bureau": "老健局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各市町村長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "介護保険"
+      ],
+      "summary": "第10期介護保険事業計画期間に当たる令和9～11年度の第2号被保険者負担率を27％とする政令の公布を通知した。令和9年4月1日施行で、都道府県と市町村に関係機関等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001785266.pdf#page=2",
+      "attachments": [
+        {
+          "name": "別添 官報掲載の改正政令",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001785266.pdf#page=3",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
