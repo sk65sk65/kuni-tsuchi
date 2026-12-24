@@ -48725,6 +48725,252 @@
       "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkakyo1099",
+      "title": "令和９年度在外教育施設プレ派遣教師の公募（二次募集）について（依頼）",
+      "docNumber": "8文科教第1099号",
+      "issuedDate": "2026-09-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、附属の義務教育諸学校を置く国立大学法人の長、教職課程を置く大学法人の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "教職員",
+        "教職員人事"
+      ],
+      "summary": "教育委員会等に、在外教育施設で経験を積むプレ派遣教師の二次募集を常勤講師経験者等へ周知し、応募者から依頼があった場合の推薦書作成・送付に協力するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/242/1005-03.zip",
+      "attachments": [
+        {
+          "name": "文部科学省の募集案内",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/clarinet/1403613.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261001-tobitate-recruitment",
+      "title": "官民協働海外留学支援制度 トビタテ！留学JAPAN新・日本代表プログラム【高校生等対象】2027年度（第12期）募集要項の周知等について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-01",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局国際教育課・日本学生支援機構グローバル人材育成部",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県の私立高校・専修学校高等課程主管課、大学法人、高等専門学校、学校設置会社、厚生労働省関係課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "修学支援"
+      ],
+      "summary": "教育委員会等に、2027年度の高校生等向け留学支援の募集要項を高校等と市区町村教育委員会へ周知し、応募を促すよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/242/1005-07.zip",
+      "attachments": [
+        {
+          "name": "公式の募集要項等",
+          "type": "参考資料",
+          "url": "https://tobitate-mext.jasso.go.jp/newprogram/hs/",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。文部科学省と日本学生支援機構の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261005-student-japanese-transition",
+      "title": "専修学校等における外国人留学生の日本語の能力基準に係る経過措置について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-05",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課・日本語教育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・都道府県教育委員会の専修学校主管課、専修学校を置く国立大学法人担当課、厚生労働省関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "専修学校",
+        "日本語教育",
+        "入学者選抜"
+      ],
+      "summary": "日本語で授業を行う専修学校等の留学生選抜では、参照枠のB2以上を原則の目安としつつ、令和11年度入学者選抜までは従来の日本語能力試験N2相当以上を目安とすることも認めた。都道府県等に所管校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/67067/20261006_1.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261006-curriculum-discussion",
+      "title": "「次期学習指導要領等に向けた審議まとめ」について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-06",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校主管部課、国立大学法人附属学校事務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育委員会"
+      ],
+      "summary": "中央教育審議会の審議まとめを教育委員会等に知らせた。学校への周知と、現在の教育課程や学習指導の改善、次期学習指導要領への準備に活用するよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/67067/20261007_1.zip",
+      "attachments": [
+        {
+          "name": "審議まとめ本文",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/gaiyou/1292164_00001.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261007-rural-experience-survey",
+      "title": "令和８年度農山漁村体験活動実施状況等調査の変更について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-07",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課・内閣官房地域未来戦略本部事務局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会主管課、都道府県私立学校主管課、国立大学法人担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "統計調査"
+      ],
+      "summary": "農山漁村体験活動の実施状況を把握する調査について、抽出校を対象に毎年度実施する方針を示し、教育委員会等に関係校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/242/1009-05.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。文部科学省と内閣官房の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261007-national-academic-survey",
+      "title": "令和10年度全国学力・学習状況調査の予定について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-07",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局参事官（調査企画担当）付学力調査室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校担当部局、認定地方公共団体の学校設置会社担当部局、大学法人附属学校担当部局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学力調査",
+        "学校教育",
+        "教育ICT"
+      ],
+      "summary": "令和10年度の全国学力・学習状況調査について、小６・中３の調査日程と対象教科を示した。教科・児童生徒質問調査はMEXCBTで行い、正式な日程等は実施要領で決定する予定とした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/67067/20261008_2.zip",
+      "attachments": [
+        {
+          "name": "文部科学省の関連資料掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/gakuryoku-chousa/zenkoku/mext_00007.html",
+          "inMain": false
+        }
+      ],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261020-organic-school-lunch",
+      "title": "「有機農業の日」特別期間における学校給食での有機農産物の活用について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-20",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校給食・食育主管課、都道府県私立学校主管課、附属学校を置く国公立大学法人、学校設置会社を所管する認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校給食",
+        "食育"
+      ],
+      "summary": "「有機農業の日」に合わせた特別期間に、自治体の状況に応じて学校給食で有機農産物を活用できるよう、教育委員会等に学校や域内自治体への情報共有を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/242/1029-03.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261021-alcohol-awareness",
+      "title": "令和８年度「アルコール関連問題啓発週間」の実施について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-21",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課・生涯学習推進課／高等教育局学生支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校保健主管課、都道府県の私立学校・専修学校主管部課、大学・高等専門学校等の担当課、認定を受けた地方公共団体担当課、厚生労働省関係課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校保健",
+        "学校教育"
+      ],
+      "summary": "アルコール健康障害対策推進基本計画を踏まえ、教育委員会等に、小中高校での飲酒防止教育や、大学等でのガイダンス・情報提供への協力を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/242/1029-06.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
