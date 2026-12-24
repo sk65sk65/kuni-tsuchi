@@ -49260,6 +49260,365 @@
       "memo": "岩手県の公開ZIPに国の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkakyo838",
+      "title": "令和８年熊本地震の発生に伴う専修学校・各種学校の対応等について（通知）",
+      "docNumber": "8文科教第838号",
+      "issuedDate": "2026-07-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県教育委員会教育長、都道府県知事、専修学校を置く国立大学法人の長、厚生労働省医政局長・社会・援護局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "専修学校",
+        "各種学校",
+        "修学支援",
+        "消防・防災"
+      ],
+      "summary": "被災した学生・生徒に不利益が生じないよう、専修学校・各種学校に、授業料等の納付猶予や学修・就職支援などについて柔軟な対応を求めた。都道府県等に所管校への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0805-02.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260731-tobitate-university",
+      "title": "官民協働海外留学支援制度トビタテ！留学JAPAN新・日本代表プログラム【大学生等対象】2027年度（第19期）の募集について（事前連絡）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-31",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局参事官（国際担当）・日本学生支援機構グローバル人材育成部",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "大学・高等専門学校を設置する地方公共団体担当課、都道府県・都道府県教育委員会専修学校主管課、大学法人・学校法人等担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "修学支援",
+        "専修学校"
+      ],
+      "summary": "大学生等を対象とする2027年度の留学支援を実施することを事前連絡した。地方公共団体等に、所管の大学・高等専門学校・専門学校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0805-03.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。文部科学省と日本学生支援機構の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260804-school-accident-benefit",
+      "title": "独立行政法人日本スポーツ振興センター法施行令等の改正について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校安全主管課、都道府県私立学校主管課、国公立大学法人担当課、認定地方公共団体担当課",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-08-01",
+      "fields": [
+        "学校安全",
+        "学校保健"
+      ],
+      "summary": "災害共済給付における医療費の支給上限額の改正を伝え、教育委員会等に所管校や市区町村教育委員会への周知を求めた。学校での事務の流れや留意点の整理も促した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0820-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。改正規定の施行日を記録。こども家庭庁から文部科学省への依頼も収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260804-correspondence-school-disaster",
+      "title": "通信制高等学校における学習指導等の配慮について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局高等学校振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県私立高等学校事務担当課、株式会社立学校を所管する認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "修学支援",
+        "消防・防災"
+      ],
+      "summary": "熊本地震の影響を受けた通信制高校の生徒について、課題の提出期限や対面指導・試験の日程を柔軟に扱い、学習機会を確保するよう所管校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66292/20260805_3.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260804-safety-education-third-call",
+      "title": "令和８年度「生命（いのち）の安全教育推進事業」（委託事業）の３次公募について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-04",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校主管部課、大学法人担当課、学校設置会社を所管する認定地方公共団体担当課、都道府県・指定都市・中核市の保育所・認定こども園担当課、都道府県の被害者支援担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全",
+        "児童福祉"
+      ],
+      "summary": "子どもを性暴力から守るための安全教育の委託事業について、３次公募を知らせ、教育委員会等に所管の学校や施設への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66292/20260805_4.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkako735",
+      "title": "「独立行政法人日本学生支援機構法施行令及び大学等における修学の支援に関する法律施行令の一部を改正する政令」の公布及び「大学等における修学の支援に関する法律施行規則第１条の２及び独立行政法人日本学生支援機構に関する省令第23条の２第２項第４号イ(1)の規定に基づき文部科学大臣が定める件」の改正について（通知）",
+      "docNumber": "8文科高第735号",
+      "issuedDate": "2026-08-07",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局・総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、大学等を設置する地方公共団体の長、大学・学校法人等の長、厚生労働省関係局長、日本学生支援機構理事長等",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-10-01",
+      "fields": [
+        "修学支援",
+        "高校教育",
+        "地方税"
+      ],
+      "summary": "高等教育の修学支援新制度について、特定親族特別控除を踏まえ、同学年の早生まれと遅生まれの学生を収入基準や多子世帯の子の数の判定で同様に扱えるよう改正した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0827-02.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。政令の施行日を記録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260807-local-tax-study-support",
+      "title": "「高等教育の修学支援新制度」における令和８年度地方税制改正の影響について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-07",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課高等教育修学支援室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・市町村・組合等の公立大学・高等専門学校・専門学校担当課、都道府県私立学校担当課、都道府県・指定都市教育委員会進路指導担当課、大学法人・関係機関等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "修学支援",
+        "地方税"
+      ],
+      "summary": "給与所得控除の最低保障額の引上げ等が、給付型奨学金や授業料等減免に係る住民税・多子世帯の判定にどう関係するかを示し、在学生や進学を希望する生徒への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66292/20260812_1.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260817-disaster-study-opportunities",
+      "title": "被災した学生等の学修機会の確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-17",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課専修学校教育振興室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県教育委員会教育長、都道府県知事、専修学校を置く国立大学法人の長、厚生労働省医政局長・社会・援護局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "専修学校",
+        "各種学校",
+        "修学支援",
+        "消防・防災"
+      ],
+      "summary": "熊本地震で授業への出席や試験の受験等が困難になった専修学校・各種学校の学生等について、補講・追試やレポートによる評価など、個々の事情に応じた学修機会の確保を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0827-03.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkako806",
+      "title": "令和８年熊本地震の発生に伴う私立学校法における期限の定めのある規定の取扱いについて（通知）",
+      "docNumber": "8文科高第806号",
+      "issuedDate": "2026-08-17",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局私学部",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "文部科学大臣所轄学校法人理事長、都道府県知事",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "消防・防災"
+      ],
+      "summary": "熊本地震に伴う特定非常災害の指定を受け、学校法人の登記や役員の欠員補充など、私立学校法に基づく期限の特例を示した。都道府県知事に所轄法人への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66292/20260819_5.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260818-kumamoto-public-school-enrollment",
+      "title": "令和８年熊本地震により被災した児童生徒等の公立学校への弾力的な受入れ等に関するＱ＆Ａとフローチャートの送付について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局初等中等教育企画課教育制度改革室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県知事部局の私学担当、国公立大学法人担当課、認定地方公共団体の学校設置会社担当",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援",
+        "消防・防災"
+      ],
+      "summary": "被災した児童生徒等を公立学校へ弾力的に受け入れる手順をＱ＆Ａとフローチャートにまとめ、教育委員会等に所管校や域内市区町村への周知と指導・支援を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0827-07.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkashi418",
+      "title": "令和８年熊本地震の発生に伴う夏季休業明けにおける留意点について（通知）",
+      "docNumber": "8文科施第418号",
+      "issuedDate": "2026-08-18",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部・総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、国立大学法人の長、認定地方公共団体の長、厚生労働省関係局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校安全",
+        "学校施設",
+        "消防・防災"
+      ],
+      "summary": "被災地の学校が夏季休業明けに再開する際の、施設・通学路の安全確認や衛生管理、避難所利用が続く施設での対応などを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66292/20260819_4.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8shojisei12",
+      "title": "令和８年熊本地震の影響により就職活動等に支障が生じた学生等に対する緊急支援について（周知）",
+      "docNumber": "8初児生第12号",
+      "issuedDate": "2026-08-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課・総合教育政策局生涯学習推進課・高等教育局学生支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会進路指導主管課長、都道府県私立学校・専修学校主管課長、大学・短期大学・高等専門学校等の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "雇用",
+        "生徒指導",
+        "消防・防災"
+      ],
+      "summary": "熊本地震で就職活動に支障が生じた学生等への支援を周知した。学校に、ハローワークの特別相談窓口の案内や、内定取消し等を把握した場合の速やかな相談を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0827-09.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260820-kindergarten-facility-grant-second",
+      "title": "私立学校施設整備費補助金（私立幼稚園施設整備費）に係る令和８年度事業の二次募集について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-20",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立幼稚園施設整備費担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "幼児教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立幼稚園の施設整備費補助金の二次募集について、都道府県に事業計画を取りまとめて提出するよう依頼した。内定前の契約・着工等は補助対象外とした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/068/0826-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
