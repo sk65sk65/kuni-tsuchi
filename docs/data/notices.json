@@ -48403,6 +48403,328 @@
       "memo": "岩手県が公開したZIPに国の原文を収録。関連する消防庁予防課の連絡は令和８年12月１日付、文部科学省の学校向け連絡は同月15日付。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261023-yogo-training",
+      "title": "「心理・福祉分野に強みを持つ養護教諭の養成・育成プログラム」の活用について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-23",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校保健主管課、都道府県私立学校主管課、附属学校を置く大学法人担当課、学校設置会社を所管する認定地方公共団体担当課、教職課程を置く大学担当部局等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校保健",
+        "教職員",
+        "教育相談"
+      ],
+      "summary": "心理・福祉分野の資質を伸ばすため、大学の養護教諭養成課程向けと教育委員会の現職研修向けのプログラムを示し、それぞれの活用を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1106-01.zip",
+      "attachments": [
+        {
+          "name": "養護教諭のプログラム資料",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/kenko/hoken/1384931.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261028-ssh",
+      "title": "令和９年度スーパーサイエンスハイスクール（ＳＳＨ）に関する研究開発等の実施希望について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-28",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課・科学技術・学術政策局人材政策課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会高等学校教育主管課、都道府県私立学校事務主管課、附属高校等を置く国公立大学担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "学校教育"
+      ],
+      "summary": "令和９年度のスーパーサイエンスハイスクール指定を希望する高校等について、教育委員会等に応募要領の周知と実施希望調書等の提出を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1102-02.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261104-winter-energy",
+      "title": "冬季の省エネルギーの取組について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-04",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部施設企画課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会施設主管課、都道府県私立学校主管部課、大学法人・高等専門学校・所管法人の担当課、認定を受けた地方公共団体担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "学校教育"
+      ],
+      "summary": "学校設置者に、適切な学習環境に配慮しながら冬季の省エネルギーに取り組むよう依頼した。都道府県教育委員会には域内の市区町村教育委員会への周知も求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1111-03.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261105-research-school",
+      "title": "令和９年度研究開発学校 新規・延長指定希望調査について（照会）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-05",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、附属学校を置く大学法人の長、認定を受けた地方公共団体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育委員会"
+      ],
+      "summary": "令和９年度の研究開発学校の新規指定と指定期間の延長について、希望する学校の調書を提出するよう教育委員会等に依頼した。研究開発課題の設定や申請書類の取扱いを示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1120-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkakyo1290",
+      "title": "令和８年度「オレンジリボン・児童虐待防止推進キャンペーン」の実施について（通知）",
+      "docNumber": "8文科教第1290号",
+      "issuedDate": "2026-11-06",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、附属学校を置く大学法人の長、認定を受けた地方公共団体の長、国立高等専門学校機構理事長、高等専門学校の設置法人代表者等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "児童虐待",
+        "学校安全",
+        "児童福祉"
+      ],
+      "summary": "学校・教育委員会等に、児童虐待の早期発見と通告の体制を点検し、市町村や児童相談所との連絡手順と情報共有を確認するよう求めた。家庭教育支援における関係機関との連携も示す。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1111-07.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。文部科学省発出。内容はこども家庭庁と協議済み。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkako464",
+      "title": "我が国において、高等学校に対応する外国の学校の課程と同等の課程を有するものとして当該外国の学校教育制度において位置付けられた教育施設の新規指定等について（通知）",
+      "docNumber": "8文科高第464号",
+      "issuedDate": "2026-11-09",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、都道府県教育委員会教育長、国公私立大学長、大学入試センター理事長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "入学者選抜",
+        "高校教育"
+      ],
+      "summary": "大学入学資格が認められる指定外国人学校の一覧に、愛知県のトーカイ・バティカ・インターナショナル・スクールを追加した。対象は令和７年７月２日以降に当該課程を修了した者で、大学等に入学事務への反映を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1130-06.zip",
+      "attachments": [
+        {
+          "name": "高等学校相当として指定した外国人学校一覧",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/koutou/shikaku/07111314/003.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261110-higher-education-assistance",
+      "title": "高等教育の修学支援新制度の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-10",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課高等教育修学支援室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会修学支援担当課、都道府県私立学校主管課、附属学校を置く大学法人担当課、認定を受けた地方公共団体担当課、高等専門学校・関係機関の担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "修学支援",
+        "学校教育"
+      ],
+      "summary": "高等教育の修学支援制度の広報資料を、令和８年度から電子媒体で配布する方針を示した。教育委員会等に、中高生と保護者へ学校の連絡ツールや１人１台端末を通じて届けるよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1118-05.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261111-kindergarten-facility-grant",
+      "title": "私立学校施設整備費補助金（私立幼稚園施設整備費）に係る令和８年度事業の三次募集について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-11",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立幼稚園施設整備費担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "幼児教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立幼稚園施設整備費補助金の三次募集について、都道府県に事業計画の取りまとめと提出を依頼した。補助の内定前に契約や着工をした事業は対象外とした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1116-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。発出文書は公開ZIP内の「02_国通知.zip」に収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8kyosangaku18",
+      "title": "ハンセン病問題に関する教育の更なる推進について（通知）",
+      "docNumber": "8教参学第18号・健生難発1106第1号・法務省権啓第122号",
+      "issuedDate": "2026-11-11",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局・高等教育局／厚生労働省健康・生活衛生局／法務省人権擁護局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課長、都道府県私立学校・専修学校等主管課長、大学を設置する地方公共団体、大学法人、関係機関等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "人権教育",
+        "学校教育",
+        "社会教育"
+      ],
+      "summary": "学校や社会教育施設に、ハンセン病に関わる偏見・差別の解消に向けた教育の推進を求めた。教材、校内研修用の資料、出張講座等を示し、教育委員会等には学校などへの周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20261111-mxt_kyousei01-000038287-01.pdf",
+      "attachments": [
+        {
+          "name": "通知の掲載ページ・別添一覧",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/jinken/sankosiryo/1322245_004_00002.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "文部科学省・厚生労働省・法務省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261112-child-development-cooperation",
+      "title": "障害のあるこども等に対する切れ目のない支援の実現に向けた保育所等と児童発達支援との連携について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-12",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課・特別支援教育課／こども家庭庁成育局・支援局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市・中核市・児童相談所設置市の保育・障害児支援主管課、認定こども園主管課、都道府県・指定都市・中核市教育委員会、都道府県私立学校主管課、国立大学法人担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "幼児教育",
+        "特別支援教育",
+        "障害福祉"
+      ],
+      "summary": "保育所等と児童発達支援事業所等の情報共有や支援方針の調整を進めるよう求めた。療育支援加算・関係機関連携加算の取扱いと、第４期障害児福祉計画における協議の場への協力を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1126-2.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。文部科学省とこども家庭庁の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20261125-tax-education",
+      "title": "第18回租税教育推進関係省庁等協議会総会における合意確認事項について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課・初等中等教育局教育課程課・高等教育局大学振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校主管課、大学・高等専門学校、厚生労働省関係課、認定を受けた地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育委員会",
+        "地方税"
+      ],
+      "summary": "租税教育の充実に関する基本方針の合意事項を示した。教育委員会等に、地域の租税教育推進協議会などとの連携や、学校・教員研修施設・域内市町村教育委員会への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/181/1130-07.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
