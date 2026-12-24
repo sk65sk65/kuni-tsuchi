@@ -48971,6 +48971,295 @@
       "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260821-kumamoto-health-training",
+      "title": "令和８年熊本地震の発生に伴う医療関係職種等の国家試験の受験資格並びに学校、養成所及び養成施設の運営等に係る取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-21",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・高等教育局／厚生労働省医政局・健康・生活衛生局・社会・援護局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県の私立学校・衛生医務・養成施設担当部局、国公私立大学、地方厚生（支）局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "教育委員会",
+        "医療",
+        "資格",
+        "消防・防災"
+      ],
+      "summary": "熊本地震の影響を受けた医療・福祉職の養成校等について、必要な学修を終えた学生の国家試験受験資格、補講や代替実習、実習施設変更の承認申請などの取扱いを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0915-04.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。文部科学省と厚生労働省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260827-flexible-curriculum-school",
+      "title": "令和９年度教育課程柔軟化サキドリ研究校事業の申請受付について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-27",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校事務主管課、国公立大学法人附属学校担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育委員会"
+      ],
+      "summary": "柔軟な教育課程を先行実施する研究校の追加募集を開始した。既指定校についても新たな特例の範囲を示し、教育委員会等に指定申請書の取りまとめと提出を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0903-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mhlw-20260828-welfare-consumer-incident",
+      "title": "社会福祉施設等の利用に係る消費者事故等の通知について（再周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局福祉基盤課・障害保健福祉部企画課・老健局総務課／消費者庁・こども家庭庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・政令指定都市の消費者行政担当課長、都道府県・政令指定都市・中核市の社会福祉施設担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "社会福祉",
+        "事故防止",
+        "児童福祉"
+      ],
+      "summary": "一部の通知先の変更を踏まえ、社会福祉施設等で生じた消費者事故等について、施設の種類に応じた報告先・様式を示した。都道府県に域内市町村への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0915-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。厚生労働省・消費者庁・こども家庭庁の共同発出。原文はZIP内の別添１。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260828-private-school-relationship-guideline",
+      "title": "「学校と保護者・地域住民等とのより良い関係構築のためのガイドライン」について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-28",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局私学部私学行政課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "文部科学大臣所轄学校法人担当課、大学を設置する学校設置会社担当課、都道府県私立学校主管部課、認定を受けた地方公共団体の学校設置会社担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教職員"
+      ],
+      "summary": "カスタマーハラスメント対策に関する雇用管理上の措置を学校法人等に周知し、学校向けガイドラインや保護者・地域住民向け資料の活用を求めた。都道府県等には所轄の学校法人等への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0902-07.zip",
+      "attachments": [
+        {
+          "name": "ガイドライン等の掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/hatarakikata/mext_00013.html",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260831-school-land-appropriate-area",
+      "title": "学校施設の減額譲渡又は減額貸付け若しくは無償貸付けに係る適正規模の算定について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-08-31",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部施設企画課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会施設主管課、都道府県私立学校施設担当課、公私立大学・高等専門学校の施設担当部課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設"
+      ],
+      "summary": "学校施設用の国有地の減額貸付け等について、財務省から提供された適正規模の算定に関する事務連絡を伝達した。対象の学校設置者に次期貸付料等の相談への対応を求め、都道府県教育委員会には域内市区町村への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0902-09.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8kyoseisui58",
+      "title": "学校教育法第１条に規定する学校以外の教育施設による同条に掲げる学校の名称の使用について（通知）",
+      "docNumber": "8教生推第58号",
+      "issuedDate": "2026-09-04",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課・初等中等教育局幼児教育課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県教育委員会各種学校主管課長、都道府県各種学校主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "各種学校",
+        "幼児教育",
+        "指導監査"
+      ],
+      "summary": "学校教育法が定める学校名称の使用制限について、都道府県等に所管の各種学校への周知を求めた。不適切な使用を把握した場合は事実関係を確認し、必要に応じて指導や助言を行うよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0911-09.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260904-ssh-coordinator",
+      "title": "令和９年度スーパーサイエンスハイスクール管理機関におけるコーディネーター活用に関する実施希望について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-04",
+      "ministry": "文部科学省",
+      "bureau": "科学技術・学術政策局人材政策課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "関係都道府県・指定都市教育委員会指導事務主管課、関係都道府県私立学校事務主管課、附属高校等を置く関係国公立大学附属学校事務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "学校教育",
+        "補助金"
+      ],
+      "summary": "SSHの指定校を支援するコーディネーターの配置について、管理機関に希望書類の提出を求めた。都道府県・指定都市教育委員会には関係市区町村教育委員会への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/66660/20260929_2.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。原文はZIP内の資料１。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260918-young-carer-plan",
+      "title": "ヤングケアラーの支援に向けた福祉・介護・医療・就労・教育の連携プロジェクトチームによる「ヤングケアラー支援プラン（令和８年７月23日版）」のとりまとめ報告について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課・高等教育局学生支援課・総合教育政策局生涯学習推進課・地域学習推進課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管・社会教育担当課、都道府県の私立学校・専修学校主管課、地方公共団体・大学法人・関係機関の担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "児童福祉",
+        "学校教育",
+        "社会教育"
+      ],
+      "summary": "福祉・介護・医療・就労・教育の５分野で令和８～10年度に進めるヤングケアラー支援の方針を伝え、教育委員会等に学校と域内市区町村教育委員会への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0925-03.zip",
+      "attachments": [
+        {
+          "name": "関係省庁の会議資料",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/policies/young-carer/support-project/02",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260918-japanese-test-alternatives",
+      "title": "日本語能力試験N２及び「日本語教育の参照枠」におけるA２相当の日本語能力を判定することができる各種試験活用の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-09-18",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課専修学校教育振興室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・都道府県教育委員会専修学校主管課、専修学校を置く国立大学法人担当課、厚生労働省関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "日本語教育",
+        "専修学校",
+        "各種学校"
+      ],
+      "summary": "日本語能力試験の申込受付が早期に終了したことを受け、N２や参照枠のA２相当を判定できる他の試験を紹介した。都道府県等に、専修学校・各種学校で学生への活用案内を検討するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0925-05.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8kogakuen21",
+      "title": "学生・生徒に対するセクシュアルハラスメントの対応について（周知）",
+      "docNumber": "8高学援第21号",
+      "issuedDate": "2026-09-28",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課・総合教育政策局生涯学習推進課・初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会進路指導主管課長、都道府県私立学校・専修学校主管課長、大学・高等専門学校等の担当課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "生徒指導",
+        "雇用"
+      ],
+      "summary": "就職活動中の学生・生徒へのハラスメント対策に関する法改正を受け、学校に周知資料の活用、注意喚起、相談対応を求めた。教育委員会等には学校や関係する市町村教育委員会への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/101/822/0929-08.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
