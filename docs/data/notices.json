@@ -49619,6 +49619,228 @@
       "memo": "岩手県の公開ZIPに文部科学省の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260630-school-lunch-survey",
+      "title": "令和８年度学校給食実施状況等調査について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-30",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県私立学校主管課、附属学校を置く国立大学法人事務局、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校給食",
+        "統計調査"
+      ],
+      "summary": "調査周期・項目の見直しを踏まえ、令和８年度は簡易調査を行うことを示した。都道府県等に、所管校の学校給食実施状況の回答を取りまとめるよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/100/277/0703-13.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260701-alcohol-community-coordination",
+      "title": "アルコール健康障害対策における各地域の包括的な連携協力体制の推進について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-01",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課・初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校保健・指導事務主管課、都道府県私立学校主管部課、国公立大学法人担当課、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校保健",
+        "児童福祉",
+        "教育相談"
+      ],
+      "summary": "教育委員会等に地域の連携体制への参画を求めた。学校と地域の関係機関が協力し、家庭でのケア負担などを抱える児童生徒を早期に把握して支援につなぐよう依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/65881/20260701_3.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260702-private-high-school-operating-grant",
+      "title": "令和８年度私立大学等経常費補助金（私立高等学校等経常費補助）のうち交付要綱第２条（１）に係る事業計画等の提出について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-02",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局高等学校振興課産業教育振興室",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立学校産業教育関係国庫補助金担当者",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "補助金"
+      ],
+      "summary": "私立高校等の特定教育方法支援事業について、都道府県に学校法人の事業計画と基礎資料の提出を求めた。交付要綱にいう長期の宿泊の目安や、他の補助との重複を避ける取扱いを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/100/277/0708-02.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。発出文書は公開ZIP内の「02_国通知.zip」に収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260703-vocational-admissions",
+      "title": "令和９年度専門学校入学者選抜について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-07-03",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課専修学校教育振興室",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・都道府県教育委員会の専修学校主管課、専修学校を置く国立大学法人担当課、厚生労働省関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "専修学校",
+        "入学者選抜"
+      ],
+      "summary": "大学等の入学者選抜実施要項も参考に、志願者の進学機会や安心して受験できる環境に配慮して、令和９年度の専門学校入学者選抜を準備するよう求めた。都道府県等に所管校への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/100/277/0714-07.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8koshisan8",
+      "title": "「大学の資産運用の促進・高度化に向けたガイドブック」の策定及び学校法人会計における有価証券の時価情報等に関する情報提供の充実について（通知）",
+      "docNumber": "8高私参第8号",
+      "issuedDate": "2026-07-22",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局私学部",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "文部科学大臣所轄学校法人理事長、都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "会計"
+      ],
+      "summary": "学校法人会計について、令和８年度決算から有価証券の時価情報を記載する明細を細分化し、事業報告書の記載例を見直すと通知した。都道府県知事に所轄法人への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20260722-mxt_sigsanji-000038973_1.pdf",
+      "attachments": [
+        {
+          "name": "大学の資産運用に関するガイドブック",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/b_menu/shingi/chousa/koutou/134/0006.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "通知は文部科学省発出。ガイドブックは文部科学省と経済産業省の共同策定。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkasho1055",
+      "title": "高等学校の定時制教育及び通信教育振興法の一部を改正する法律の公布について（通知）",
+      "docNumber": "8文科初第1055号",
+      "issuedDate": "2026-07-23",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、高校を設置する学校設置会社を所管する認定地方公共団体の長",
+      "revisionType": "法律改正",
+      "effectiveDate": "2027-01-23",
+      "fields": [
+        "高校教育",
+        "指導監査"
+      ],
+      "summary": "定時制・通信制高校の教育の質を確保するための法改正を通知した。国・自治体・設置者の責務や、通信教育の適正な運営に関する国の基本指針、自治体間の連携などを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/65881/20260724_3.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。改正法の原則施行日を記録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkashi351",
+      "title": "令和８年熊本地震における避難所としての普通教室等の活用について（通知）",
+      "docNumber": "8文科施第351号",
+      "issuedDate": "2026-07-29",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部・総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "関係都道府県・指定都市教育委員会教育長、関係都道府県知事、関係大学法人・地方公共団体・学校法人等の長、厚生労働省関係局長等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "学校安全",
+        "消防・防災"
+      ],
+      "summary": "熊本地震で学校施設を避難所として利用する際、暑さへの対策として、空調設備のある普通教室等の活用を検討するよう教育委員会等に求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/100/277/0731-06.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkashi353",
+      "title": "令和８年熊本地震における被災地域の児童生徒等の安全確保及び就学機会の確保等について（通知）",
+      "docNumber": "8文科施第353号",
+      "issuedDate": "2026-07-29",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部・総合教育政策局・初等中等教育局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、大学法人・学校法人等の長、認定を受けた地方公共団体の長、厚生労働省関係局長等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校安全",
+        "就学支援",
+        "消防・防災"
+      ],
+      "summary": "熊本地震の被災地域で、児童生徒の安全確保と就学機会の確保に必要な事務上の留意点を示した。教育委員会等に、被災した児童生徒の受入れなどについて関係校への周知と適切な対応を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/100/277/0731-05.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
