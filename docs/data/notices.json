@@ -50647,6 +50647,275 @@
       ],
       "summary": "石油製品等の供給に関する経済産業省の相談窓口を案内し、学校等の業務運営に支障が生じた場合には文部科学省にも情報を寄せるよう求める。",
       "url": "https://www.mext.go.jp/content/20260604-mxt_tokubetu02-000007449_19.pdf#page=2"
+    },
+    {
+      "id": "mext-20260420-former-surname",
+      "title": "学校教育法等に基づく手続及び同法等に基づき作成する書類等における旧氏の使用について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-20",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局政策課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会総務担当課、都道府県私立学校主管課、大学を設置する自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校事務"
+      ],
+      "summary": "学校教育法とその施行令・施行規則に基づく手続や書類で旧氏を使用できることを示し、教育委員会等に関係機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0424-06.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260414-foster-care-enrollment",
+      "title": "児童養護施設等に入所する未成年者の高等学校等への入学手続等における配慮について（再周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-14",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・総合教育政策局・厚生労働省社会・援護局・こども家庭庁支援局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市の児童福祉主管部局長と教育委員会教育長、都道府県私立学校主管部課長、児童相談所設置市の児童福祉主管部局長等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援"
+      ],
+      "summary": "児童養護施設等の入所者がやむを得ない事情で親権者の同意や記名を得られない場合、高校等の入学手続で学ぶ機会を確保できるよう柔軟な取扱いを改めて求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0423-01.zip",
+      "attachments": [
+        {
+          "name": "令和４年10月14日付けの通知",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kaikaku/20221019-mxt_kouhou02-1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "文部科学省・厚生労働省・こども家庭庁の共同発出。岩手県の再掲ZIPに収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260403-student-support-guide",
+      "title": "「大学等への修学支援の措置に係る学修意欲等の確認の手引き（高等学校等向け）」の改訂について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-03",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課高等教育修学支援室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校事務担当課、高等専門学校を設置する自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援"
+      ],
+      "summary": "高等教育の修学支援新制度で進学前に申請する予約採用について、高校等が学修意欲を確認する趣旨や方法を整理した改訂版の手引きを周知した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0413-03.zip",
+      "attachments": [
+        {
+          "name": "学修意欲等の確認の手引き（高等学校等向け）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/1417213_01_1.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260406-school-health-materials",
+      "title": "「心の健康に係る参考資料」及び「歯科保健教育指導事例集」を活用した保健教育の推進について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-06",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校保健主管課、都道府県私立学校主管部課、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "心の健康に関する資料と歯科保健教育の指導事例集を示し、教育委員会等に学校の保健教育での活用と、所管校・管内教育委員会等への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0413-04.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260407-school-attendance",
+      "title": "不登校児童生徒の出席扱い・成績評価に関する制度の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-07",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校主管課、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "不登校支援"
+      ],
+      "summary": "学校外や自宅等で学ぶ不登校児童生徒の出席扱い・成績評価について、学校・教育委員会向けと保護者向けの資料を作成した。教育委員会等に制度の周知と学校での活用支援を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0413-08.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260408-school-lunch-incidents",
+      "title": "学校給食における食中毒発生時及び事故等発生時の対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-08",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県教育委員会学校給食主管課、都道府県私立学校主管課、附属学校を置く国公立大学法人事務局",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校給食"
+      ],
+      "summary": "学校給食で食中毒の疑い、異物混入、食物アレルギー事故や重大なヒヤリハットが生じた場合の対応と報告様式を示し、都道府県に関係機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0413-09.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260415-vocational-school-payments",
+      "title": "犯罪による収益の移転防止に関する法律施行規則の一部を改正する命令の施行に向けた専修学校に係る取扱い等について（依頼）",
+      "docNumber": "8教生推第13号",
+      "issuedDate": "2026-04-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・都道府県教育委員会の専修学校各種学校主管課長、専修学校を置く国立大学法人、厚生労働省関係課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "規則改正に伴う専修学校の専攻科の入学金等の振込事務について、都道府県等に所管の学校への周知を求めた。学校や課程の区分が確認できるよう、振込用紙の記載事項を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0423-02.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文（01）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260522-tobacco-prevention",
+      "title": "令和８年度「世界禁煙デー」及び「禁煙週間」の協力依頼について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-22",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、都道府県・指定都市・中核市の認定こども園主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "学校での喫煙防止教育と受動喫煙対策を一層進めるよう求め、教育委員会等に所管校や関係の施設への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260522_4.zip",
+      "attachments": [],
+      "memo": "宮城県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "soumu-20260325-withholding-notification",
+      "title": "令和９年１月以降の給与所得の源泉徴収票の提出方法の改正に係る周知について（依頼）",
+      "docNumber": "",
+      "issuedDate": "2026-03-25",
+      "ministry": "総務省",
+      "bureau": "自治税務局市町村税課・国税庁長官官房",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各文部科学大臣所轄学校法人担当課、各都道府県私立学校主管部課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-01-01",
+      "fields": [
+        "地方税",
+        "個人住民税"
+      ],
+      "summary": "2027年１月以降に提出する2026年分以後の給与所得について、必要事項を記載した給与支払報告書を市区町村に提出すれば、税務署への源泉徴収票の提出があったとみなす特例を周知した。eLTAXによる給与支払報告書の提出も案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0423-08.zip",
+      "attachments": [
+        {
+          "name": "国税庁 源泉徴収票のみなし提出の特例",
+          "type": "参考資料",
+          "url": "https://www.nta.go.jp/users/gensen/hotei/index/minashi.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "国税庁と総務省の共同発出。岩手県の再掲ZIPに原文（01、Word形式）を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
     }
   ]
 }

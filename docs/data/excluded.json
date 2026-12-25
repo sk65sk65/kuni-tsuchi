@@ -2210,6 +2210,24 @@
       "title": "新医薬品の再審査期間の延長について",
       "issuedDate": "2026-12-25",
       "reason": "個別の医薬品の再審査期間を延長する通知。"
+    },
+    {
+      "id": "textbook-association-20260407-samples",
+      "title": "高等学校用教科書の教科書見本の取扱いについて",
+      "issuedDate": "2026-04-07",
+      "reason": "一般社団法人教科書協会が発出した文書。"
+    },
+    {
+      "id": "iwate-20260423-displaced-school-survey",
+      "title": "原子力災害被災地域において被災した生徒等に係る調査について",
+      "issuedDate": "2026-04-23",
+      "reason": "調査依頼の発出元は岩手県。"
+    },
+    {
+      "id": "miyagi-police-20260526-helmet",
+      "title": "自転車利用者の乗車用ヘルメット着用促進について（御依頼）",
+      "issuedDate": "2026-05-26",
+      "reason": "宮城県警察本部が発出した文書。"
     }
   ]
 }
