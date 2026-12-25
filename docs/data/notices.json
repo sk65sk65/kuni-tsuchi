@@ -49841,6 +49841,246 @@
       "memo": "岩手県の公開ZIPに国の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-7bunkasho2111",
+      "title": "私立学校施設整備費補助金（私立幼稚園施設整備費）交付要綱の一部改正について（通知）",
+      "docNumber": "7文科初第2111号",
+      "issuedDate": "2026-04-07",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-07",
+      "fields": [
+        "幼児教育",
+        "学校施設",
+        "補助金"
+      ],
+      "summary": "私立幼稚園施設整備費補助金の交付要綱の一部改正を通知した。改正事項は令和８年４月７日以降に交付決定する事業から適用する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/099/503/0630-15.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。通知文と改正資料は公開ZIP内の文部科学省資料ZIPに収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkashi226",
+      "title": "夏季の省エネルギーの取組について（通知）",
+      "docNumber": "8文科施第226号",
+      "issuedDate": "2026-06-05",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、認定地方公共団体の長等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "学校教育"
+      ],
+      "summary": "各学校設置者に、適切な学習環境を確保しながら夏季の省エネルギーを進めるよう求めた。都道府県教育委員会等には所管校や域内市町村教育委員会への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/099/503/0609-05.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260605-private-school-sport-facilities",
+      "title": "私立学校体育施設に係る整備計画について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-05",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁参事官（地域振興担当）付",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立学校体育施設主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "補助金",
+        "スポーツ"
+      ],
+      "summary": "私立学校の水泳プールや武道場などの整備予定について、スポーツ庁が令和９年度予算要求に向け都道府県に調査票の提出を依頼した。計画がない場合も連絡するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/099/503/0610-02.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。スポーツ庁発出。公開ZIP内の「02_国通知.zip」に原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260605-audio-textbooks",
+      "title": "令和８年度使用教科書に対する音声教材の発行状況について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-05",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教科書課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県教育委員会教科用特定図書事務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "教科書",
+        "特別支援教育"
+      ],
+      "summary": "教科書の文字や図形の認識が難しい児童生徒向けの音声教材について、令和８年度の発行状況を通知した。都道府県教育委員会に域内市区町村や学校への周知を依頼し、学校段階によって製作団体が異なることを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/65308/20260615_3.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。原文は公開ZIP内の02番のPDF。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260610-blood-donation-education",
+      "title": "学校における献血への理解増進に向けた取組について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-10",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校保健担当課、都道府県私立学校主管部課、国公立大学法人事務局、認定地方公共団体の学校設置会社担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校保健",
+        "学校教育"
+      ],
+      "summary": "厚生労働省からの協力依頼を踏まえ、小中高校や特別支援学校などで、児童生徒の献血への理解を深める教育や啓発の取組を進めるよう教育委員会等に求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/099/503/0615-13.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8bunkasho783",
+      "title": "「高等学校等におけるメディアを利用して行う授業の実施に係る留意事項」の一部改正について（通知）",
+      "docNumber": "8文科初第783号",
+      "issuedDate": "2026-06-15",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、附属学校を置く国公立大学法人の長、認定地方公共団体の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "高校教育",
+        "教育ICT"
+      ],
+      "summary": "高校等の同時双方向型の遠隔授業について、特別の事情があり教育上の支障がない場合は、同時受講者が40人を超える学級編制を例外的に認めることを明記し、Ｑ＆Ａで具体例を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/a_menu/shotou/kaikaku/1422988_00004.htm",
+      "attachments": [],
+      "memo": "発出元の掲載ページに通知本文、新旧対照表、改正後の全文とＱ＆Ａを収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260618-school-emergency-shelter",
+      "title": "緊急事態を想定した避難施設（シェルター）の確保に関する基本方針を踏まえた緊急一時避難施設の充実について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課・高等教育局私学部私学助成課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県私立学校担当課、文部科学大臣所轄学校法人施設担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "消防・防災"
+      ],
+      "summary": "政府の緊急一時避難施設に関する基本方針を周知した。学校法人が施設整備や避難施設の指定を検討する際に、利用者の安全確保や防災拠点としての機能強化を考慮するよう促した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/65308/20260618_8.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。内閣官房の通知を受けた文部科学省の周知。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-8sucho731",
+      "title": "夏山登山の事故防止について（通知）",
+      "docNumber": "8ス庁第731号",
+      "issuedDate": "2026-06-23",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、指定都市市長、都道府県・指定都市教育委員会教育長、大学・高等専門学校の長、認定地方公共団体の長、関係団体",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "スポーツ",
+        "学校安全",
+        "事故防止"
+      ],
+      "summary": "夏山登山での事故防止について、自治体や学校等に、天候や登山者の力量に応じた計画・装備、火山やクマに関する最新情報の確認など、安全管理の徹底を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/sports/b_menu/hakusho/nc/1419028_00017.htm",
+      "attachments": [],
+      "memo": "スポーツ庁発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260629-youth-protection-month",
+      "title": "令和８年度「青少年の被害・非行防止全国強調月間」の実施について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-06-29",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課・初等中等教育局初等中等教育企画課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校主管部課、認定地方公共団体の学校設置会社担当課、大学法人・関係機関・青少年関係団体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "児童福祉",
+        "生徒指導",
+        "学校安全"
+      ],
+      "summary": "７月の青少年の被害・非行防止全国強調月間について、教育委員会等に青少年を取り巻く被害や問題行動への対応と関係機関との連携を求めた。インターネット利用に伴う被害の防止を重点とした。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/65308/20260629_1.zip",
+      "attachments": [],
+      "memo": "宮城県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
