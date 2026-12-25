@@ -51576,34 +51576,6 @@
       "addedDate": "2026-12-26"
     },
     {
-      "id": "mext-20260127-child-protection-gbiz",
-      "title": "こども性暴力防止法に基づく事務手続に必要となるＧビズＩＤの事前取得について（依頼）",
-      "docNumber": "こ支総第30号・デ国第64号",
-      "issuedDate": "2026-01-27",
-      "ministry": "文部科学省",
-      "bureau": "総合教育政策局政策課・こども家庭庁支援局・厚生労働省社会・援護局・デジタル庁",
-      "recipients": [
-        "都道府県",
-        "市区町村",
-        "教育委員会",
-        "国の機関・関係団体"
-      ],
-      "recipientsText": "都道府県こども政策担当部局長、都道府県以外の公立大学法人を設立する自治体の担当部局長",
-      "revisionType": "その他",
-      "effectiveDate": "",
-      "fields": [
-        "学校教育",
-        "児童福祉"
-      ],
-      "summary": "こども性暴力防止法の施行に向け、学校設置者等のシステム利用登録に必要なＧビズＩＤの事前取得を依頼した。自治体の所轄部署を通じた事業者情報の取りまとめの準備を求めた。",
-      "summaryBy": "ai",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-01.zip",
-      "attachments": [],
-      "memo": "こども家庭庁・文部科学省・厚生労働省・デジタル庁の共同発出。岩手県の再掲ZIPでは02-1。",
-      "addedBy": "manual",
-      "addedDate": "2026-12-26"
-    },
-    {
       "id": "mext-20260213-small-childcare-regulations",
       "title": "児童福祉法等の一部を改正する法律の一部の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令及び就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行規則の一部を改正する命令について",
       "issuedDate": "2026-02-13",
@@ -51821,6 +51793,226 @@
       "summary": "補助事業の採択に向けて、2026年度に予定する私立幼稚園の施設整備計画を都道府県に照会した。内定前に契約・着工した事業は補助対象外とする取扱いを示した。",
       "summaryBy": "ai",
       "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0217-01.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260119-vocational-disaster-recovery",
+      "title": "令和７年８月５日から９月２１日までの間の豪雨及び暴風雨による災害に係る私立専修学校等災害復旧事業の「文部科学省所管私立学校施設災害復旧費調査要領」等の準用について（通知）",
+      "docNumber": "7施参事第52号",
+      "issuedDate": "2026-01-19",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部参事官（施設防災担当）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "関係都道府県私立専修学校・各種学校主管課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "災害復旧"
+      ],
+      "summary": "2025年８～９月の豪雨・暴風雨の復旧事業に限り、私立専修学校と対象となる各種学校にも私立学校施設災害復旧費の調査要領等を準用する。都道府県に所轄校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0126-01.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260113-education-loan-stamp-tax",
+      "title": "公益法人、学校法人、地方公共団体等が行う教育資金貸付事業（奨学金等の特定の学資としての資金の貸付け）に係る消費貸借契約書の印紙税の非課税措置に係る申請等について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-13",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管部課、大学を設置する自治体、国公立大学法人、関係省庁等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "就学支援",
+        "学校事務"
+      ],
+      "summary": "自治体や学校法人等の教育資金貸付事業について、契約書の印紙税の非課税措置を受けるための確認申請を案内した。申請方法と必要書類を示し、関係機関への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0126-08.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260122-financial-lesson-plans",
+      "title": "金融経済教育推進機構（J-FLEC）にて作成した学習指導案等の活用について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-22",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人担当課、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "金融経済教育"
+      ],
+      "summary": "金融経済教育の授業で使える新しい学習指導案を案内した。教育委員会等に管内への周知を求め、学校には教材や講師派遣の活用を検討するよう促した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0126-10.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251225-phone-choice-filtering",
+      "title": "「チョイススクリーン」表示開始に伴うフィルタリングサービスへの影響に関する周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人担当課、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "情報モラル"
+      ],
+      "summary": "スマートフォンのブラウザ等の選択画面の導入後も、児童生徒と保護者がフィルタリングを適切に利用できるよう、教育委員会等に関係資料の周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0113-04.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251226-student-resident-registration-voting",
+      "title": "住民票の異動及び投票方法に関する周知啓発について（依頼）",
+      "docNumber": "7文科教第1448号",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、都道府県・指定都市教育委員会教育長、関係大学長、構造改革特区認定自治体、厚生労働省関係局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "主権者教育"
+      ],
+      "summary": "進学・就職などで転居する生徒や学生に、住民票の異動や不在者投票の方法を周知するよう求めた。教育委員会等に案内資料や各地の取組事例を提供した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0113-06.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251226-child-protection-enforcement",
+      "title": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行期日を定める政令」等の公布について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局政策課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管部課、関係学校法人、構造改革特区認定自治体、大学法人等",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-12-25",
+      "fields": [
+        "学校教育",
+        "児童福祉"
+      ],
+      "summary": "こども性暴力防止法の施行日を2026年12月25日と定める政令と関連する政令・府省令等の公布を周知した。教育委員会等に、所管の学校などへの周知と施行に向けた対応を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0107-02.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251226-kindergarten-class-proposal",
+      "title": "幼稚園設置基準における学級編成の見直しについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-26",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県教育委員会、都道府県私立学校主管課、附属幼稚園を置く国立大学法人担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "幼児教育",
+        "学校施設"
+      ],
+      "summary": "幼稚園の１学級の人数基準を原則35人以下から30人以下に引き下げる改正案について、意見募集の開始を知らせた。経過措置案と改正に向けた予定も案内した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0107-03.zip",
+      "attachments": [],
+      "memo": "意見募集時の事務連絡。公布通知は2026年２月20日付け7文科初第2162号。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260114-school-lunch-week",
+      "title": "全国学校給食週間の実施について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-01-14",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人担当課、構造改革特区認定自治体等の学校給食主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校給食"
+      ],
+      "summary": "学校給食週間に合わせ、学校給食への理解を深める取組を地域の実情に応じて行うよう求めた。教育委員会等に所管校や域内市区町村教育委員会への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/093/665/0126-06.zip",
       "attachments": [],
       "memo": "岩手県の再掲ZIPに国の原文を収録。",
       "addedBy": "manual",
