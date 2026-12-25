@@ -50916,6 +50916,125 @@
       "memo": "国税庁と総務省の共同発出。岩手県の再掲ZIPに原文（01、Word形式）を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260424-education-data-v4",
+      "title": "教育データの利活用に係る留意事項（第４版）の公表並びに教育現場におけるセキュリティ及びデータ利活用に係る留意点に関する説明会等の開催について（事務連絡）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-24",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局参事官（デジタル学習基盤担当）付教育DX推進室",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会担当課、都道府県私立学校主管部課、国公立大学法人担当課、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育DX"
+      ],
+      "summary": "教育データを取り扱う際の個人情報保護に関する留意事項とQ&Aを第４版に改訂した。公立・国立・私立学校向けの資料を公表し、教育委員会等に周知した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0427-07.zip",
+      "attachments": [
+        {
+          "name": "文部科学省 教育データの利活用に係る留意事項",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/other/data_00007.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の再掲ZIPには、教育データ利活用のステップ2.0・相互運用標準モデルv6.00の公表を知らせる2026年４月９日付け事務連絡も収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mhlw-20260519-drug-prevention",
+      "title": "各種運動・月間等における薬物乱用防止に係る広報啓発活動の充実強化について（依頼）",
+      "docNumber": "医薬監麻発0519第1号・警察庁丁人少発第512号・警察庁丁組二発第186号・消政策第213号・こ成安第95号・法務省秘総第35号・財関第558号・8教健食第10号",
+      "issuedDate": "2026-05-19",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局・文部科学省総合教育政策局ほか",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市の衛生、青少年行政、消費者行政の主管部局、教育委員会学校保健主管課、都道府県私立学校主管部課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "薬事・医薬品",
+        "学校保健"
+      ],
+      "summary": "薬物乱用を防ぐため、自治体の衛生・教育等の部局に連携を求め、年間の啓発活動での資料の活用や、青少年・保護者等への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.kumamoto.jp/uploaded/attachment/311748.pdf",
+      "attachments": [],
+      "memo": "厚生労働省、警察庁、消費者庁、こども家庭庁、法務省、財務省、文部科学省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260515-food-education-month",
+      "title": "令和８年度「食育月間」における食育の推進について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-15",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校給食・食育主管課長、都道府県私立学校主管課長、附属学校を置く国公立大学法人事務局、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校給食"
+      ],
+      "summary": "農林水産省の食育月間実施要綱を踏まえ、学校や地域での取組の推進を依頼した。都道府県教育委員会に管内市区町村への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260515_2.zip",
+      "attachments": [],
+      "memo": "宮城県の再掲ZIPに文部科学省の事務連絡と農林水産省の実施要綱を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260514-gambling-harm-prevention",
+      "title": "ギャンブル等依存症に関する啓発用資料の活用等について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-14",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市生涯学習・社会教育主管課、都道府県と教育委員会の専修学校主管課、大学・短期大学・高等専門学校の学生支援担当課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "社会教育",
+        "消費者教育"
+      ],
+      "summary": "自治体や教育機関に、依存症の予防や消費者教育に啓発資料を活用するよう依頼した。都道府県・指定都市の担当課に、管内市町村等への周知を求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260514_2.zip",
+      "attachments": [],
+      "memo": "宮城県の再掲ZIPに文部科学省の事務連絡を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
     }
   ]
 }
