@@ -52017,6 +52017,149 @@
       "memo": "岩手県の再掲ZIPに国の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251215-private-disaster-criteria",
+      "title": "「文部科学省所管私立学校施設災害復旧費調査に関する申合せ事項」の一部改正について（通知）",
+      "docNumber": "7施参事第39号",
+      "issuedDate": "2025-12-15",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部参事官（施設防災担当）",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "文部科学大臣所轄学校法人事務局、都道府県私立学校主管部課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2025-12-15",
+      "fields": [
+        "学校施設",
+        "災害復旧"
+      ],
+      "summary": "私立学校施設の災害復旧費調査に関する申合せ事項を改正した。改正は2025年12月15日施行、同年12月３日から適用され、都道府県に所轄校への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/092/461/1225-01.zip",
+      "attachments": [
+        {
+          "name": "改正後の申合せ事項",
+          "type": "改正後全文",
+          "url": "https://www.mext.go.jp/content/20260224-mxt_bousai-000017150_2.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251218-tax-literacy-agreement",
+      "title": "第17回租税教育推進関係省庁等協議会総会における合意確認事項について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-18",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課・初等中等教育局教育課程課・高等教育局大学振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県私立学校主管課、都道府県・指定都市教育委員会、大学・高等専門学校、関係省庁等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "租税教育"
+      ],
+      "summary": "協議会総会で確認した租税教育の基本方針を周知し、自治体や学校等に地域の関係機関と連携した租税教室などの取組を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/092/461/1225-08.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251218-distance-school-commuter-eligibility",
+      "title": "通信制高等学校の生徒が学習等支援施設に通所する場合に通学定期乗車券等を発売する要件等について（通知）",
+      "docNumber": "7初参高第34号",
+      "issuedDate": "2025-12-18",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局参事官（高等学校担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会高等学校事務担当課長、都道府県私立高等学校事務担当課長、構造改革特区認定自治体の学校事務担当課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "通信制高等学校"
+      ],
+      "summary": "2026年度以降、通信制高校の生徒が学習等支援施設へ通所する際の通学定期券等について、対象となる生徒と施設の要件を示した。教育委員会等に周知と適切な指導監督を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251218-mxt_koukou02-100002270_02.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251224-distance-school-commuter-procedure",
+      "title": "通信制高等学校の生徒が学習等支援施設に通所する場合の取扱いについて（通知）",
+      "docNumber": "7初参高第38号",
+      "issuedDate": "2025-12-24",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局参事官（高等学校担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会高等学校事務担当課長、都道府県私立高等学校事務担当課長、構造改革特区認定自治体の学校事務担当課長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "通信制高等学校"
+      ],
+      "summary": "通信制高校の学習等支援施設への通所に使う通学定期券等について、JRへの施設指定申請の手続を周知した。所轄庁に学校の申告書への押印に協力するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mext.go.jp/content/20251224-mxt_koukou02-100002270_02.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20251222-organ-transplant-school-pamphlet",
+      "title": "臓器移植に関する普及啓発のための中学生向けパンフレットについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2025-12-22",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会指導事務主管課、都道府県私立学校事務担当課、関係国公立大学法人附属学校事務担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "中学生向けの臓器移植の教材を厚生労働省から教育委員会や中学校等へ送付することを知らせた。自治体に管内の教育委員会や学校への周知を求め、学校に教育活動での活用を案内した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/092/461/1225-12.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
     }
   ]
 }
