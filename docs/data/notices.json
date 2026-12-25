@@ -51035,6 +51035,573 @@
       "memo": "宮城県の再掲ZIPに文部科学省の事務連絡を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260324-school-building-maintenance",
+      "title": "「学校施設の維持管理の徹底に向けて－子供たちを守るために－＜追補版＞」について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-24",
+      "ministry": "文部科学省",
+      "bureau": "大臣官房文教施設企画・防災部施設企画課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等の施設主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "学校安全"
+      ],
+      "summary": "学校施設の安全点検や修繕に関する手引きの追補版を周知した。新技術や官民連携を活用し、老朽化による事故の予防と避難所としての機能の維持を図るよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0331-05.zip",
+      "attachments": [
+        {
+          "name": "学校施設の維持管理の手引き（追補版）",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/content/20260324-mxt_shisetuki-000047215-01.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260324-casta-suspension",
+      "title": "帰国・外国人児童生徒等教育のための情報検索サイト「かすたねっと」の一時停止について（周知依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-24",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局国際教育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会"
+      ],
+      "recipientsText": "各都道府県・指定都市教育委員会外国人児童生徒等教育主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "外国人児童生徒支援"
+      ],
+      "summary": "教材検索サイト「かすたねっと」を2026年４月１日から一時停止する旨を知らせた。停止中に使える資料を案内し、教育委員会に所管校等への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0331-06.zip",
+      "attachments": [],
+      "memo": "2026年５月15日付けに再開通知。岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260306-vocational-graduate-entry",
+      "title": "大学院入学資格等に係る専修学校専門課程の指定に関する実施要項の改正について（通知）",
+      "docNumber": "7文科教第1860号",
+      "issuedDate": "2026-03-06",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事・教育委員会、国公私立大学長、大学入試センター理事長、厚生労働省関係局長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "学校教育法等の改正に伴い、大学院等への入学資格に係る専修学校の指定手続を改めた。従来の専門課程に加えて専攻科を指定するための手続を定めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0313-01.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260319-student-consumer-education",
+      "title": "新入学生及び成年となる生徒等に対する消費者問題等に関する周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-19",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等、大学等の関係機関",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "消費者教育"
+      ],
+      "summary": "進学や成年到達に伴う消費者トラブルを防ぐため、教育委員会等に学校での注意喚起資料の活用を求めた。大学等には新入生向けの説明やウェブサイトなどでの周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0331-02.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260323-overseas-textbook-supply",
+      "title": "令和８年度海外出国学齢児童生徒用教科書給与について（通知）",
+      "docNumber": "7文科教第2074号",
+      "issuedDate": "2026-03-23",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、都道府県・指定都市教育委員会教育長、附属の義務教育諸学校を置く国立大学法人の長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "教科書"
+      ],
+      "summary": "年度途中に出国する児童生徒に教科書を国内で給与する制度について、2026年度の要綱と事務の取扱いを示した。翌年度の小学校入学予定者のうち対象となる児童にも案内するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0331-10.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260312-international-student-orientation",
+      "title": "生活オリエンテーション動画の周知及び啓発について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-12",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局参事官（国際担当）・総合教育政策局生涯学習推進課",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "大学・高等専門学校を設置する自治体、都道府県・都道府県教育委員会の専修学校主管課、各大学等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "留学生支援"
+      ],
+      "summary": "外国人留学生向けの生活オリエンテーション動画を、大学や専修学校等を通じて周知するよう求めた。学校設置者等に出入国在留管理庁の動画・資料の活用を案内する。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0324-06.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260312-school-device-cost-survey",
+      "title": "高等学校における学習者用端末の保護者負担等実態調査の実施について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-12",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局私学部私学助成課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県私立学校主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "教育DX"
+      ],
+      "summary": "高校の学習者用端末に関する保護者の費用負担や、貸与・購入補助の状況を把握する調査を実施する。都道府県に、所轄の私立高校等への調査の周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0313-03.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mhlw-20260303-hearing-awareness",
+      "title": "難聴に関する普及啓発の一層の推進について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-03",
+      "ministry": "厚生労働省",
+      "bureau": "社会・援護局・健康・生活衛生局・医薬局・労働基準局・老健局ほか",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県の障害福祉・衛生・介護保険・障害児支援・母子保健部局、都道府県・指定都市教育委員会特別支援教育主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "障害福祉",
+        "特別支援教育"
+      ],
+      "summary": "難聴の予防と早期発見・支援につなげるため、自治体の保健・医療・福祉・教育部局等が連携した普及啓発を求めた。関係府省庁・団体の情報を案内し、市町村等への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0310-08.zip",
+      "attachments": [],
+      "memo": "厚生労働省、こども家庭庁、文部科学省、内閣府の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260220-kindergarten-class-size",
+      "title": "幼稚園設置基準の一部を改正する省令の公布について（通知）",
+      "docNumber": "7文科初第2162号",
+      "issuedDate": "2026-02-20",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県教育委員会、都道府県私立学校主管課、附属幼稚園を置く国立大学法人担当課",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "幼児教育",
+        "学校施設"
+      ],
+      "summary": "幼稚園の１学級の人数の基準を原則35人以下から30人以下に引き下げた。2026年４月１日施行で、2032年３月31日まで従前の基準を用いることができる経過措置を設けた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-06.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260302-preschool-education-standards",
+      "title": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行規則等の一部を改正する命令等の公布について（通知）",
+      "docNumber": "こ成基第28号・7文科初第2375号",
+      "issuedDate": "2026-03-02",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・こども家庭庁成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、指定都市・中核市の市長、関係教育委員会、附属幼稚園等を置く国立大学法人の長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "幼児教育",
+        "認定こども園"
+      ],
+      "summary": "認定こども園の主務保育教諭等に関する規定を整備し、満３歳以上の学級編制の基準を原則35人以下から30人以下に引き下げた。学級編制は2032年３月31日まで従前の基準を使える。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000094393_00/03-2_20260302_notification.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁と文部科学省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260316-childcare-staff-standards",
+      "title": "児童福祉施設の設備及び運営に関する基準等の一部を改正する内閣府令等について",
+      "docNumber": "こ成保第220号・7文科初第2580号",
+      "issuedDate": "2026-03-16",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・こども家庭庁成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、指定都市・中核市・児童相談所設置市の市長、関係教育委員会、関係国立大学法人の長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "児童福祉",
+        "認定こども園"
+      ],
+      "summary": "保育所や認定こども園等で理学療法士などの専門職を活用するための配置基準を整備した。３歳児の職員配置の改善に関する経過措置の終了時期も定めた。",
+      "summaryBy": "ai",
+      "url": "https://www.city.yokosuka.kanagawa.jp/2645/kunitoutuuchi/documents/jidoufukushishisetusetsubiunneikijunn_kaisei_naikakufurei.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁と文部科学省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260225-graduate-recruitment",
+      "title": "令和９年３月新規中学校・高等学校等卒業者の就職に係る推薦及び選考開始期日等並びに文書募集開始時期等について（通知）",
+      "docNumber": "7文科初第2279号・職発0225第15号・開発0225第26号",
+      "issuedDate": "2026-02-25",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・厚生労働省職業安定局・人材開発統括官",
+      "recipients": [
+        "都道府県",
+        "教育委員会"
+      ],
+      "recipientsText": "都道府県教育委員会教育長、都道府県知事",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就職支援"
+      ],
+      "summary": "2027年３月卒業予定の中学生・高校生等について、求人、推薦、選考を始める時期と手続を示した。教育委員会等に日程の遵守と公正な選考への協力を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/11805001/001662285.pdf",
+      "attachments": [],
+      "memo": "文部科学省と厚生労働省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260422-distance-highschool-site",
+      "title": "通信制高等学校の情報発信サイト「分かる・見つかる通信制高等学校」の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-22",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局高等学校振興課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "通信制高等学校"
+      ],
+      "summary": "通信制高校の制度や各校・サテライト施設を調べられる新しいサイトを案内した。教育委員会等に、進路指導などで使えるよう管内の学校や市町村教育委員会への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0427-04.zip",
+      "attachments": [
+        {
+          "name": "通信制高等学校情報発信サイト",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/tsushinseikoukou",
+          "inMain": false
+        }
+      ],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260422-dental-health-week",
+      "title": "「令和８年度 歯と口の健康週間」の実施について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-04-22",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局健康教育・食育課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等の学校保健主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校保健"
+      ],
+      "summary": "教育委員会等に、歯と口の健康週間を機に指導資料を活用し、学校での歯科保健指導を充実するよう求めた。家庭との連携と管内への周知も依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/097/702/0427-02.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260520-northern-territories-education",
+      "title": "北方領土問題に関する教育・学習に係る取組の周知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-20",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局教育課程課・児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育"
+      ],
+      "summary": "北方領土問題の授業や学習に使える教材・動画や、関係機関の事業を案内した。教育委員会等に所管校や管内市町村の教育委員会への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.miyagi.jp/documents/64847/20260520_3.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260326-overseas-teacher-nomination",
+      "title": "令和９年度及び１０年度在外教育施設派遣教師の推薦について（依頼）",
+      "docNumber": "7文科教第2138号",
+      "issuedDate": "2026-03-26",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "附属の義務教育諸学校を置く国立大学法人の長、都道府県知事",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "在外教育"
+      ],
+      "summary": "2027・2028年度の在外教育施設への派遣教師について、都道府県と国立大学法人に候補者の推薦を求めた。推薦に当たっての要件と手続を示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0331-01.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260225-women-advancement-schools",
+      "title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律の一部の施行（女性活躍推進法関係）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-02-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "大学を設置する自治体、構造改革特区認定自治体、都道府県の私立学校・専修学校主管課、大学法人等",
+      "revisionType": "法律改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "学校教育",
+        "雇用・労働"
+      ],
+      "summary": "女性活躍推進法の改正により事業主の情報公表項目が拡大することを受け、学校法人等への周知と対応を求めた。主な改正の施行日は2026年４月１日。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-07.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260225-abduction-awareness",
+      "title": "北朝鮮当局による日本人拉致問題に関する若年者向けの取組促進等について（依頼）",
+      "docNumber": "閣副第187号・7文科初第2338号",
+      "issuedDate": "2026-02-25",
+      "ministry": "文部科学省",
+      "bureau": "文部科学大臣・拉致問題担当大臣",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会教育長、都道府県知事、附属学校を置く国公立大学法人の長、構造改革特区認定自治体の長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育"
+      ],
+      "summary": "若い世代の理解を深めるため、学校の人権教育で、学年に応じた映像等を活用するよう協力を求めた。教育委員会や学校等への周知を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-09.zip",
+      "attachments": [],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260302-vocational-titles-notice",
+      "title": "修了者が専門士及び高度専門士と称することができる専修学校専門課程の公示について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-03-02",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局生涯学習推進課専修学校教育振興室",
+      "recipients": [
+        "都道府県",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・都道府県教育委員会の専修学校主管課、専修学校を置く国立大学法人、厚生労働省関係課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "専修学校"
+      ],
+      "summary": "専門士・高度専門士の称号を付与できる専修学校の専門課程の公示を知らせた。都道府県等に、課程の名称変更や廃止等に伴う手続の有無を確認し、該当校へ通知を保管するよう周知することを求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-03.zip",
+      "attachments": [
+        {
+          "name": "専門士・高度専門士の称号が付与できる課程の認定等",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/a_menu/shougai/senshuu/1412546_00013.htm",
+          "inMain": false
+        }
+      ],
+      "memo": "自治体の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260127-child-protection-gbiz",
+      "title": "こども性暴力防止法に基づく事務手続に必要となるＧビズＩＤの事前取得について（依頼）",
+      "docNumber": "こ支総第30号・デ国第64号",
+      "issuedDate": "2026-01-27",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局政策課・こども家庭庁支援局・厚生労働省社会・援護局・デジタル庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県こども政策担当部局長、都道府県以外の公立大学法人を設立する自治体の担当部局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "児童福祉"
+      ],
+      "summary": "こども性暴力防止法の施行に向け、学校設置者等のシステム利用登録に必要なＧビズＩＤの事前取得を依頼した。自治体の所轄部署を通じた事業者情報の取りまとめの準備を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/106/0303-01.zip",
+      "attachments": [],
+      "memo": "こども家庭庁・文部科学省・厚生労働省・デジタル庁の共同発出。岩手県の再掲ZIPでは02-1。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
     }
   ]
 }
