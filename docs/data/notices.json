@@ -50081,6 +50081,115 @@
       "memo": "宮城県の公開ZIPに国の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260512-school-overseas-monitoring",
+      "title": "学校法人が実施する海外事業に関するモニタリング対象国の追加について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-12",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局私学部私学行政課",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県私立学校主管部課、文部科学大臣所轄学校法人担当課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "指導監査"
+      ],
+      "summary": "学校法人の海外事業に関するリスク管理のため、自己点検様式で特に注意を要する地域を追加した。都道府県等に新しい様式の使用に向けた周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/098/810/0515-10.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260518-sports-facility-incident",
+      "title": "スポーツ施設における安全確保及び消費者事故等の通知について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-18",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁参事官（地域振興担当）",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・指定都市スポーツ施設主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "スポーツ",
+        "事故防止",
+        "学校施設"
+      ],
+      "summary": "スポーツ施設の安全確保に関する参考資料を案内した。社会体育施設の一般利用中に生じた消費者事故等について、自治体が情報を得た際はスポーツ庁へ速やかに通知するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/098/810/0522-01.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。スポーツ庁発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260522-safety-education-second-call",
+      "title": "令和８年度「生命（いのち）の安全教育推進事業」（委託事業）の２次公募について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-22",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校・支援機関担当課、都道府県・指定都市・中核市の保育所・認定こども園担当課、大学法人等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校安全",
+        "児童福祉"
+      ],
+      "summary": "子どもを性暴力から守るための安全教育の委託事業について、２次公募の開始を伝え、教育委員会等に所管校や施設への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/098/810/0526-06.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
+    },
+    {
+      "id": "mext-20260525-community-disaster-education",
+      "title": "地域防災力の向上に資する「令和８年度コミュニティ防災教育推進事業」実施の周知について（依頼）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-05-25",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局男女共同参画共生社会学習・安全課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会学校安全主管課、都道府県の私立学校・専修学校主管課、国公立大学法人・高等専門学校担当課、認定地方公共団体担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "消防・防災",
+        "学校教育",
+        "社会教育"
+      ],
+      "summary": "学校や公民館が地域住民・自治体などと連携して防災教育を行うモデル地区の公募を知らせた。教育委員会等に関係機関への周知と、事業への参画の検討を依頼した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/098/810/0529-04.zip",
+      "attachments": [],
+      "memo": "岩手県の公開ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-24"
     }
   ]
 }
