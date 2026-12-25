@@ -51602,6 +51602,229 @@
       "memo": "こども家庭庁・文部科学省・厚生労働省・デジタル庁の共同発出。岩手県の再掲ZIPでは02-1。",
       "addedBy": "manual",
       "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260213-small-childcare-regulations",
+      "title": "児童福祉法等の一部を改正する法律の一部の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令及び就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行規則の一部を改正する命令について",
+      "issuedDate": "2026-02-13",
+      "docNumber": "こ成保第104号・7文科初第2253号",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局・こども家庭庁成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事、指定都市・中核市・児童相談所設置市の市長、関係教育委員会、関係国立大学法人の長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "児童福祉",
+        "認定こども園"
+      ],
+      "summary": "特区で行っていた小規模保育事業を廃止し、満３歳以上限定小規模保育事業を設けるための規定を整備した。認可に関わる利用定員の考え方などを示し、自治体に管内への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/da77d98d-fba0-40c0-895d-34b1bdbcb940/aec25c7c/20260213_policies_hoiku_Revised-Child-Welfare-Actr7_25.pdf",
+      "attachments": [],
+      "memo": "こども家庭庁と文部科学省の共同発出。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mhlw-001651194",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令の公布について（公布通知）",
+      "issuedDate": "2026-02-03",
+      "docNumber": "感発0203第1号",
+      "ministry": "厚生労働省",
+      "bureau": "健康・生活衛生局感染症対策部",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、保健所設置市長、特別区長",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-04-01",
+      "fields": [
+        "感染症",
+        "公衆衛生"
+      ],
+      "summary": "結核定期健康診断結果の通報・報告を月ごとから年度ごとに変更し、原則として翌年度の４月10日までに提出することとした。2026年４月１日施行。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001651194.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260213-jr-student-discount-form",
+      "title": "往復乗車券及び連続乗車券発売終了に伴う学校学生生徒旅客運賃割引証の様式変更について（通知）",
+      "issuedDate": "2026-02-13",
+      "docNumber": "事務連絡",
+      "ministry": "文部科学省",
+      "bureau": "高等教育局学生支援課・初等中等教育局・総合教育政策局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等、大学・高専・専修学校等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "学校事務"
+      ],
+      "summary": "JRの往復・連続乗車券の発売終了に伴う学校学生生徒旅客運賃割引証の様式変更を知らせた。教育委員会等に、学校の事務担当者や学生・生徒への周知を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0217-03.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPでは02-01。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260203-manabi-applications",
+      "title": "「学びの多様化学校」の設置及び令和９年度以降の「学びの多様化学校」の新規指定、変更又は廃止に係る申請手続等について",
+      "issuedDate": "2026-02-03",
+      "docNumber": "事務連絡",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局児童生徒課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・指定都市教育委員会、都道府県私立学校主管課、国公立大学法人、構造改革特区認定自治体等",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "不登校支援"
+      ],
+      "summary": "学びの多様化学校の2027年度の新規指定・変更・廃止の申請手続と、2028年度以降に開校を検討する設置者の登録を案内した。都道府県教育委員会には市町村への相談支援と調整を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0205-05.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260126-student-financial-support",
+      "title": "経済的理由により修学困難な学生等に対する支援策の周知等について（通知）",
+      "issuedDate": "2026-01-26",
+      "docNumber": "7文科高第1555号",
+      "ministry": "文部科学省",
+      "bureau": "総合教育政策局・高等教育局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県知事・教育委員会教育長、大学・短大・高専の長、厚生労働省関係局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校教育",
+        "就学支援"
+      ],
+      "summary": "経済事情で進学や修学を断念することがないよう、給付型奨学金などの支援策の周知を依頼した。都道府県や教育委員会に、学校と管内市町村への情報提供を求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0204-08.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260128-sports-safety-guide",
+      "title": "「運動・スポーツにおける安全対策の評価・改善のためのガイドライン」の周知及び活用について（依頼）",
+      "issuedDate": "2026-01-28",
+      "docNumber": "7ス庁第2001号",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "教育委員会",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県・市区町村の地方創生担当課、都道府県・指定都市教育委員会学校安全主管課、都道府県私立学校主管課等",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "スポーツ",
+        "学校安全"
+      ],
+      "summary": "運動・スポーツの安全対策を点検するための試行版ガイドラインを周知した。自治体や教育委員会に、実施者、指導者、施設管理者等の立場に応じた対策の評価と改善に活用するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0204-10.zip",
+      "attachments": [
+        {
+          "name": "スポーツ庁 ガイドライン掲載ページ",
+          "type": "参考資料",
+          "url": "https://www.mext.go.jp/sports/b_menu/shingi/042_index/index.html",
+          "inMain": false
+        }
+      ],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260225-private-sports-facilities",
+      "title": "令和８年度私立学校施設整備費補助金（学校体育諸施設補助）の事業計画の募集について（依頼）",
+      "issuedDate": "2026-02-25",
+      "docNumber": "7スポ参地第9号",
+      "ministry": "文部科学省",
+      "bureau": "スポーツ庁参事官（地域振興担当）",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立学校主管課長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "スポーツ"
+      ],
+      "summary": "私立学校の体育施設整備に係る補助事業の2026年度計画を募集した。都道府県に、事務処理方針に沿って補助対象事業を選び、計画書を提出するよう求めた。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.osaka.lg.jp/documents/9412/00-2_r8_kuni_tuuti_3194.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
+    },
+    {
+      "id": "mext-20260213-kindergarten-facility-initial",
+      "title": "私立学校施設整備費補助金（私立幼稚園施設整備費）に係る令和８年度事業の当初確認について（依頼）",
+      "issuedDate": "2026-02-13",
+      "docNumber": "事務連絡",
+      "ministry": "文部科学省",
+      "bureau": "初等中等教育局幼児教育課",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県私立幼稚園施設整備費担当課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "学校施設",
+        "幼児教育"
+      ],
+      "summary": "補助事業の採択に向けて、2026年度に予定する私立幼稚園の施設整備計画を都道府県に照会した。内定前に契約・着工した事業は補助対象外とする取扱いを示した。",
+      "summaryBy": "ai",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/622/0217-01.zip",
+      "attachments": [],
+      "memo": "岩手県の再掲ZIPに国の原文を収録。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-26"
     }
   ]
 }
