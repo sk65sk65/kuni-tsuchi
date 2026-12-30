@@ -42,7 +42,12 @@
     </div>
   </header>
   <main class="wrap">
-    <p class="date">最終更新日 <time datetime="2026-12-16">2026年12月16日</time>（日本時間）</p>
+    <p class="date">最終更新日 <time datetime="2026-12-30">2026年12月30日</time>（日本時間）</p>
+    <section id="current-status">
+      <h2>2026年12月30日時点の引き継ぎ状況</h2>
+      <p>2026年12月30日に、Codexの作業コピー（ユーザーのパソコン上）とGitHubの最新 <code>main</code>（最新コミット「岩手県の昨年12月再掲から通知5件を追加」）をファイル単位で照合しました。掲載データ1,647件・対象外450件をはじめ、一覧画面、収集スクリプト、ワークフロー、READMEは改行コードを除いて一致し、違いは <code>docs/data/notices.json</code> の <code>updated</code>（GitHubは <code>2026-12-07</code>）だけでした。これを <code>2026-12-26</code> に直してGitHubに反映しました。</p>
+      <p>作業コピーのgit上の基点（<code>b1cb9ac</code>、2026-11-27）が古いため大きな未コミット差分に見えていましたが、内容は反映済みです。以後はGitHubの <code>main</code> を正本とし、作業を始める前に最新の <code>main</code> を取得してください。作業コピーにある <code>scripts/preview-local-notices.py</code>（ローカルモデルの判定を手動確認例と比べる実験用スクリプト）は、GitHubには含めていません。</p>
+    </section>
     <nav aria-label="目次">
       <h2>目次</h2>
       <ul>
