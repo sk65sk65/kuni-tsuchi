@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "sources": [
     {
       "ministry": "厚生労働省",
@@ -52160,6 +52160,617 @@
       "memo": "岩手県の再掲ZIPに国の原文を収録。",
       "addedBy": "manual",
       "addedDate": "2026-12-26"
+    },
+    {
+      "id": "soumu-001109462",
+      "title": "軽油引取税の特別徴収義務者に対する交付金の交付について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治税務局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県税務主管課",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方税"
+      ],
+      "summary": "2027年度の特別徴収義務者交付金を軽油引取税収の5.35%相当額とし、2026年度の水準（4.9%相当）を維持する考え方を示した。都道府県には交付率を決める際の参考とするよう求め、国はこれを前提に現行と同様の地方財政措置を講じる予定とする。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001109462.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001109412",
+      "title": "令和8年度「営利企業への従事等に係る任命権者の許可等に関する調」の結果を踏まえた地方公共団体における許可基準の整備・運用について",
+      "docNumber": "総行公第102号",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県総務部長（人事担当課、市町村担当課、区政課扱い）、各市区町村総務局（部）長（人事担当課扱い）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "兼業許可について、住民が納得できる詳細で具体的な基準を設けるよう求めた。国家公務員の基準に準拠する団体は、令和7年通知の要件を満たせば営利企業の従業員としての兼業も認め得るとし、基準の庁内外への周知と許可件数の公表にも取り組むよう求める。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001109412.pdf",
+      "attachments": [
+        {
+          "name": "別添 令和8年度「営利企業への従事等に係る任命権者の許可等に関する調」結果",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001109412.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108866",
+      "title": "男性職員の育児休業等の取得促進に向けた取組の一層の推進について",
+      "docNumber": "総行公第107号・総行女第40号",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事、各指定都市市長、各人事委員会委員長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "2025年度の男性職員の育児休業取得率が一般行政部門86.0%、全体73.0%と過去最高になったことを踏まえ、取組の一層の推進を求めた。数値目標が未設定の団体には設定と全職員への周知を、設定済みの団体には取得期間の目標なども検討するよう求め、国家公務員と同程度の取組の検討を促している。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108866.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 地方公務員における働き方改革に係る状況",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108866.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 男性職員の育児休業取得率に関する調査結果（課題や支障）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108866.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙3 地方公共団体における男性の育児休業取得促進に係る取組",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108866.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108857",
+      "title": "「令和7年度地方公共団体の勤務条件等に関する調査」の結果等を踏まえた地方公共団体における勤務環境の整備・改善等について",
+      "docNumber": "総行公第106号・総行安第61号",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県総務部長（人事担当課、安全衛生担当課、市町村担当課、区政課扱い）、各指定都市総務局長（人事担当課、安全衛生担当課扱い）、各人事委員会事務局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "フレックスタイム制や勤務間インターバル（目安11時間）の導入検討、育児休業等の条例整備と制度改正への速やかな対応を求めた。市区町村の採用体制の強化と都道府県による支援、2028年4月に義務化されるストレスチェックへの準備も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108857.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 制度改正への対応状況",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108857.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 競争試験の受験者数・競争率や人材確保の取組",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108857.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙3 都道府県による市区町村への職員採用支援の事例",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108857.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108919",
+      "title": "地方公務員の綱紀粛正及び健康確保の徹底について（通知）",
+      "docNumber": "総行公第103号・総行安第59号",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県知事（人事担当課、市町村担当課、区政課扱い）、各指定都市市長（人事担当課扱い）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "2025年度の懲戒処分者数が過去10年で最多となったことを受け、厳正な服務規律の確保と不祥事の未然防止を求めた。心身の故障による休職者の増加を踏まえ、ストレスチェックの集団分析の活用や全庁的なメンタルヘルス対策計画の策定も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108919.pdf",
+      "attachments": [
+        {
+          "name": "別添 令和7年度地方公務員の分限処分者数、懲戒処分者数及び刑事処分者数等に関する調",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108919.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108872",
+      "title": "地方公共団体における時間外勤務の上限規制及び健康確保措置を実効的に運用するための取組の一層の推進について",
+      "docNumber": "総行公第108号・総行安第62号",
+      "issuedDate": "2026-12-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県総務部長（人事担当課、安全衛生担当課、市町村担当課、区政課扱い）、各指定都市総務局長（人事担当課、安全衛生担当課扱い）、各人事委員会事務局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "勤務時間の客観的な把握、他律的部署の指定の最小化、上限を超えた時間外勤務の要因の整理・分析・検証を求めた。勤務間インターバル（目安11時間）の導入、長時間勤務者への医師による面接指導の確実な実施、安全衛生管理体制の整備も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 地方公務員における働き方改革に係る状況",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙2 労働時間の適正な把握のために使用者が講ずべき措置に関するガイドライン",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙3 令和7年度地方公共団体の勤務条件等に関する調査結果（抜粋）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙4 人事院通知「勤務間のインターバル確保について」の一部改正",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙5 地方公共団体における健康確保措置に関する取組（事例集）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108872.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108715",
+      "title": "公益的法人等への職員派遣の期間の考え方について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-23",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県人事担当課、市町村担当課、区政課、各指定都市人事担当課、各人事委員会事務局",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "公益的法人等への職員派遣の期間は、地方公共団体と派遣先法人等との取決めにより1日単位とすることもできるとの考え方を示した。従来の取扱いを変更するものではないとしている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108715.pdf",
+      "attachments": [],
+      "memo": "都道府県経由で市区町村・一部事務組合・広域連合へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001107850",
+      "title": "地方公務員災害補償法施行規則の一部を改正する省令の施行について（通知）",
+      "docNumber": "総行安第57号・総行安第58号",
+      "issuedDate": "2026-12-21",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県総務部（局）長（公務災害担当課、市町村担当課、区政課扱い）、各指定都市人事主管局長（公務災害担当課扱い）／地方公務員災害補償基金事務局長（総行安第58号）",
+      "revisionType": "政令・省令改正",
+      "effectiveDate": "2026-12-21",
+      "fields": [
+        "地方公務員"
+      ],
+      "summary": "平均給与額の算定で、月の途中で採用された月の通勤手当を当月の支給日に受けたものとみなす規定と、支給日前に離職した場合の通勤手当の扱いの規定を設け、国家公務員と均衡を図る。2026年10月1日以後の事故による災害から適用し、それより前は従前の例による。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001107850.pdf",
+      "attachments": [
+        {
+          "name": "省令の新旧対照表",
+          "type": "新旧対照表",
+          "url": "https://www.soumu.go.jp/main_content/001107850.pdf",
+          "inMain": true
+        },
+        {
+          "name": "総行安第58号（地方公務員災害補償基金事務局長あて）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001107851.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001108890",
+      "title": "飲食料品に係る消費税率の臨時的な引下げに伴う対応等について（通知）",
+      "docNumber": "総税都第64号・総財交第123号",
+      "issuedDate": "2026-12-18",
+      "ministry": "総務省",
+      "bureau": "自治税務局・自治財政局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "各都道府県税務担当部局長、各都道府県財政担当部局長、各都道府県市町村主管部長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "地方税",
+        "地方財政"
+      ],
+      "summary": "飲食料品の消費税率の臨時的な引下げによる地方消費税の減収は、全額を地方特例交付金で補填する。引上げ分に当たる特定使途充当額は引き続き社会保障施策に充てるため、2014年の通知に準じて使途を明確にするよう求め、周知・広報の継続も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001108890.pdf",
+      "attachments": [
+        {
+          "name": "別添1 飲食料品の消費税率引下げ（案）に係る周知・広報の依頼について（令和8年9月18日）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108892.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 引上げ分に係る地方消費税収の使途の明確化について（平成26年1月24日）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108893.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 地方消費税及び地方特例交付金に係る使途の整理",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001108894.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添4 講師派遣申込要領",
+          "type": "様式・記載例",
+          "url": "https://www.soumu.go.jp/main_content/001108895.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001105605",
+      "title": "官公需印刷物の発注における低入札価格調査制度及び最低制限価格制度の価格基準について（通知）",
+      "docNumber": "総行行第545号",
+      "issuedDate": "2026-11-30",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県会計管理者、各都道府県財政担当部長、各都道府県契約担当部長、各都道府県市区町村担当部長、各指定都市会計管理者、各指定都市財政担当局長、各指定都市契約担当局長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "公共調達"
+      ],
+      "summary": "経済産業省が定めた官公需印刷物の価格基準を伝えた。「編集デザイン」から「製本加工」までの合計の10分の7と「用紙代・配送費」を合わせ、消費税を加えた額を基準価格とする。契約・会計・財政部局が連携し、この基準を参考に低入札価格調査制度などを導入するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001105605.pdf",
+      "attachments": [
+        {
+          "name": "別添1 経済産業省からの依頼（20261127商局第3号）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001105605.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別添2 価格基準の通知（20261127商局第2号）・印刷業務の積算内訳・積算事例",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001105605.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "soumu-001105602",
+      "title": "緊急的激変緩和措置の基準価格の段階的な引き上げに伴う契約金額の柔軟な変更について（通知）",
+      "docNumber": "総行行第541号",
+      "issuedDate": "2026-11-25",
+      "ministry": "総務省",
+      "bureau": "自治行政局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県担当部局長（財政担当課、契約担当課、市町村担当課扱い）、各指定都市担当部局長（財政担当課、契約担当課扱い）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "公共調達"
+      ],
+      "summary": "ガソリン価格の緊急的激変緩和措置の基準価格が12月から段階的に引き上げられる（12月17日から175円）ことを受け、燃料の実勢価格が契約期間中に変わった場合の契約金額の変更を検討するよう求めた。燃料販売業者から変更の申出があれば迅速に協議し、契約にあらかじめその旨の条項を設けるよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.soumu.go.jp/main_content/001105602.pdf",
+      "attachments": [
+        {
+          "name": "別添 資源エネルギー庁の事務連絡",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001105602.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙 令和8年度中小企業者に関する国等の契約の基本方針（抜粋）",
+          "type": "参考資料",
+          "url": "https://www.soumu.go.jp/main_content/001105602.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "mhlw-T261224S0020",
+      "title": "「療養、育児又は介護により報酬が急減した者についての健康保険法及び厚生年金保険法の標準報酬月額の保険者算定の特例について」の一部改正について",
+      "docNumber": "保保発1222第3号・年年発1222第2号・年管管発1222第6号",
+      "issuedDate": "2026-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "全国健康保険協会理事長、健康保険組合理事長、日本年金機構理事長",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-01-01",
+      "fields": [
+        "医療保険",
+        "年金"
+      ],
+      "summary": "療養等との両立のための就労調整で報酬が急減した場合の標準報酬月額の特例について、報酬が減った初月の届出時期や、報酬が増えた初月の支払基礎日数の数え方などを明確にした。届出書類や申立書兼同意書、定時決定の特例、健康保険組合の様式の扱いも整理し、2027年2月分以降の保険料が対象となる。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0020.pdf",
+      "attachments": [
+        {
+          "name": "新旧対照表・改正後全文",
+          "type": "新旧対照表",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0020.pdf",
+          "inMain": true
+        },
+        {
+          "name": "別紙1〜4 届出書類・申立書兼同意書の様式",
+          "type": "様式・記載例",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0020.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "同じ特例のQ&A（第2版）は mhlw-T261224S0010。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "mhlw-T261224S0010",
+      "title": "療養、育児又は介護により報酬が急減した者についての健康保険法及び厚生年金保険法の標準報酬月額の保険者算定の特例に係るQ&A（第2版）について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-22",
+      "ministry": "厚生労働省",
+      "bureau": "保険局・年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "健康保険組合、日本年金機構",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "医療保険",
+        "年金"
+      ],
+      "summary": "2026年7月31日付のQ&Aを改正し、報酬が増えた場合の特例改定、定時決定との関係、適用開始時期などの問答を示した。どの問を変えたかは本文に明記されていない。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0010.pdf",
+      "attachments": [
+        {
+          "name": "別添 Q&A（第2版）",
+          "type": "Q&A・疑義照会回答",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0010.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "全国健康保険協会と連名。取扱い通知の改正は mhlw-T261224S0020。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "mhlw-T261228T0030",
+      "title": "ICD-11への移行に係る障害年金における当面の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "年金局",
+      "recipients": [
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "日本年金機構年金給付事業部門担当理事",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "2027-01-01",
+      "fields": [
+        "年金"
+      ],
+      "summary": "2027年1月からICD-11準拠の統計分類が施行されるが、障害年金の認定は当面、現行の障害認定基準などに基づく取扱いを続ける。ICD-11の傷病名が書かれた診断書でも、傷病名が変わっただけで認定できる場合は補正や再提出を求めない。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261228T0030.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "mhlw-T261228I0040",
+      "title": "2025年度「家庭用品に係る健康被害の年次とりまとめ報告」の公表について（周知）",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-25",
+      "ministry": "厚生労働省",
+      "bureau": "医薬局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県、各保健所設置市、特別区 衛生主管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "生活衛生",
+        "消費者行政"
+      ],
+      "summary": "2025年度に報告された家庭用品による健康被害は、皮膚障害70件（うち異常事例10件）、吸入事故等67件だった。管下の関係事業者や消費者への周知・啓発を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261228I0040.pdf",
+      "attachments": [
+        {
+          "name": "別添 2025年度 家庭用品に係る健康被害の年次とりまとめ報告",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261228I0040.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "日本エアゾール協会などの業界団体にも同旨の連絡あり。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "kaigo-1566",
+      "series": "介護保険最新情報 Vol.1566",
+      "title": "令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-28",
+      "ministry": "厚生労働省",
+      "bureau": "老健局高齢者支援課",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県介護保険担当課（室）、各市町村介護保険担当課（室）（表紙）／都道府県、指定都市・中核市の介護保険主管課（室）（本文）",
+      "revisionType": "その他",
+      "effectiveDate": "2027-04-01",
+      "fields": [
+        "介護",
+        "福祉用具"
+      ],
+      "summary": "2027年4月貸与分から適用する福祉用具の貸与価格の上限と全国平均貸与価格を公表した。上限設定済みで2026年4～6月の月平均請求件数が100件未満の商品は上限を前回の額に据え置き、全国平均貸与価格は同期間の実績から算出する（請求0件の商品は前回の額を据え置く）。管内市町村や福祉用具貸与事業者への周知を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001786776.pdf",
+      "attachments": [],
+      "memo": "12月1日公表の暫定版（kaigo-1555）の正式版。",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "kaigo-1567",
+      "series": "介護保険最新情報 Vol.1567",
+      "title": "第10期計画期間に向けた介護報酬改定及び制度改正に係る対応について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-12-28",
+      "ministry": "厚生労働省",
+      "bureau": "老健局介護保険計画課・老人保健課",
+      "recipients": [
+        "都道府県",
+        "市区町村",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "各都道府県介護保険担当課（室）、各市町村介護保険担当課（室）、各介護保険関係団体（表紙）／各都道府県・市町村介護保険主管部（局）（本文）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "介護保険",
+        "介護報酬"
+      ],
+      "summary": "介護報酬の改定率（2027年度+2.55%、2028年度+4.88%）を保険料の見込みに反映するよう求めた。2029年度分は見える化システムで2028年度と同率になるため、各市町村の財政状況に応じて調整する。一定以上所得の判定基準や補足給付、遺族厚生年金の扱いの見直しはシステムに反映されないため、影響額算出シートで見込むよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.mhlw.go.jp/content/001787076.pdf",
+      "attachments": [
+        {
+          "name": "影響額算出シートほか",
+          "type": "参考資料",
+          "url": "https://www.mhlw.go.jp/content/001787076.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2026-12-31"
     }
   ]
 }
