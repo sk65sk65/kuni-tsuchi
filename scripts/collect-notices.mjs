@@ -15,6 +15,11 @@ const sources = [
   ...Array.from(new Set([fiscalYear(today), fiscalYear(cutoff)]), y => ['mext', 'https://www.mext.go.jp/b_menu/hakusho/' + y + '/index.html', '.dateList .news_list li a'])
 ];
 const clean = text => text.replace(/\s+/g, ' ').trim();
+// 「［188KB］」のようにファイルサイズだけのリンク文字列
+const sizeOnly = label => /^[\[［(（]?\s*(PDF\s*[:：]?\s*)?[\d.,]+\s*[KMG]i?B\s*[\]］)）]?$/i.test(label.normalize('NFKC'));
+// 文書番号（例：消防災第247号、総行公第102号、医薬発1215第3号）を取り出す
+const docNumbersIn = text => (text || '').normalize('NFKC').replace(/\s/g, '')
+  .match(/[^・、,，()（）「」\[\]［］:：|｜]+?第\d+号/g) || [];
 const stem = url => basename(new URL(url).pathname, '.pdf');
 function dateIn(text) {
   const match = text.normalize('NFKC').match(/(令和|平成)\s*(元|\d+)年\s*(\d+)月\s*(\d+)日/);
@@ -57,10 +62,20 @@ async function candidatesFor([source, page, selector], fixture) {
     throw new Error('一覧の構造を読み取れません');
   }
   const entries = [];
+  const rows = new Map();
   for (const link of links) {
     const a = $(link);
     const url = officialUrl(a.attr('href'), page);
     const label = clean(a.text());
+    if (sizeOnly(label)) continue;
+    if (source === 'soumu') {
+      // 同じ行の2つ目以降のPDFは、その行の最初のPDF（本文）の添付として扱う
+      const row = a.closest('tr').get(0);
+      if (rows.has(row)) {
+        rows.get(row).attachments.push({ label, url });
+        continue;
+      }
+    }
     let context = label;
     if (source === 'soumu') context = a.closest('tr').children().first().text();
     if (source === 'mext') context = a.closest('.dateList').find('.information-date').first().text();
@@ -102,13 +117,17 @@ async function candidatesFor([source, page, selector], fixture) {
       throw new Error('一覧の日付を読み取れません ' + url);
     }
     const series = source === 'kaigo' ? label.normalize('NFKC').match(/Vol\.?\s*(\d+)/i)?.[1] : '';
-    entries.push({
+    const entry = {
       source, url, label, issuedHint, name, series,
       titleHint: source === 'soumu' ? clean(a.closest('td').clone().children().remove().end().text()) : label,
       id: source + '-' + (series || name),
       attachments: linkedAttachments
-    });
+    };
+    if (source === 'soumu') rows.set(a.closest('tr').get(0), entry);
+    entries.push(entry);
   }
+  // 介護保険最新情報は日付を読み取れない項目（古い号の参照やリンクの断片）を候補にしない
+  if (source === 'kaigo') return entries.filter(item => item.issuedHint && item.issuedHint >= cutoff);
   if (source !== 'mhlw') return entries.filter(item => !item.issuedHint || item.issuedHint >= cutoff);
   const attachments = Map.groupBy(entries, item => item.name.slice(0, -1));
   return entries.filter(item => item.name.endsWith('0') && (!item.issuedHint || item.issuedHint >= cutoff))
@@ -189,7 +208,14 @@ async function classify(candidate, readme) {
 }
 
 const normalized = value => (value || '').normalize('NFKC').replace(/[\s\u3000]/g, '');
-const documentKey = notice => [normalized(notice.docNumber), notice.issuedDate, normalized(notice.title)].join('|');
+// 番号のある文書は文書番号と発出日で、事務連絡など番号のない文書は件名も合わせて同一とみなす
+const documentKey = notice => {
+  const numbers = docNumbersIn(notice.docNumber);
+  return numbers.length
+    ? [normalized(numbers[0]), notice.issuedDate].join('|')
+    : [normalized(notice.docNumber), notice.issuedDate, normalized(notice.title)].join('|');
+};
+const numberKeys = notice => docNumbersIn(notice.docNumber).map(number => normalized(number) + '|' + notice.issuedDate);
 function toNotice(candidate, result) {
   const { title, docNumber, issuedDate, bureau, recipients, recipientsText, revisionType, effectiveDate, fields, summary, memo } = result;
   if (!title.trim() || !summary.trim() || !isoDate(issuedDate) || (effectiveDate && !isoDate(effectiveDate))) {
@@ -218,6 +244,10 @@ async function main() {
   const ids = new Set([...notices.notices, ...excluded.excluded].map(item => item.id));
   const urls = new Set(notices.notices.map(item => item.url));
   const keys = new Set(notices.notices.map(documentKey));
+  const knownNumbers = new Set(notices.notices.flatMap(numberKeys));
+  // 一覧の見出しにある文書番号と日付が登録済みの通知と一致すれば、ファイル名が変わっていても同じ通知とみなす
+  const knownByNumber = item => Boolean(item.issuedHint) && [item.label, item.titleHint]
+    .flatMap(docNumbersIn).some(number => knownNumbers.has(normalized(number) + '|' + item.issuedHint));
   const added = [];
   const rejected = [];
   const pending = [];
@@ -228,7 +258,7 @@ async function main() {
   for (const [i, source] of sources.entries()) {
     try {
       const candidates = await candidatesFor(source, fixtureDir && fixtureDir + '/source-' + i + '.html');
-      discovered.push(...candidates.filter(item => !ids.has(item.id) && !urls.has(item.url)));
+      discovered.push(...candidates.filter(item => !ids.has(item.id) && !urls.has(item.url) && !knownByNumber(item)));
       console.log(source[0] + ': ' + candidates.length + '件');
     } catch (error) {
       failures.push({ source: source[1], reason: error.message });
@@ -254,12 +284,13 @@ async function main() {
       if (result.issuedDate < cutoff || result.issuedDate > today) continue;
       if (result.decision === 'exclude') {
         if (!result.title.trim() || !result.reason.trim()) throw new Error('除外理由または件名が空です');
-        rejected.push({ id: candidate.id, title: result.title, reason: result.reason });
+        rejected.push({ id: candidate.id, title: result.title, issuedDate: result.issuedDate, reason: result.reason });
       } else {
         const notice = toNotice(candidate, result);
-        if (keys.has(documentKey(notice))) continue;
+        if (keys.has(documentKey(notice)) || numberKeys(notice).some(key => knownNumbers.has(key))) continue;
         added.push(notice);
         keys.add(documentKey(notice));
+        numberKeys(notice).forEach(key => knownNumbers.add(key));
         urls.add(notice.url);
         if (result.review) review.push(notice.title);
       }
@@ -278,7 +309,7 @@ async function main() {
     return;
   }
   if (mode === '--apply') {
-    if (added.length) {
+    if (added.length || rejected.length) {
       notices.updated = today;
       notices.notices.push(...added);
       await writeFile('docs/data/notices.json', JSON.stringify(notices, null, 2) + '\n');
