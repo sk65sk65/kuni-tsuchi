@@ -12,7 +12,13 @@ const sources = [
   ['kaigo', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html', '.l-contentMain a[href$=".pdf"]'],
   ['soumu', 'https://www.soumu.go.jp/menu_hourei/tsutatsu/t_tsutatsu.html', '#list_data tr td:nth-child(3) a[href$=".pdf"]'],
   ...Array.from(years, y => ['fdma', 'https://www.fdma.go.jp/laws/tutatsu/' + y + '/', 'a[href*="/laws/tutatsu/items/"][href$=".pdf"]']),
-  ...Array.from(new Set([fiscalYear(today), fiscalYear(cutoff)]), y => ['mext', 'https://www.mext.go.jp/b_menu/hakusho/' + y + '/index.html', '.dateList .news_list li a'])
+  ...Array.from(new Set([fiscalYear(today), fiscalYear(cutoff)]), y => ['mext', 'https://www.mext.go.jp/b_menu/hakusho/' + y + '/index.html', '.dateList .news_list li a']),
+  // 文部科学省のテーマ別の通知一覧。リンク文字列に「（令和○年○月○日）」が入っている形式のページだけを並べる。
+  // 使えるページが見つかったら、ここに1行足す。
+  ...[
+    'https://www.mext.go.jp/a_menu/kenko/anzen/1339094.htm', // 学校安全＜通知等＞
+    'https://www.mext.go.jp/a_menu/shotou/mushouka/1320158.htm' // 高校生等への修学支援 関係法令・通知・報告書
+  ].map(page => ['mext', page, '#contents a[href], main a[href]', 'topic'])
 ];
 const clean = text => text.replace(/\s+/g, ' ').trim();
 // 「［188KB］」のようにファイルサイズだけのリンク文字列
@@ -21,6 +27,11 @@ const sizeOnly = label => /^[\[［(（]?\s*(PDF\s*[:：]?\s*)?[\d.,]+\s*[KMG]i?B
 const docNumbersIn = text => (text || '').normalize('NFKC').replace(/\s/g, '')
   .match(/[^・、,，()（）「」\[\]［］:：|｜]+?第\d+号/g) || [];
 const stem = url => basename(new URL(url).pathname, '.pdf');
+// 件名の比較用：空白、日付の括弧書き、（通知）などの種別、かぎ括弧を除く
+const coreTitle = text => (text || '').normalize('NFKC').replace(/\s/g, '')
+  .replace(/[(（][^()（）]*(令和|平成)(元|\d+)年\d+月(\d+日)?[^()（）]*[)）]/g, '')
+  .replace(/[(（](通知|事務連絡|依頼|周知|通達|お知らせ|御礼|回答)[)）]/g, '')
+  .replace(/[「」『』"“”]/g, '');
 function dateIn(text) {
   const match = text.normalize('NFKC').match(/(令和|平成)\s*(元|\d+)年\s*(\d+)月\s*(\d+)日/);
   if (!match) return '';
@@ -54,9 +65,10 @@ const fromHtml = async (url, fixtures) => fixtures
   ? load(await readFile(fixtures, 'utf8'))
   : html(url);
 
-async function candidatesFor([source, page, selector], fixture) {
+async function candidatesFor([source, page, selector, kind], fixture) {
   const $ = await fromHtml(page, fixture);
   const links = $(selector).toArray();
+  if (kind === 'topic') return topicCandidates($, links, source, page);
   if (!links.length) {
     if (source === 'mhlw' && $('body').text().includes('登載準備中')) return [];
     throw new Error('一覧の構造を読み取れません');
@@ -132,6 +144,30 @@ async function candidatesFor([source, page, selector], fixture) {
   const attachments = Map.groupBy(entries, item => item.name.slice(0, -1));
   return entries.filter(item => item.name.endsWith('0') && (!item.issuedHint || item.issuedHint >= cutoff))
     .map(item => ({ ...item, attachments: attachments.get(item.name.slice(0, -1)).filter(file => file !== item) }));
+}
+
+// テーマ別の通知一覧：日付入りのリンクだけを通知とみなし、ナビゲーションなど日付のないリンクは読み飛ばす
+function topicCandidates($, links, source, page) {
+  const entries = [];
+  const seen = new Set();
+  for (const link of links) {
+    const a = $(link);
+    let url;
+    try {
+      url = officialUrl(a.attr('href'), page);
+    } catch {
+      continue;
+    }
+    url = url.replace(/#.*$/, '');
+    const label = clean(a.text());
+    const issuedHint = dateIn(label) || dateIn(clean(a.closest('li').text()));
+    if (!isoDate(issuedHint) || seen.has(url) || !/\.(html?|pdf)$/i.test(new URL(url).pathname)) continue;
+    seen.add(url);
+    const name = stem(url).replace(/\.html?$/i, '');
+    entries.push({ source, url, label, issuedHint, name, series: '', titleHint: label, id: source + '-' + name, attachments: [] });
+  }
+  if (!entries.length) throw new Error('一覧の構造を読み取れません');
+  return entries.filter(item => item.issuedHint >= cutoff && item.issuedHint <= today);
 }
 
 async function resolveMext(candidate) {
@@ -245,6 +281,11 @@ async function main() {
   const urls = new Set(notices.notices.map(item => item.url));
   const keys = new Set(notices.notices.map(documentKey));
   const knownNumbers = new Set(notices.notices.flatMap(numberKeys));
+  // 件名と発出日が掲載済み・除外済みの文書と一致すれば、URLが違っても同じ文書とみなす
+  const titleKey = (title, date) => coreTitle(title) + '|' + date;
+  const knownTitles = new Set([...notices.notices, ...excluded.excluded]
+    .filter(item => item.title && item.issuedDate).map(item => titleKey(item.title, item.issuedDate)));
+  const knownByTitle = item => Boolean(item.issuedHint) && knownTitles.has(titleKey(item.titleHint, item.issuedHint));
   // 一覧の見出しにある文書番号と日付が登録済みの通知と一致すれば、ファイル名が変わっていても同じ通知とみなす
   const knownByNumber = item => Boolean(item.issuedHint) && [item.label, item.titleHint]
     .flatMap(docNumbersIn).some(number => knownNumbers.has(normalized(number) + '|' + item.issuedHint));
@@ -258,7 +299,8 @@ async function main() {
   for (const [i, source] of sources.entries()) {
     try {
       const candidates = await candidatesFor(source, fixtureDir && fixtureDir + '/source-' + i + '.html');
-      discovered.push(...candidates.filter(item => !ids.has(item.id) && !urls.has(item.url) && !knownByNumber(item)));
+      discovered.push(...candidates.filter(item => !ids.has(item.id) && !urls.has(item.url) && !knownByNumber(item) && !knownByTitle(item)
+        && !discovered.some(other => other.url === item.url)));
       console.log(source[0] + ': ' + candidates.length + '件');
     } catch (error) {
       failures.push({ source: source[1], reason: error.message });
@@ -287,10 +329,12 @@ async function main() {
         rejected.push({ id: candidate.id, title: result.title, issuedDate: result.issuedDate, reason: result.reason });
       } else {
         const notice = toNotice(candidate, result);
-        if (keys.has(documentKey(notice)) || numberKeys(notice).some(key => knownNumbers.has(key))) continue;
+        if (keys.has(documentKey(notice)) || numberKeys(notice).some(key => knownNumbers.has(key))
+          || knownTitles.has(titleKey(notice.title, notice.issuedDate))) continue;
         added.push(notice);
         keys.add(documentKey(notice));
         numberKeys(notice).forEach(key => knownNumbers.add(key));
+        knownTitles.add(titleKey(notice.title, notice.issuedDate));
         urls.add(notice.url);
         if (result.review) review.push(notice.title);
       }
