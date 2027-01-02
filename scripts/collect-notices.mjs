@@ -65,8 +65,24 @@ const fromHtml = async (url, fixtures) => fixtures
   ? load(await readFile(fixtures, 'utf8'))
   : html(url);
 
+// 年・年度が替わった直後は、新しい年（消防庁）・年度（文部科学省）の一覧ページがまだ作られていないことがある。
+// その月に限り、ページがない（HTTP 404）ことを「まだ通知がない」として扱う。
+function notYetPublished(source, page, error) {
+  if (!String(error?.message).includes('HTTP 404')) return false;
+  const month = today.slice(5, 7);
+  if (source === 'fdma') return month === '01' && page.includes('/' + year + '/');
+  if (source === 'mext') return month === '04' && page.includes('/hakusho/' + fiscalYear(today) + '/');
+  return false;
+}
+
 async function candidatesFor([source, page, selector, kind], fixture) {
-  const $ = await fromHtml(page, fixture);
+  let $;
+  try {
+    $ = await fromHtml(page, fixture);
+  } catch (error) {
+    if (notYetPublished(source, page, error)) return [];
+    throw error;
+  }
   const links = $(selector).toArray();
   if (kind === 'topic') return topicCandidates($, links, source, page);
   if (!links.length) {
