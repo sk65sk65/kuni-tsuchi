@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "sources": [
     {
       "ministry": "厚生労働省",
@@ -52805,6 +52805,267 @@
       "memo": "条文番号の改正部分は公布日施行。都道府県経由で市町村へ周知依頼あり。",
       "addedBy": "manual",
       "addedDate": "2026-12-31"
+    },
+    {
+      "id": "cfa-20261120_policies_boshihoken_tsuuchi_2026_105",
+      "title": "母子健康手帳における出生届出済証明の取扱いについて",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-11-16",
+      "ministry": "こども家庭庁・法務省",
+      "bureau": "成育局・民事局",
+      "recipients": [
+        "都道府県",
+        "国の機関・関係団体"
+      ],
+      "recipientsText": "都道府県母子保健主管部（局）、法務局民事行政部戸籍課、地方法務局戸籍課",
+      "revisionType": "運用・解釈の変更",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健",
+        "戸籍"
+      ],
+      "summary": "母子健康手帳の出生届出済証明は、手帳の欄に直接記載・押印する方法のほか、別紙で証明を発行して交付する方法（郵送を含む）でもよいとした。市区町村には、窓口の実情に応じて住民の利便性に配慮した対応を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/0dd83b4b/20261120_policies_boshihoken_tsuuchi_2026_105.pdf",
+      "attachments": [],
+      "memo": "都道府県・法務局経由で市区町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "cfa-20261110_policies_boshihoken_tsuuchi_2026_98",
+      "title": "成育医療等基本方針に基づく評価指標について",
+      "docNumber": "こ成母第1011号",
+      "issuedDate": "2026-11-06",
+      "ministry": "こども家庭庁",
+      "bureau": "成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県知事、各政令市長、特別区長",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健"
+      ],
+      "summary": "成育医療等基本方針の評価指標について、2028年度を目途とする最終評価の目標値を新たに示した。都道府県には、評価指標のデータを活用して成育医療等に関する計画の策定や協議会の設置・開催に取り組むよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/e399bb55/20261110_policies_boshihoken_tsuuchi_2026_98.pdf",
+      "attachments": [
+        {
+          "name": "別紙1 成育医療等基本方針に基づく評価指標",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/1654f9f1/20261112_policies_boshihoken_tsuuchi_2026_103.pdf",
+          "inMain": false
+        },
+        {
+          "name": "参考1 成育医療等の提供に関する施策の総合的な推進に関する基本的な方針",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/4ecb46e9/20261110_policies_boshihoken_tsuuchi_2026_100.pdf",
+          "inMain": false
+        },
+        {
+          "name": "参考2 成育医療等基本方針に基づく計画策定指針",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/a823e868/20261110_policies_boshihoken_tsuuchi_2026_101.pdf",
+          "inMain": false
+        },
+        {
+          "name": "参考3 計画の策定期間等について（イメージ）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/2d808dd7/20261116_policies_boshihoken_tsuuchi_2026_104.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "都道府県経由で市町村へ周知依頼あり。",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "cfa-20261023_policies_boshihoken_tsuuchi_2026_93",
+      "title": "低所得の妊婦に対する初回産科受診料支援事業の積極的な活用について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-23",
+      "ministry": "こども家庭庁",
+      "bureau": "成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・市町村・特別区の母子保健所管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健",
+        "補助金"
+      ],
+      "summary": "住民税非課税世帯などの妊婦が市販の検査薬で陽性を確認した場合の初回産科受診料を、1回1万円を上限に助成する事業について、全市区町村での実施を求めた。未実施の自治体には導入の検討を、実施済みの自治体には利便性に配慮した運用を求め、妊婦等包括相談支援事業と一体での実施や、妊娠届出時の案内も示している。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/b2cc3fa3/20261023_policies_boshihoken_tsuuchi_2026_93.pdf",
+      "attachments": [
+        {
+          "name": "別添1 事業の概要",
+          "type": "概要資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/ca56fde0/20261023_policies_boshihoken_tsuuchi_2026_94.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 自治体の取組事例（千葉県千葉市）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/31dc1bfe/20261023_policies_boshihoken_tsuuchi_2026_95.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 自治体の取組事例（愛媛県松山市）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/45db98bd/20261023_policies_boshihoken_tsuuchi_2026_96.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添4 自治体の取組事例（千葉県柏市）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/18dd8d0d/20261023_policies_boshihoken_tsuuchi_2026_97.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "cfa-20261022_policies_boshihoken_tsuuchi_2026_92",
+      "title": "日本産科婦人科学会・日本産婦人科医会「妊産婦等への説明等における「異常分娩」という用語の使用に関する留意点」について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-21",
+      "ministry": "こども家庭庁",
+      "bureau": "成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・市町村・特別区の母子保健所管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健"
+      ],
+      "summary": "妊産婦や家族への説明や文書で「異常分娩」という用語を使わず、実際の分娩方法や処置の名称で説明することなどを示した関係学会の留意点を伝えた。自治体にも、妊産婦と接する際の言葉遣いに配慮するよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/05945b64/20261022_policies_boshihoken_tsuuchi_2026_92.pdf",
+      "attachments": [
+        {
+          "name": "別添 妊産婦等への説明等における「異常分娩」という用語の使用に関する留意点",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/05945b64/20261022_policies_boshihoken_tsuuchi_2026_92.pdf",
+          "inMain": true
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "cfa-20261013_policies_boshihoken_tsuuchi_2026_85",
+      "title": "多胎妊産婦等に対する支援の充実について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-13",
+      "ministry": "こども家庭庁",
+      "bureau": "成育局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "都道府県・市町村・特別区の母子保健所管部（局）",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "母子保健",
+        "子育て支援"
+      ],
+      "summary": "多胎妊娠の妊婦健康診査支援事業と、多胎ピアサポート・多胎妊産婦等サポーター等事業の導入・拡充を改めて検討するよう求め、特に未実施の市区町村には導入の積極的な検討を求めた。申請負担の軽減、支援の周知、民間団体や多胎育児経験者との連携を求め、都道府県には管内の実施状況の把握と広域実施を含む支援の検討を求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/4d7603b2/20261013_policies_boshihoken_tsuuchi_2026_85.pdf",
+      "attachments": [
+        {
+          "name": "別添1 多胎妊娠の妊婦健康診査支援事業の概要",
+          "type": "概要資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/ef8d5419/20261013_policies_boshihoken_tsuuchi_2026_86.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添2 多胎妊産婦等支援（産前・産後サポート事業の一部）の概要",
+          "type": "概要資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/58cca7f7/20261013_policies_boshihoken_tsuuchi_2026_87.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添3 自治体の取組事例（佐賀県）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/abfe3f4f/20261013_policies_boshihoken_tsuuchi_2026_88.pdf",
+          "inMain": false
+        },
+        {
+          "name": "別添4 自治体の取組事例（三重県東員町）",
+          "type": "参考資料",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/514c8c85-824a-4d32-96e0-318b82bd75b5/900b6efa/20261013_policies_boshihoken_tsuuchi_2026_89.pdf",
+          "inMain": false
+        }
+      ],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "cfa-20261019_policies_child-safety_effort_tsuchi_65",
+      "title": "クマの出没に対する保育施設等での安全確保について",
+      "docNumber": "事務連絡",
+      "issuedDate": "2026-10-19",
+      "ministry": "こども家庭庁・環境省",
+      "bureau": "成育局・支援局・自然環境局",
+      "recipients": [
+        "都道府県",
+        "市区町村"
+      ],
+      "recipientsText": "各都道府県・指定都市・中核市のこども政策主管部（局）、保育主管課、児童福祉主管部（局）、認定こども園主管課、放課後児童健全育成事業担当課、母子保健主管部（局）ほか",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "保育",
+        "児童福祉",
+        "事故防止"
+      ],
+      "summary": "保育施設等では、都道府県・市町村のクマ出没情報に留意し、施設外での活動場所や経路の点検・変更、出没時の対応を検討するよう求めた。鳥獣行政部局や警察と連携した体制づくりと、送迎時などの保護者への注意喚起も求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/787dd8a4-3b44-4eed-a661-b9d0729f70c9/c87bd2d3/20261019_policies_child-safety_effort_tsuchi_65.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "maff-katiku_yobo-index-643",
+      "title": "年末年始及び中国の春節の時期における家畜防疫対策の徹底について",
+      "docNumber": "8消安第5690号",
+      "issuedDate": "2026-12-22",
+      "ministry": "農林水産省",
+      "bureau": "消費・安全局",
+      "recipients": [
+        "都道府県"
+      ],
+      "recipientsText": "都道府県知事",
+      "revisionType": "その他",
+      "effectiveDate": "",
+      "fields": [
+        "家畜防疫"
+      ],
+      "summary": "口蹄疫・アフリカ豚熱・高病原性鳥インフルエンザなどに備え、畜産関係者に車両・靴の消毒、農場への立入制限、野生動物の侵入防止柵の点検などの飼養衛生管理の徹底と、夜間・休日を含む異状の早期通報を指導するよう求めた。年末年始と春節の期間に向け、緊急連絡体制、検査試薬、焼却能力、消毒資材、動員計画を確認し、市町村や関係団体とも連絡・動員体制を確かめるよう求めている。",
+      "summaryBy": "ai",
+      "url": "https://www.maff.go.jp/j/syouan/douei/katiku_yobo/attach/pdf/index-643.pdf",
+      "attachments": [],
+      "memo": "",
+      "addedBy": "manual",
+      "addedDate": "2027-01-02"
     }
   ]
 }
