@@ -370,11 +370,11 @@ function splitBureaus(s) {
 function fillBureauOptions() {
   const bSel = document.getElementById("f-bureau");
   const byMinistry = new Map();
-  notices.forEach(n => {
-    if (state.ministry && n.ministry !== state.ministry) return;
-    if (!byMinistry.has(n.ministry)) byMinistry.set(n.ministry, new Set());
-    n._bureaus.forEach(b => byMinistry.get(n.ministry).add(b));
-  });
+  notices.forEach(n => n._pairs.forEach(({ m, b }) => {
+    if (state.ministry && m !== state.ministry) return;
+    if (!byMinistry.has(m)) byMinistry.set(m, new Set());
+    byMinistry.get(m).add(b);
+  }));
   const ministries = [...byMinistry.keys()].sort((a, b) => a.localeCompare(b, "ja"));
   let html = '<option value="">すべて</option>';
   ministries.forEach(m => {
@@ -451,9 +451,17 @@ function buildFilters() {
   const typeSel = document.getElementById("f-type");
   TYPES.forEach(t => typeSel.insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
 
-  notices.forEach(n => { n._bureaus = splitBureaus(n.bureau); });
+  notices.forEach(n => {
+    // 連名の通知は省庁ごとに分けて扱う。局と省の対応は ministryBureaus があればそれに従い、
+    // なければ局をすべて先頭の省の下に置く。
+    n._ministries = String(n.ministry || "").split("・").map(m => m.trim()).filter(Boolean);
+    n._bureaus = splitBureaus(n.bureau);
+    n._pairs = n.ministryBureaus && typeof n.ministryBureaus === "object"
+      ? Object.entries(n.ministryBureaus).flatMap(([m, list]) => (list || []).map(b => ({ m, b })))
+      : n._bureaus.map(b => ({ m: n._ministries[0] || n.ministry, b }));
+  });
   const mSel = document.getElementById("f-ministry");
-  [...new Set(notices.map(n => n.ministry))].sort((a, b) => a.localeCompare(b, "ja"))
+  [...new Set(notices.flatMap(n => n._ministries))].sort((a, b) => a.localeCompare(b, "ja"))
     .forEach(m => mSel.insertAdjacentHTML("beforeend", `<option>${esc(m)}</option>`));
   const bSel = document.getElementById("f-bureau");
   fillBureauOptions();
@@ -520,10 +528,10 @@ function matches(n) {
   // 宛先：チェックしたどれかを含めば表示
   if (state.recipients.size && !(n.recipients || []).some(r => state.recipients.has(r))) return false;
   if (state.type && n.revisionType !== state.type) return false;
-  if (state.ministry && n.ministry !== state.ministry) return false;
+  if (state.ministry && !n._ministries.includes(state.ministry)) return false;
   if (state.bureau) {
     const [m, b] = state.bureau.split("｜");
-    if (n.ministry !== m || !n._bureaus.includes(b)) return false;
+    if (!n._pairs.some(p => p.m === m && p.b === b)) return false;
   }
   if (state.attach && !(n.attachments || []).some(a => a.type === state.attach)) return false;
   // 分野：選んだものをすべて含む
